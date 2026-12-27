@@ -1,0 +1,74 @@
+# MTCTC RGB-only policy evolution. The API key is read from GROQ_API_KEY.
+max_iterations: 15
+checkpoint_interval: 3
+log_level: INFO
+random_seed: 20261227
+
+diff_based_evolution: true
+full_rewrite_probability: 0.08
+enforce_evolve_blocks: true
+max_code_length: 24000
+
+early_stopping_patience: 6
+convergence_threshold: 0.001
+
+llm:
+  api_base: "https://api.xkiro.com/v1"
+  api_key: ${GROQ_API_KEY}
+
+  models:
+    - name: "qwen/qwen3.8-max:free"
+      weight: 1.0
+
+  evaluator_models:
+    - name: "qwen/qwen3.8-max:free"
+      weight: 1.0
+
+  temperature: 0.6
+  max_tokens: 8000
+  timeout: 600
+  retries: 3
+  retry_delay: 5
+
+database:
+  population_size: 24
+  archive_size: 20
+  num_islands: 3
+  elite_selection_ratio: 0.2
+  exploration_ratio: 0.3
+  exploitation_ratio: 0.7
+  migration_interval: 5
+
+evaluator:
+  timeout: 5400
+  max_retries: 1
+  parallel_evaluations: 1
+  cascade_evaluation: false
+  isolation: "process"
+  use_llm_feedback: false
+
+evolution_trace:
+  enabled: true
+  format: "jsonl"
+  include_code: true
+  include_prompts: true
+  include_failures: true
+  compress: true
+
+prompt:
+  system_message: |
+    You are an expert robotics researcher working on MTCTC. Improve the
+    RGB-only robot policy for robust execution across multiple cube counts.
+
+    Preserve the solve(robot, task=None) interface. Only modify code inside
+    EVOLVE-BLOCK markers. The robot API provides public scene geometry, RGB
+    detections through scan(), and move_ee/set_gripper/wait actions.
+
+    Never access hidden simulator state, oracle_state(), cube metadata,
+    ground-truth positions, internal environment objects, or evaluator data.
+    Never weaken evaluation thresholds or alter the evaluator.
+
+    Optimize complete color towers, not merely moving cubes near table centres.
+    Preserve robust grasp, lift, transport, release, stacking order, and safety.
+    Prefer small, testable improvements and generalize across k=1,2,3 and
+    unseen random seeds.

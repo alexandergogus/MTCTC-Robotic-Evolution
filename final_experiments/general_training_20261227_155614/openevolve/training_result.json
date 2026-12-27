@@ -1,0 +1,791 @@
+{
+  "started_at": "2026-12-27T15:56:19+0300",
+  "iterations_requested": 15,
+  "train_seeds": [
+    0,
+    7,
+    17,
+    42,
+    55,
+    66
+  ],
+  "train_k_values": [
+    1,
+    2,
+    3
+  ],
+  "episodes_per_candidate": 18,
+  "yolo_model": "C:\\Users\\alexa\\Desktop\\Laboratory\\Computer_Science\\MTCTC_OpenEvolve_withoutRL\\MTCTC_full_implementation\\mtctc_project\\runs\\segment\\runs\\mtctc\\yolo11s_seg_gpu\\weights\\best.pt",
+  "yolo_model_sha256": "1cad8cf127b12539a8e52806690c480ea94591afe1e40a0a68261a04548f85f3",
+  "initial_program_sha256": "fdff710caa560432079c0d6a032c493c18e78ca8c4024b8f2a6c57d74fbf4517",
+  "config_sha256": "5fe36acb5a61795d0767b0c7680f4f725ce8ec5b2e7bb7b13cad05a18b0fe25b",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "api_key_source": "GROQ_API_KEY environment variable (value not saved)",
+  "finished_at": "2026-12-27T16:52:43+0300",
+  "best_score": 0.6237823981638295,
+  "best_metrics": {
+    "combined_score": 0.6237823981638295,
+    "quality_score": 0.624074074074074,
+    "placement_rate": 0.6851851851851852,
+    "task_success_rate": 0.3333333333333333,
+    "simulation_steps": 31135.555555555555,
+    "episode_count": 18,
+    "error_count": 0,
+    "evaluation_seconds": 218.34259990000282,
+    "train_k_values": [
+      1,
+      2,
+      3
+    ],
+    "train_seeds": [
+      0,
+      7,
+      17,
+      42,
+      55,
+      66
+    ],
+    "episode_details": [
+      {
+        "seed": 0,
+        "k": 1,
+        "combined_score": 0.9945343615332827,
+        "quality_score": 0.9999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 3.0,
+        "total_cubes": 3.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 19153.0,
+        "efficiency": 0.7267180766641408,
+        "expected_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 2
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 2
+        },
+        "stack_height_errors": {
+          "red": 0.0001255570629672964,
+          "green": 0.00012555706296746294,
+          "blue": 0.0001255570629672964
+        },
+        "tower_spreads": {
+          "red": 0.0028675580207729486,
+          "green": 0.003531256291563341,
+          "blue": 0.002648202640613161
+        },
+        "agent_completed": 3,
+        "agent_attempted": 3,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 7,
+        "k": 1,
+        "combined_score": 0.4106631117174194,
+        "quality_score": 0.4,
+        "placement_rate": 0.0,
+        "correctly_placed": 0.0,
+        "total_cubes": 3.0,
+        "task_success": false,
+        "assignment_ok": false,
+        "correct_tables": true,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": true,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 4151.0,
+        "efficiency": 0.9331555858709691,
+        "expected_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 1
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.000850376641468642,
+          "green": 0.00012555706296718538,
+          "blue": 0.0001255570629672964
+        },
+        "tower_spreads": {
+          "red": 0.16651545849011634,
+          "green": 0.16904843068870648,
+          "blue": 0.15068285505875725
+        },
+        "agent_completed": 0,
+        "agent_attempted": 1,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 17,
+        "k": 1,
+        "combined_score": 0.9934359274700334,
+        "quality_score": 0.9999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 3.0,
+        "total_cubes": 3.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 23868.0,
+        "efficiency": 0.6717963735016783,
+        "expected_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.00012555706296746294,
+          "green": 0.00012555706296751845,
+          "blue": 0.00012555706296740743
+        },
+        "tower_spreads": {
+          "red": 0.0342798685821892,
+          "green": 0.00245855924761882,
+          "blue": 0.003428125935779639
+        },
+        "agent_completed": 4,
+        "agent_attempted": 4,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 42,
+        "k": 1,
+        "combined_score": 0.9942465618922844,
+        "quality_score": 0.9999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 3.0,
+        "total_cubes": 3.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 20353.0,
+        "efficiency": 0.7123280946142277,
+        "expected_assignment": {
+          "red": 0,
+          "green": 2,
+          "blue": 2
+        },
+        "predicted_assignment": {
+          "red": 0,
+          "green": 2,
+          "blue": 2
+        },
+        "stack_height_errors": {
+          "red": 0.00012555706296735192,
+          "green": 0.00012555706296740743,
+          "blue": 0.00012555706296735192
+        },
+        "tower_spreads": {
+          "red": 0.007096861076408138,
+          "green": 0.003790024288766266,
+          "blue": 0.0027220027240720626
+        },
+        "agent_completed": 3,
+        "agent_attempted": 3,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 55,
+        "k": 1,
+        "combined_score": 0.8965746289444249,
+        "quality_score": 0.8999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 3.0,
+        "total_cubes": 3.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 18987.0,
+        "efficiency": 0.7287314472212464,
+        "expected_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.00012555706296746294,
+          "green": 0.00012555706296735192,
+          "blue": 0.0001255570629672964
+        },
+        "tower_spreads": {
+          "red": 0.01520251737766406,
+          "green": 0.0026010241557518866,
+          "blue": 0.003043584054518597
+        },
+        "agent_completed": 3,
+        "agent_attempted": 3,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 66,
+        "k": 1,
+        "combined_score": 0.8972010667587649,
+        "quality_score": 0.8999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 3.0,
+        "total_cubes": 3.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 16462.0,
+        "efficiency": 0.7600533379382518,
+        "expected_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 2
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 2
+        },
+        "stack_height_errors": {
+          "red": 0.00012555706296668578,
+          "green": 0.00012555706296735192,
+          "blue": 0.00012555706296740743
+        },
+        "tower_spreads": {
+          "red": 0.021907630301483964,
+          "green": 0.002840217151322462,
+          "blue": 0.0021358369409874766
+        },
+        "agent_completed": 3,
+        "agent_attempted": 3,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 0,
+        "k": 2,
+        "combined_score": 0.893127456435694,
+        "quality_score": 0.8999999999999999,
+        "placement_rate": 1.0,
+        "correctly_placed": 6.0,
+        "total_cubes": 6.0,
+        "task_success": true,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": true,
+        "vertical_alignment_ok": true,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 35179.0,
+        "efficiency": 0.5563728217847065,
+        "expected_assignment": {
+          "red": 1,
+          "green": 2,
+          "blue": 2
+        },
+        "predicted_assignment": {
+          "red": 1,
+          "green": 2,
+          "blue": 2
+        },
+        "stack_height_errors": {
+          "red": 0.0004795290800673757,
+          "green": 0.00047695732857228057,
+          "blue": 0.0004811463428942564
+        },
+        "tower_spreads": {
+          "red": 0.0033700641148752077,
+          "green": 0.0025568630584363685,
+          "blue": 0.005262709264523221
+        },
+        "agent_completed": 6,
+        "agent_attempted": 6,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 7,
+        "k": 2,
+        "combined_score": 0.340424599717423,
+        "quality_score": 0.33333333333333337,
+        "placement_rate": 0.3333333333333333,
+        "correctly_placed": 2.0,
+        "total_cubes": 6.0,
+        "task_success": false,
+        "assignment_ok": false,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 22447.0,
+        "efficiency": 0.6878966525378157,
+        "expected_assignment": {
+          "red": 1,
+          "green": 1,
+          "blue": 1
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 1
+        },
+        "stack_height_errors": {
+          "red": 0.050125557062967285,
+          "green": 0.050125557062966675,
+          "blue": 0.0004769168324439965
+        },
+        "tower_spreads": {
+          "red": 0.30917280117757706,
+          "green": 0.3104480654774535,
+          "blue": 0.0028317255134949265
+        },
+        "agent_completed": 4,
+        "agent_attempted": 4,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 17,
+        "k": 2,
+        "combined_score": 0.6310841165506899,
+        "quality_score": 0.6333333333333333,
+        "placement_rate": 0.8333333333333334,
+        "correctly_placed": 5.0,
+        "total_cubes": 6.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 39135.0,
+        "efficiency": 0.5208724942011621,
+        "expected_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 1
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 1
+        },
+        "stack_height_errors": {
+          "red": 0.05012555706296723,
+          "green": 0.050125557062967396,
+          "blue": 0.0004782360793501028
+        },
+        "tower_spreads": {
+          "red": 0.031381391950278795,
+          "green": 0.23902463374341054,
+          "blue": 0.003443703278639285
+        },
+        "agent_completed": 6,
+        "agent_attempted": 7,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 42,
+        "k": 2,
+        "combined_score": 0.5665872431427459,
+        "quality_score": 0.5666666666666667,
+        "placement_rate": 0.6666666666666666,
+        "correctly_placed": 4.0,
+        "total_cubes": 6.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": true,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 34501.0,
+        "efficiency": 0.5626954904706286,
+        "expected_assignment": {
+          "red": 0,
+          "green": 2,
+          "blue": 1
+        },
+        "predicted_assignment": {
+          "red": 0,
+          "green": 2,
+          "blue": 1
+        },
+        "stack_height_errors": {
+          "red": 0.0004865260055352816,
+          "green": 0.050125557062967396,
+          "blue": 0.050125557062967285
+        },
+        "tower_spreads": {
+          "red": 0.007080858622385435,
+          "green": 0.19959868403160655,
+          "blue": 0.1454744769174466
+        },
+        "agent_completed": 4,
+        "agent_attempted": 5,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 55,
+        "k": 2,
+        "combined_score": 0.5026309347033152,
+        "quality_score": 0.5,
+        "placement_rate": 0.5,
+        "correctly_placed": 3.0,
+        "total_cubes": 6.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 27575.0,
+        "efficiency": 0.6315467351657599,
+        "expected_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.00047775973133429295,
+          "green": 0.05012555706296723,
+          "blue": 0.05012555706296734
+        },
+        "tower_spreads": {
+          "red": 0.0028399286466398548,
+          "green": 0.6475020968638056,
+          "blue": 0.5779775838981865
+        },
+        "agent_completed": 3,
+        "agent_attempted": 6,
+        "agent_failure_count": 3
+      },
+      {
+        "seed": 66,
+        "k": 2,
+        "combined_score": 0.24025345609655052,
+        "quality_score": 0.23333333333333334,
+        "placement_rate": 0.3333333333333333,
+        "correctly_placed": 2.0,
+        "total_cubes": 6.0,
+        "task_success": false,
+        "assignment_ok": false,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 32752.0,
+        "efficiency": 0.5793394714941926,
+        "expected_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.050125557062967396,
+          "green": 0.05012555706296673,
+          "blue": 0.0004772066622865112
+        },
+        "tower_spreads": {
+          "red": 0.11472126641124014,
+          "green": 0.3085259705633926,
+          "blue": 0.0031561771336509666
+        },
+        "agent_completed": 5,
+        "agent_attempted": 5,
+        "agent_failure_count": 0
+      },
+      {
+        "seed": 0,
+        "k": 3,
+        "combined_score": 0.5238101287925924,
+        "quality_score": 0.5222222222222223,
+        "placement_rate": 0.5555555555555556,
+        "correctly_placed": 5.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 30488.0,
+        "efficiency": 0.601617550740728,
+        "expected_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.001015994892657246,
+          "green": 0.10012555706296655,
+          "blue": 0.05047848571300301
+        },
+        "tower_spreads": {
+          "red": 0.008394739765587468,
+          "green": 0.2403971007591982,
+          "blue": 0.2465190541617436
+        },
+        "agent_completed": 5,
+        "agent_attempted": 8,
+        "agent_failure_count": 3
+      },
+      {
+        "seed": 7,
+        "k": 3,
+        "combined_score": 0.4672432136729076,
+        "quality_score": 0.4666666666666667,
+        "placement_rate": 0.6666666666666666,
+        "correctly_placed": 6.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": false,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 42132.0,
+        "efficiency": 0.49549401697871465,
+        "expected_assignment": {
+          "red": 1,
+          "green": 1,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.10012555706296672,
+          "green": 0.0009886200121094202,
+          "blue": 0.0008799258124625453
+        },
+        "tower_spreads": {
+          "red": 0.3818618645288003,
+          "green": 0.0037534940661221733,
+          "blue": 0.005737718835023176
+        },
+        "agent_completed": 6,
+        "agent_attempted": 7,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 17,
+        "k": 3,
+        "combined_score": 0.46460243177844124,
+        "quality_score": 0.4666666666666667,
+        "placement_rate": 0.6666666666666666,
+        "correctly_placed": 6.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 60726.0,
+        "efficiency": 0.3634549222553961,
+        "expected_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.10012555706296666,
+          "green": 0.0009888553314144066,
+          "blue": 0.10012555706296689
+        },
+        "tower_spreads": {
+          "red": 0.10891458960721051,
+          "green": 0.007797955536470236,
+          "blue": 0.236462042991112
+        },
+        "agent_completed": 8,
+        "agent_attempted": 9,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 42,
+        "k": 3,
+        "combined_score": 0.4226502097675058,
+        "quality_score": 0.4222222222222223,
+        "placement_rate": 0.5555555555555556,
+        "correctly_placed": 5.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 48767.0,
+        "efficiency": 0.4436215994863988,
+        "expected_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 2
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 1,
+          "blue": 2
+        },
+        "stack_height_errors": {
+          "red": 0.10012555706296694,
+          "green": 0.05047802530838935,
+          "blue": 0.001025682726507382
+        },
+        "tower_spreads": {
+          "red": 0.1009796790608893,
+          "green": 0.16931538180301364,
+          "blue": 0.48864070616604466
+        },
+        "agent_completed": 7,
+        "agent_attempted": 8,
+        "agent_failure_count": 1
+      },
+      {
+        "seed": 55,
+        "k": 3,
+        "combined_score": 0.5216988956818206,
+        "quality_score": 0.5222222222222223,
+        "placement_rate": 0.5555555555555556,
+        "correctly_placed": 5.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": true,
+        "stable": true,
+        "simulation_steps": 42064.0,
+        "efficiency": 0.4960558952021421,
+        "expected_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 1
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 2,
+          "blue": 1
+        },
+        "stack_height_errors": {
+          "red": 0.001003633257671721,
+          "green": 0.1001255570629675,
+          "blue": 0.10012555706296727
+        },
+        "tower_spreads": {
+          "red": 0.007515223057348343,
+          "green": 0.5700373741033131,
+          "blue": 0.1578508259047419
+        },
+        "agent_completed": 5,
+        "agent_attempted": 7,
+        "agent_failure_count": 2
+      },
+      {
+        "seed": 66,
+        "k": 3,
+        "combined_score": 0.46731482229303606,
+        "quality_score": 0.4666666666666667,
+        "placement_rate": 0.6666666666666666,
+        "correctly_placed": 6.0,
+        "total_cubes": 9.0,
+        "task_success": false,
+        "assignment_ok": true,
+        "correct_tables": false,
+        "horizontal_alignment_ok": false,
+        "vertical_alignment_ok": false,
+        "upright_ok": false,
+        "stable": true,
+        "simulation_steps": 41700.0,
+        "efficiency": 0.499074447985136,
+        "expected_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 0
+        },
+        "predicted_assignment": {
+          "red": 2,
+          "green": 0,
+          "blue": 0
+        },
+        "stack_height_errors": {
+          "red": 0.0010114118073296097,
+          "green": 0.10012555706296666,
+          "blue": 0.001094993776002251
+        },
+        "tower_spreads": {
+          "red": 0.005031592290924005,
+          "green": 0.7165266334017529,
+          "blue": 0.017684827102358695
+        },
+        "agent_completed": 6,
+        "agent_attempted": 8,
+        "agent_failure_count": 2
+      }
+    ]
+  },
+  "best_program_saved": true
+}

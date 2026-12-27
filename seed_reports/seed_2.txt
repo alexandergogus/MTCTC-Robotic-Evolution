@@ -1,0 +1,234 @@
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9100, bbox=[331.47222900390625, 267.8604431152344, 350.32550048828125, 288.8367004394531]
+Detection 1: class=green_cube, confidence=0.8985, bbox=[317.8019104003906, 91.57450866699219, 336.6074523925781, 112.49934387207031]
+Detection 2: class=red_cube, confidence=0.8819, bbox=[322.02288818359375, 251.57809448242188, 340.65069580078125, 272.4180603027344]
+Detection 3: class=red_cube, confidence=0.8511, bbox=[286.51666259765625, 61.65275573730469, 306.30877685546875, 83.99470520019531]
+Detection 4: class=blue_cube, confidence=0.8400, bbox=[265.83123779296875, 188.12869262695312, 284.37335205078125, 206.54971313476562]
+Detection 5: class=blue_cube, confidence=0.8137, bbox=[358.8455810546875, 263.8988037109375, 378.00006103515625, 284.98291015625]
+Detection 6: class=blue_cube, confidence=0.0777, bbox=[198.0128173828125, 193.95458984375, 209.64996337890625, 209.88800048828125]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9102, bbox=[331.4721374511719, 267.8611755371094, 350.3254699707031, 288.8370056152344]
+Detection 1: class=green_cube, confidence=0.8986, bbox=[317.80194091796875, 91.57466125488281, 336.60736083984375, 112.49812316894531]
+Detection 2: class=red_cube, confidence=0.8818, bbox=[322.02313232421875, 251.57815551757812, 340.650634765625, 272.4187927246094]
+Detection 3: class=red_cube, confidence=0.8511, bbox=[286.5166015625, 61.65287780761719, 306.308837890625, 83.99473571777344]
+Detection 4: class=blue_cube, confidence=0.8397, bbox=[265.83111572265625, 188.12843322753906, 284.37298583984375, 206.54978942871094]
+Detection 5: class=blue_cube, confidence=0.8136, bbox=[358.84521484375, 263.8982238769531, 378.0001220703125, 284.9834289550781]
+Detection 6: class=blue_cube, confidence=0.0773, bbox=[198.0029296875, 193.9521026611328, 209.650390625, 209.90931701660156]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9102, bbox=[331.47216796875, 267.86077880859375, 350.325439453125, 288.83697509765625]
+Detection 1: class=green_cube, confidence=0.8987, bbox=[317.80072021484375, 91.57463073730469, 336.60693359375, 112.49754333496094]
+Detection 2: class=red_cube, confidence=0.8817, bbox=[322.022705078125, 251.57803344726562, 340.650634765625, 272.4186706542969]
+Detection 3: class=red_cube, confidence=0.8510, bbox=[286.5149230957031, 61.65290832519531, 306.3077697753906, 83.99449157714844]
+Detection 4: class=blue_cube, confidence=0.8404, bbox=[265.8291015625, 188.1270751953125, 284.372802734375, 206.55029296875]
+Detection 5: class=blue_cube, confidence=0.8140, bbox=[358.8448486328125, 263.89678955078125, 377.999755859375, 284.98297119140625]
+Detection 6: class=blue_cube, confidence=0.0747, bbox=[197.94729614257812, 193.9508056640625, 209.65060424804688, 209.96978759765625]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9101, bbox=[331.47216796875, 267.85992431640625, 350.325439453125, 288.83697509765625]
+Detection 1: class=green_cube, confidence=0.8985, bbox=[317.8006286621094, 91.57453918457031, 336.6069641113281, 112.49822998046875]
+Detection 2: class=red_cube, confidence=0.8818, bbox=[322.0228271484375, 251.5780029296875, 340.65069580078125, 272.419189453125]
+Detection 3: class=red_cube, confidence=0.8510, bbox=[286.5147705078125, 61.652984619140625, 306.30780029296875, 83.99502563476562]
+Detection 4: class=blue_cube, confidence=0.8397, bbox=[265.828369140625, 188.1268310546875, 284.372314453125, 206.55056762695312]
+Detection 5: class=blue_cube, confidence=0.8138, bbox=[358.84478759765625, 263.89691162109375, 377.999755859375, 284.98297119140625]
+Detection 6: class=blue_cube, confidence=0.0760, bbox=[197.96731567382812, 193.9526824951172, 209.65008544921875, 209.9496612548828]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9101, bbox=[331.47210693359375, 267.86004638671875, 350.32550048828125, 288.8365478515625]
+Detection 1: class=green_cube, confidence=0.8986, bbox=[317.8006896972656, 91.57454681396484, 336.6069641113281, 112.4980239868164]
+Detection 2: class=red_cube, confidence=0.8817, bbox=[322.0226745605469, 251.5780029296875, 340.6506652832031, 272.4193115234375]
+Detection 3: class=red_cube, confidence=0.8511, bbox=[286.51544189453125, 61.652984619140625, 306.307861328125, 83.99517822265625]
+Detection 4: class=blue_cube, confidence=0.8397, bbox=[265.82843017578125, 188.12692260742188, 284.372314453125, 206.55056762695312]
+Detection 5: class=blue_cube, confidence=0.8138, bbox=[358.84466552734375, 263.8968505859375, 377.999755859375, 284.98291015625]
+Detection 6: class=blue_cube, confidence=0.0762, bbox=[197.96585083007812, 193.9526824951172, 209.64987182617188, 209.95204162597656]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.8959, bbox=[317.193115234375, 92.10226440429688, 336.0611572265625, 112.94827270507812]
+Detection 1: class=green_cube, confidence=0.8745, bbox=[335.79315185546875, 267.3913269042969, 355.93865966796875, 289.3220520019531]
+Detection 2: class=red_cube, confidence=0.8547, bbox=[286.48199462890625, 61.6429443359375, 306.2872314453125, 83.99929809570312]
+Detection 3: class=blue_cube, confidence=0.8541, bbox=[265.8121337890625, 188.0965576171875, 284.3681640625, 206.55718994140625]
+Detection 4: class=red_cube, confidence=0.8209, bbox=[311.76800537109375, 262.851806640625, 326.67901611328125, 280.6263427734375]
+Detection 5: class=blue_cube, confidence=0.8118, bbox=[358.67071533203125, 263.0246276855469, 378.03033447265625, 283.7824401855469]
+Detection 6: class=blue_cube, confidence=0.0586, bbox=[97.8426513671875, 167.71771240234375, 103.55490112304688, 178.42910766601562]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.9097, bbox=[317.7519226074219, 91.5684814453125, 336.5968322753906, 112.50692749023438]
+Detection 1: class=green_cube, confidence=0.8695, bbox=[335.8114929199219, 267.3919372558594, 355.9244689941406, 289.3285827636719]
+Detection 2: class=blue_cube, confidence=0.8429, bbox=[265.83526611328125, 188.11077880859375, 284.37298583984375, 206.55755615234375]
+Detection 3: class=red_cube, confidence=0.8106, bbox=[310.30218505859375, 265.7444152832031, 326.5006103515625, 282.5898742675781]
+Detection 4: class=blue_cube, confidence=0.8075, bbox=[358.6685791015625, 263.0257568359375, 378.01043701171875, 283.81982421875]
+Detection 5: class=red_cube, confidence=0.6391, bbox=[310.823974609375, 261.1126708984375, 325.9718017578125, 267.5679931640625]
+Detection 6: class=blue_cube, confidence=0.1170, bbox=[104.68548583984375, 138.0414276123047, 110.90631103515625, 148.0247344970703]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=green_cube, confidence=0.8987, bbox=[317.773193359375, 91.56504821777344, 336.6046142578125, 112.51188659667969]
+Detection 1: class=blue_cube, confidence=0.8721, bbox=[265.79095458984375, 188.09341430664062, 284.36676025390625, 206.57205200195312]
+Detection 2: class=blue_cube, confidence=0.8420, bbox=[360.24407958984375, 264.0152282714844, 378.92596435546875, 284.4989929199219]
+Detection 3: class=red_cube, confidence=0.6725, bbox=[317.52081298828125, 258.58428955078125, 324.14154052734375, 276.6126708984375]
+Detection 4: class=green_cube, confidence=0.6713, bbox=[311.85565185546875, 293.9086608886719, 327.48980712890625, 312.6276550292969]
+Detection 5: class=red_cube, confidence=0.5218, bbox=[302.1207275390625, 257.78912353515625, 318.2513427734375, 276.8739013671875]
+Detection 6: class=blue_cube, confidence=0.1706, bbox=[98.10453796386719, 172.46932983398438, 103.51466369628906, 182.58755493164062]
+Detection 7: class=green_cube, confidence=0.0577, bbox=[312.35845947265625, 293.4734802246094, 326.83428955078125, 299.5768127441406]
+Detection 8: class=red_cube, confidence=0.0502, bbox=[310.0091552734375, 255.44351196289062, 317.526611328125, 261.2844543457031]
+[YOLO DEBUG] raw_boxes= 9 raw_masks= 9
+[YOLO DEBUG] accepted_detections= 6 rejected_low_confidence= 3 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=blue_cube, confidence=0.8471, bbox=[265.80462646484375, 188.11361694335938, 284.37451171875, 206.561279296875]
+Detection 1: class=blue_cube, confidence=0.8373, bbox=[360.228271484375, 264.0166320800781, 378.90936279296875, 284.5040588378906]
+Detection 2: class=red_cube, confidence=0.7486, bbox=[315.99969482421875, 258.50555419921875, 324.43719482421875, 276.31781005859375]
+Detection 3: class=red_cube, confidence=0.6728, bbox=[301.3164978027344, 257.3936767578125, 317.6551818847656, 276.6405029296875]
+Detection 4: class=green_cube, confidence=0.6584, bbox=[310.4218444824219, 293.9844970703125, 326.8726501464844, 313.9847412109375]
+Detection 5: class=red_cube, confidence=0.0603, bbox=[301.0535888671875, 255.41436767578125, 316.703369140625, 267.10650634765625]
+Detection 6: class=red_cube, confidence=0.0531, bbox=[316.20648193359375, 256.89129638671875, 324.122802734375, 268.00933837890625]
+Detection 7: class=green_cube, confidence=0.0520, bbox=[311.9206237792969, 293.5755310058594, 326.5149841308594, 302.5895690917969]
+[YOLO DEBUG] raw_boxes= 8 raw_masks= 8
+[YOLO DEBUG] accepted_detections= 5 rejected_low_confidence= 3 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=blue_cube, confidence=0.8800, bbox=[311.65606689453125, 237.22711181640625, 326.61944580078125, 254.49264526367188]
+Detection 1: class=red_cube, confidence=0.8708, bbox=[307.68280029296875, 257.90106201171875, 323.24603271484375, 276.64678955078125]
+Detection 2: class=blue_cube, confidence=0.8368, bbox=[265.813720703125, 188.12034606933594, 284.3743896484375, 206.5601043701172]
+Detection 3: class=red_cube, confidence=0.8304, bbox=[289.93310546875, 257.92572021484375, 305.99169921875, 276.43621826171875]
+Detection 4: class=green_cube, confidence=0.5010, bbox=[310.46673583984375, 293.83697509765625, 326.90545654296875, 313.57977294921875]
+Detection 5: class=blue_cube, confidence=0.1624, bbox=[100.64191436767578, 147.44155883789062, 106.5154800415039, 158.10452270507812]
+Detection 6: class=green_cube, confidence=0.1601, bbox=[310.97186279296875, 292.9227294921875, 326.41766357421875, 298.3253173828125]
+[YOLO DEBUG] raw_boxes= 7 raw_masks= 7
+[YOLO DEBUG] accepted_detections= 5 rejected_low_confidence= 2 rejected_small_mask= 0
+
+=== YOLO RAW DETECTIONS ===
+Detection 0: class=red_cube, confidence=0.8626, bbox=[307.6395263671875, 257.8822021484375, 323.27972412109375, 276.6497802734375]
+Detection 1: class=blue_cube, confidence=0.8561, bbox=[310.47406005859375, 237.46908569335938, 326.47686767578125, 255.68252563476562]
+Detection 2: class=red_cube, confidence=0.8363, bbox=[289.9256591796875, 257.9134521484375, 305.99664306640625, 276.438720703125]
+Detection 3: class=green_cube, confidence=0.6352, bbox=[310.288818359375, 292.654296875, 326.7874755859375, 313.28521728515625]
+Detection 4: class=green_cube, confidence=0.1366, bbox=[310.8909912109375, 291.678955078125, 326.47314453125, 302.55029296875]
+[YOLO DEBUG] raw_boxes= 5 raw_masks= 5
+[YOLO DEBUG] accepted_detections= 4 rejected_low_confidence= 1 rejected_small_mask= 0
+
+=== CUBE GEOMETRY MAPPING ===
+cube_red_00 geom_id= 85 geom_name= cube_red_00_geom body_id= 15 body_name= cube_red_00
+cube_red_01 geom_id= 86 geom_name= cube_red_01_geom body_id= 16 body_name= cube_red_01
+cube_green_00 geom_id= 87 geom_name= cube_green_00_geom body_id= 17 body_name= cube_green_00
+cube_green_01 geom_id= 88 geom_name= cube_green_01_geom body_id= 18 body_name= cube_green_01
+cube_blue_00 geom_id= 89 geom_name= cube_blue_00_geom body_id= 19 body_name= cube_blue_00
+cube_blue_01 geom_id= 90 geom_name= cube_blue_01_geom body_id= 20 body_name= cube_blue_01
+
+=== CUBE GEOMETRY LOOKUP ===
+{85: 0, 86: 1, 87: 2, 88: 3, 89: 4, 90: 5}
+
+=== ALL CURRENT MUJOCO CONTACTS ===
+Contact 0: geom1=82 (table_surface_0), geom2=85 (cube_red_00_geom), body1=12, body2=15
+Contact 1: geom1=82 (table_surface_0), geom2=85 (cube_red_00_geom), body1=12, body2=15
+Contact 2: geom1=82 (table_surface_0), geom2=85 (cube_red_00_geom), body1=12, body2=15
+Contact 3: geom1=82 (table_surface_0), geom2=85 (cube_red_00_geom), body1=12, body2=15
+Contact 4: geom1=82 (table_surface_0), geom2=86 (cube_red_01_geom), body1=12, body2=16
+Contact 5: geom1=82 (table_surface_0), geom2=86 (cube_red_01_geom), body1=12, body2=16
+Contact 6: geom1=82 (table_surface_0), geom2=86 (cube_red_01_geom), body1=12, body2=16
+Contact 7: geom1=82 (table_surface_0), geom2=86 (cube_red_01_geom), body1=12, body2=16
+Contact 8: geom1=82 (table_surface_0), geom2=88 (cube_green_01_geom), body1=12, body2=18
+Contact 9: geom1=82 (table_surface_0), geom2=88 (cube_green_01_geom), body1=12, body2=18
+Contact 10: geom1=82 (table_surface_0), geom2=88 (cube_green_01_geom), body1=12, body2=18
+Contact 11: geom1=82 (table_surface_0), geom2=88 (cube_green_01_geom), body1=12, body2=18
+Contact 12: geom1=82 (table_surface_0), geom2=89 (cube_blue_00_geom), body1=12, body2=19
+Contact 13: geom1=82 (table_surface_0), geom2=89 (cube_blue_00_geom), body1=12, body2=19
+Contact 14: geom1=82 (table_surface_0), geom2=89 (cube_blue_00_geom), body1=12, body2=19
+Contact 15: geom1=82 (table_surface_0), geom2=89 (cube_blue_00_geom), body1=12, body2=19
+Contact 16: geom1=87 (cube_green_00_geom), geom2=88 (cube_green_01_geom), body1=17, body2=18
+Contact 17: geom1=87 (cube_green_00_geom), geom2=88 (cube_green_01_geom), body1=17, body2=18
+Contact 18: geom1=87 (cube_green_00_geom), geom2=88 (cube_green_01_geom), body1=17, body2=18
+Contact 19: geom1=87 (cube_green_00_geom), geom2=88 (cube_green_01_geom), body1=17, body2=18
+Contact 20: geom1=89 (cube_blue_00_geom), geom2=90 (cube_blue_01_geom), body1=19, body2=20
+Contact 21: geom1=89 (cube_blue_00_geom), geom2=90 (cube_blue_01_geom), body1=19, body2=20
+Contact 22: geom1=89 (cube_blue_00_geom), geom2=90 (cube_blue_01_geom), body1=19, body2=20
+Contact 23: geom1=89 (cube_blue_00_geom), geom2=90 (cube_blue_01_geom), body1=19, body2=20
+
+RAW CUBE CONTACTS
+Total MuJoCo contacts: 24
+{'geom1': 82, 'geom2': 85, 'body1': 12, 'body2': 15}
+{'geom1': 82, 'geom2': 85, 'body1': 12, 'body2': 15}
+{'geom1': 82, 'geom2': 85, 'body1': 12, 'body2': 15}
+{'geom1': 82, 'geom2': 85, 'body1': 12, 'body2': 15}
+{'geom1': 82, 'geom2': 86, 'body1': 12, 'body2': 16}
+{'geom1': 82, 'geom2': 86, 'body1': 12, 'body2': 16}
+{'geom1': 82, 'geom2': 86, 'body1': 12, 'body2': 16}
+{'geom1': 82, 'geom2': 86, 'body1': 12, 'body2': 16}
+{'geom1': 82, 'geom2': 88, 'body1': 12, 'body2': 18}
+{'geom1': 82, 'geom2': 88, 'body1': 12, 'body2': 18}
+{'geom1': 82, 'geom2': 88, 'body1': 12, 'body2': 18}
+{'geom1': 82, 'geom2': 88, 'body1': 12, 'body2': 18}
+{'geom1': 82, 'geom2': 89, 'body1': 12, 'body2': 19}
+{'geom1': 82, 'geom2': 89, 'body1': 12, 'body2': 19}
+{'geom1': 82, 'geom2': 89, 'body1': 12, 'body2': 19}
+{'geom1': 82, 'geom2': 89, 'body1': 12, 'body2': 19}
+{'geom1': 87, 'geom2': 88, 'body1': 17, 'body2': 18}
+{'geom1': 87, 'geom2': 88, 'body1': 17, 'body2': 18}
+{'geom1': 87, 'geom2': 88, 'body1': 17, 'body2': 18}
+{'geom1': 87, 'geom2': 88, 'body1': 17, 'body2': 18}
+{'geom1': 89, 'geom2': 90, 'body1': 19, 'body2': 20}
+{'geom1': 89, 'geom2': 90, 'body1': 19, 'body2': 20}
+{'geom1': 89, 'geom2': 90, 'body1': 19, 'body2': 20}
+{'geom1': 89, 'geom2': 90, 'body1': 19, 'body2': 20}
+
+FINGER BODY IDS
+Left finger: 10
+Right finger: 11
+
+Failed movements saved: 0
+
+MULTI-CUBE CONTACT DIAGNOSTICS
+cube_red_00 color= red left= 5596 right= 5751 both= 5545 any= 5802
+cube_red_01 color= red left= 2840 right= 2937 both= 2815 any= 2962
+cube_green_00 color= green left= 5557 right= 5529 both= 5523 any= 5563
+cube_green_01 color= green left= 4036 right= 3015 both= 3012 any= 4039
+cube_blue_00 color= blue left= 3589 right= 3431 both= 3430 any= 3590
+cube_blue_01 color= blue left= 3336 right= 3312 both= 3310 any= 3338
+
+AGENT
+{'detections': [{'color': 'green', 'position': [0.5682432841198176, -0.3254562571783347, 0.325], 'centroid_uv': [340.4486692015209, 277.5209125475285], 'pixel_area': 263, 'bbox': [332, 268, 18, 21], 'confidence': 0.9101601243019104, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}, {'color': 'green', 'position': [0.5205887580012061, 0.26157051326611913, 0.325], 'centroid_uv': [326.1692913385827, 101.62204724409449], 'pixel_area': 254, 'bbox': [318, 92, 18, 20], 'confidence': 0.8987242579460144, 'yaw': 1.3867368138920337, 'yaw_valid': True, 'orientation_confidence': 0.016249860239563596, '_frame_index': 2, 'observation_count': 5}, {'color': 'red', 'position': [0.5354619659726632, -0.2729195700180614, 0.325], 'centroid_uv': [330.62595419847327, 261.77862595419845], 'pixel_area': 262, 'bbox': [323, 252, 17, 21], 'confidence': 0.8818853497505188, 'yaw': -1.4007993743333509, 'yaw_valid': True, 'orientation_confidence': 0.0542395654788147, '_frame_index': 0, 'observation_count': 5}, {'color': 'red', 'position': [0.42040191420500783, 0.3602150662247955, 0.325], 'centroid_uv': [296.1489361702128, 72.06382978723404], 'pixel_area': 282, 'bbox': [287, 62, 20, 22], 'confidence': 0.8510995507240295, 'yaw': -1.1500683460640244, 'yaw_valid': True, 'orientation_confidence': 0.03636193421628631, '_frame_index': 1, 'observation_count': 5}, {'color': 'blue', 'position': [0.3472743880905449, -0.05697923961980472, 0.325], 'centroid_uv': [274.23673469387757, 197.0734693877551], 'pixel_area': 245, 'bbox': [266, 189, 18, 18], 'confidence': 0.8404278755187988, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}, {'color': 'blue', 'position': [0.6585451136330229, -0.3120490285002165, 0.325], 'centroid_uv': [367.50704225352115, 273.5035211267606], 'pixel_area': 284, 'bbox': [359, 264, 19, 21], 'confidence': 0.8140442371368408, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}], 'count_matrix': [[1, 1, 1], [0, 0, 1], [1, 1, 0]], 'assignment': {'red': 0, 'green': 0, 'blue': 0}, 'completed': 6, 'attempted': 6, 'failures': [], 'verification_failures': [], 'geometry_rejections': [], 'observation_warnings': [], 'initial_scan_frames': [{'frame': 0, 'detection_count': 6}, {'frame': 1, 'detection_count': 6}, {'frame': 2, 'detection_count': 6}, {'frame': 3, 'detection_count': 6}, {'frame': 4, 'detection_count': 6}], 'initial_raw_detection_count': 30, 'initial_fused_detection_count': 6, 'initial_fused_detections': [{'color': 'green', 'position': [0.5682432841198176, -0.3254562571783347, 0.325], 'centroid_uv': [340.4486692015209, 277.5209125475285], 'pixel_area': 263, 'bbox': [332, 268, 18, 21], 'confidence': 0.9101601243019104, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}, {'color': 'green', 'position': [0.5205887580012061, 0.26157051326611913, 0.325], 'centroid_uv': [326.1692913385827, 101.62204724409449], 'pixel_area': 254, 'bbox': [318, 92, 18, 20], 'confidence': 0.8987242579460144, 'yaw': 1.3867368138920337, 'yaw_valid': True, 'orientation_confidence': 0.016249860239563596, '_frame_index': 2, 'observation_count': 5}, {'color': 'red', 'position': [0.5354619659726632, -0.2729195700180614, 0.325], 'centroid_uv': [330.62595419847327, 261.77862595419845], 'pixel_area': 262, 'bbox': [323, 252, 17, 21], 'confidence': 0.8818853497505188, 'yaw': -1.4007993743333509, 'yaw_valid': True, 'orientation_confidence': 0.0542395654788147, '_frame_index': 0, 'observation_count': 5}, {'color': 'red', 'position': [0.42040191420500783, 0.3602150662247955, 0.325], 'centroid_uv': [296.1489361702128, 72.06382978723404], 'pixel_area': 282, 'bbox': [287, 62, 20, 22], 'confidence': 0.8510995507240295, 'yaw': -1.1500683460640244, 'yaw_valid': True, 'orientation_confidence': 0.03636193421628631, '_frame_index': 1, 'observation_count': 5}, {'color': 'blue', 'position': [0.3472743880905449, -0.05697923961980472, 0.325], 'centroid_uv': [274.23673469387757, 197.0734693877551], 'pixel_area': 245, 'bbox': [266, 189, 18, 18], 'confidence': 0.8404278755187988, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}, {'color': 'blue', 'position': [0.6585451136330229, -0.3120490285002165, 0.325], 'centroid_uv': [367.50704225352115, 273.5035211267606], 'pixel_area': 284, 'bbox': [359, 264, 19, 21], 'confidence': 0.8140442371368408, 'yaw': 0.0, 'yaw_valid': False, 'orientation_confidence': 0.0, '_frame_index': 2, 'observation_count': 5}], 'inventory_validation': {'valid': True, 'errors': {}}, 'tower_observations': [{'table': 0, 'color': 'red', 'level': 0, 'observed_center_xy': [0.4961807159208438, -0.30021320247041233], 'observed_yaw': 0.0, 'top_surface_z': 0.35, 'confidence': 0.8208911418914795, 'pixel_area': 263, 'observation_detection': {'bbox': [312, 263, 15, 18], 'centroid_uv': [318.8365019011407, 271.4562737642586]}}, {'table': 0, 'color': 'red', 'level': 1, 'observed_center_xy': [0.49356072659283573, -0.2965916054487492], 'observed_yaw': 0.0, 'top_surface_z': 0.4, 'confidence': 0.8106467127799988, 'pixel_area': 239, 'observation_detection': {'bbox': [311, 266, 15, 16], 'centroid_uv': [317.97071129707115, 273.4686192468619]}}, {'table': 0, 'color': 'green', 'level': 0, 'observed_center_xy': [0.4975706483904614, -0.40235987901787434], 'observed_yaw': 0.0, 'top_surface_z': 0.35, 'confidence': 0.6712963581085205, 'pixel_area': 277, 'observation_detection': {'bbox': [312, 294, 16, 18], 'centroid_uv': [319.25992779783394, 302.57400722021663]}}, {'table': 0, 'color': 'green', 'level': 1, 'observed_center_xy': [0.4947181457436402, -0.3919318340707639], 'observed_yaw': 0.0, 'top_surface_z': 0.4, 'confidence': 0.6583975553512573, 'pixel_area': 313, 'observation_detection': {'bbox': [311, 294, 16, 20], 'centroid_uv': [318.3354632587859, 303.51437699680514]}}, {'table': 0, 'color': 'blue', 'level': 0, 'observed_center_xy': [0.4965243193328093, -0.21500946793982273], 'observed_yaw': 0.0, 'top_surface_z': 0.35, 'confidence': 0.8799582123756409, 'pixel_area': 238, 'observation_detection': {'bbox': [312, 238, 15, 16], 'centroid_uv': [318.94117647058823, 245.5]}}, {'table': 0, 'color': 'blue', 'level': 1, 'observed_center_xy': [0.494733891868552, -0.21128571022264722], 'observed_yaw': 0.0, 'top_surface_z': 0.4, 'confidence': 0.8561170101165771, 'pixel_area': 282, 'observation_detection': {'bbox': [311, 238, 16, 18], 'centroid_uv': [318.3404255319149, 246.58510638297872]}}], 'tower_top_signatures': {'0:red': [{'centroid': [318.8365019011407, 271.4562737642586], 'bbox': [312.0, 263.0, 15.0, 18.0], 'area': 263.0}, {'centroid': [317.97071129707115, 273.4686192468619], 'bbox': [311.0, 266.0, 15.0, 16.0], 'area': 239.0}], '0:green': [{'centroid': [319.25992779783394, 302.57400722021663], 'bbox': [312.0, 294.0, 16.0, 18.0], 'area': 277.0}, {'centroid': [318.3354632587859, 303.51437699680514], 'bbox': [311.0, 294.0, 16.0, 20.0], 'area': 313.0}], '0:blue': [{'centroid': [318.94117647058823, 245.5], 'bbox': [312.0, 238.0, 15.0, 16.0], 'area': 238.0}, {'centroid': [318.3404255319149, 246.58510638297872], 'bbox': [311.0, 238.0, 16.0, 18.0], 'area': 282.0}]}, 'placed_per_tower': {'0:red': 2, '0:green': 2, '0:blue': 2}, 'motion_parameters': {'GRASP_Z_OFFSET': -0.0171, 'APPROACH_HEIGHT': 0.15, 'LIFT_HEIGHT': 0.18, 'MIN_TRANSIT_HEIGHT': 0.25, 'TRANSIT_CLEARANCE': 0.02, 'TRANSIT_RETRY_STEP': 0.015, 'MOVE_STEPS': 300, 'GRIPPER_STEPS': 150, 'GRASP_WAIT_STEPS': 150, 'RELEASE_WAIT_STEPS': 200, 'STABILITY_WAIT_STEPS': 200}, 'aborted': False, 'abort_reason': None, 'expected_cubes_per_color': 2, 'perceived_cubes_per_color': {'red': 2, 'green': 2, 'blue': 2}, 'not_completed': 0}
+
+EVALUATION
+success: False
+inventory_ok: True
+color_complete: True
+assignment_ok: True
+correct_tables: True
+horizontal_alignment_ok: False
+vertical_alignment_ok: False
+upright_ok: False
+stable: True
+expected_assignment: {'red': 0, 'green': 0, 'blue': 0}
+assignment: {'red': 0, 'green': 0, 'blue': 0}
+initial_count_matrix: [[1, 1, 1], [0, 0, 1], [1, 1, 0]]
+final_color_counts: {'red': 2, 'green': 2, 'blue': 2}
+tower_counts: {'red': 2, 'green': 2, 'blue': 2}
+cube_count: 6
+expected_cube_count: 6
+stack_height_errors: {'red': 0.05012555706296745, 'green': 0.0005490593543739375, 'blue': 0.00048349143106785064}
+max_xy_errors: {'red': 0.07452574162365243, 'green': 0.008494168528446387, 'blue': 0.0073210204471665236}
+max_tilt_degrees: {'red': 90.00000001320544, 'green': 89.97576317147914, 'blue': 0.11197762697563099}
+tower_spreads: {'red': 0.07452574162365243, 'green': 0.008494168528446387, 'blue': 0.0073210204471665236}
+tower_center_errors: {'red': 0.047262246909152816, 'green': 0.003056997885221215, 'blue': 0.005731377991675337}
+max_cube_speeds: {'red': 2.0658665934382297e-10, 'green': 9.702581083997473e-05, 'blue': 2.3558199738078386e-05}
+placements: [{'color': 'red', 'position': [0.42787381566293897, -0.29124101022091825, 0.32487444293703255], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.07452574162365243, 'tilt_degrees': 90.00000001320544, 'linear_speed': 1.9988609435040139e-10}, {'color': 'red', 'position': [0.4854018105568744, -0.2911589508955728, 0.3248744429370325], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.02383468620252466, 'tilt_degrees': 0.0, 'linear_speed': 2.0658665934382297e-10}, {'color': 'green', 'position': [0.4954650376115261, -0.39781772911087476, 0.37445094064562606], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.008494168528446387, 'tilt_degrees': 0.46016202711946186, 'linear_speed': 9.702581083997473e-05}, {'color': 'green', 'position': [0.49851503543833203, -0.4132506452598136, 0.3247651843160265], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.008383213402549985, 'tilt_degrees': 89.97576317147914, 'linear_speed': 4.0348748573986587e-07}, {'color': 'blue', 'position': [0.49779320222876855, -0.2219805002675108, 0.3247619687098483], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.0073210204471665236, 'tilt_degrees': 0.05109119595109182, 'linear_speed': 9.810658549451797e-08}, {'color': 'blue', 'position': [0.4953937749313677, -0.21723782357781685, 0.37451650856893215], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.005121051039418521, 'tilt_degrees': 0.11197762697563099, 'linear_speed': 2.3558199738078386e-05}]
+agent_completed: 6
+agent_attempted: 6
+agent_failures: []
+sim_steps: 68532.0
+moves: 43.0
+

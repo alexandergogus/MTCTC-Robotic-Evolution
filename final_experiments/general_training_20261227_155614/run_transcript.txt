@@ -1,0 +1,59 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227155614
+Username: ALEX01\alexa
+RunAs User: ALEX01\alexa
+Configuration Name: 
+Machine: ALEX01 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\PyCharm 2024.3.1.1\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+Process ID: 27096
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+============================================
+ MTCTC GENERAL OPENEvolve EXPERIMENT
+============================================
+Run root: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_155614
+Python: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\.venv/Scripts\python.exe
+LLM: qwen/qwen3.8-max:free via xKiro
+YOLO model: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\runs\segment\runs\mtctc\yolo11s_seg_gpu\weights\best.pt
+YOLO device: cpu
+Evolution iterations: 15
+Training seeds: 0,7,17,42,55,66
+Training k values: 1,2,3
+Episodes per candidate: 18
+Test seeds: 10 starting at 100
+Test k values: 1,2,3,4
+Final benchmark episodes per policy: 40
+Video retention: final placement > 45 percent
+Source snapshot saved.
+
+[1/5] Running preflight...
+
+
+[2/5] Starting OpenEvolve...
+
+OpenEvolve result validation passed: 18 training episodes, zero errors.
+
+[3/5] Evaluating initial baseline policy...
+
+PS>TerminatingError(): "episodes.json contains 1 entries; expected 40."
+
+EXPERIMENT FAILED
+episodes.json contains 1 entries; expected 40.
+At C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\run_final_experiment.ps1:251 char:9
++         throw "episodes.json contains $($Episodes.Count) entries; exp ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (episodes.json c...s; expected 40.:String) [], RuntimeException
+    + FullyQualifiedErrorId : episodes.json contains 1 entries; expected 40.
+**********************
+Windows PowerShell transcript end
+End time: 20261227175407
+**********************

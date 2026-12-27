@@ -1,0 +1,719 @@
+{
+  "detections": [
+    {
+      "color": "green",
+      "position": [
+        0.4128636787598686,
+        0.2770967882755955,
+        0.325
+      ],
+      "centroid_uv": [
+        293.8901515151515,
+        96.96969696969697
+      ],
+      "pixel_area": 264,
+      "bbox": [
+        286,
+        88,
+        18,
+        20
+      ],
+      "confidence": 0.9128307700157166,
+      "yaw": -0.3587706702705722,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 3,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "green",
+      "position": [
+        0.6103041698896856,
+        -0.002687174276291003,
+        0.325
+      ],
+      "centroid_uv": [
+        353.05194805194805,
+        180.80519480519482
+      ],
+      "pixel_area": 231,
+      "bbox": [
+        345,
+        173,
+        18,
+        18
+      ],
+      "confidence": 0.9030536413192749,
+      "yaw": 0.3217499315893133,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 3,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "red",
+      "position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.325
+      ],
+      "centroid_uv": [
+        296.62672811059906,
+        162.16589861751152
+      ],
+      "pixel_area": 217,
+      "bbox": [
+        290,
+        155,
+        15,
+        16
+      ],
+      "confidence": 0.8955832123756409,
+      "yaw": 0.0,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "red",
+      "position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.325
+      ],
+      "centroid_uv": [
+        364.5890909090909,
+        73.70545454545454
+      ],
+      "pixel_area": 275,
+      "bbox": [
+        357,
+        65,
+        17,
+        19
+      ],
+      "confidence": 0.8743034601211548,
+      "yaw": -0.14189693539486026,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "blue",
+      "position": [
+        0.3886374041355049,
+        -0.048713078911273036,
+        0.325
+      ],
+      "centroid_uv": [
+        286.6309012875536,
+        194.59656652360516
+      ],
+      "pixel_area": 233,
+      "bbox": [
+        278,
+        186,
+        19,
+        19
+      ],
+      "confidence": 0.8442866802215576,
+      "yaw": -0.7853981633974483,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "blue",
+      "position": [
+        0.517853062725004,
+        0.07737803860961177,
+        0.325
+      ],
+      "centroid_uv": [
+        325.3495575221239,
+        156.81415929203538
+      ],
+      "pixel_area": 226,
+      "bbox": [
+        318,
+        149,
+        17,
+        17
+      ],
+      "confidence": 0.8425623178482056,
+      "yaw": 0.24497913996447718,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    }
+  ],
+  "count_matrix": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "assignment": {
+    "red": 1,
+    "green": 1,
+    "blue": 1
+  },
+  "completed": 1,
+  "attempted": 6,
+  "failures": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 1,
+      "stage": "lift",
+      "position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.55
+      ]
+    }
+  ],
+  "verification_failures": [],
+  "geometry_rejections": [],
+  "observation_warnings": [],
+  "initial_scan_frames": [
+    {
+      "frame": 0,
+      "detection_count": 6
+    },
+    {
+      "frame": 1,
+      "detection_count": 6
+    },
+    {
+      "frame": 2,
+      "detection_count": 6
+    },
+    {
+      "frame": 3,
+      "detection_count": 6
+    },
+    {
+      "frame": 4,
+      "detection_count": 6
+    }
+  ],
+  "initial_raw_detection_count": 30,
+  "initial_fused_detection_count": 6,
+  "initial_fused_detections": [
+    {
+      "color": "green",
+      "position": [
+        0.4128636787598686,
+        0.2770967882755955,
+        0.325
+      ],
+      "centroid_uv": [
+        293.8901515151515,
+        96.96969696969697
+      ],
+      "pixel_area": 264,
+      "bbox": [
+        286,
+        88,
+        18,
+        20
+      ],
+      "confidence": 0.9128307700157166,
+      "yaw": -0.3587706702705722,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 3,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "green",
+      "position": [
+        0.6103041698896856,
+        -0.002687174276291003,
+        0.325
+      ],
+      "centroid_uv": [
+        353.05194805194805,
+        180.80519480519482
+      ],
+      "pixel_area": 231,
+      "bbox": [
+        345,
+        173,
+        18,
+        18
+      ],
+      "confidence": 0.9030536413192749,
+      "yaw": 0.3217499315893133,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 3,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "red",
+      "position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.325
+      ],
+      "centroid_uv": [
+        296.62672811059906,
+        162.16589861751152
+      ],
+      "pixel_area": 217,
+      "bbox": [
+        290,
+        155,
+        15,
+        16
+      ],
+      "confidence": 0.8955832123756409,
+      "yaw": 0.0,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "red",
+      "position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.325
+      ],
+      "centroid_uv": [
+        364.5890909090909,
+        73.70545454545454
+      ],
+      "pixel_area": 275,
+      "bbox": [
+        357,
+        65,
+        17,
+        19
+      ],
+      "confidence": 0.8743034601211548,
+      "yaw": -0.14189693539486026,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "blue",
+      "position": [
+        0.3886374041355049,
+        -0.048713078911273036,
+        0.325
+      ],
+      "centroid_uv": [
+        286.6309012875536,
+        194.59656652360516
+      ],
+      "pixel_area": 233,
+      "bbox": [
+        278,
+        186,
+        19,
+        19
+      ],
+      "confidence": 0.8442866802215576,
+      "yaw": -0.7853981633974483,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    },
+    {
+      "color": "blue",
+      "position": [
+        0.517853062725004,
+        0.07737803860961177,
+        0.325
+      ],
+      "centroid_uv": [
+        325.3495575221239,
+        156.81415929203538
+      ],
+      "pixel_area": 226,
+      "bbox": [
+        318,
+        149,
+        17,
+        17
+      ],
+      "confidence": 0.8425623178482056,
+      "yaw": 0.24497913996447718,
+      "yaw_valid": true,
+      "orientation_confidence": 1.0,
+      "_frame_index": 0,
+      "observation_count": 5,
+      "observed_frame_count": 5
+    }
+  ],
+  "inventory_validation": {
+    "valid": true,
+    "errors": {}
+  },
+  "tower_observations": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 0,
+      "observed_center_xy": [
+        0.49640689768864754,
+        -8.871857558896612e-05
+      ],
+      "target_center_xy": [
+        0.5,
+        0.0
+      ],
+      "target_center_error": 0.00359419743552033,
+      "observed_yaw": 0.0,
+      "target_yaw": 0.0,
+      "yaw_visually_verified": true,
+      "yaw_error": 0.0,
+      "top_surface_z": 0.35,
+      "confidence": 0.8224811553955078,
+      "pixel_area": 222.0,
+      "observed_area_ratio": 1.0,
+      "expected_area_ratio": 1.0,
+      "minimum_area_ratio": 1.0,
+      "maximum_center_deviation": 0.00010937734430924151,
+      "valid_verification_frames": 3,
+      "observation_detection": {
+        "bbox": [
+          312,
+          173,
+          15,
+          15
+        ],
+        "centroid_uv": [
+          318.87330316742083,
+          180.01809954751133
+        ],
+        "yaw": 0.0,
+        "yaw_valid": true,
+        "orientation_confidence": 0.9846938775510204
+      }
+    }
+  ],
+  "tower_top_signatures": {
+    "1:red": [
+      {
+        "centroid": [
+          318.87330316742083,
+          180.01809954751133
+        ],
+        "bbox": [
+          312.0,
+          173.0,
+          15.0,
+          15.0
+        ],
+        "area": 221.0
+      }
+    ]
+  },
+  "tower_base_pixel_area": {
+    "1:red": 222.0
+  },
+  "placed_per_tower": {
+    "1:red": 1
+  },
+  "grasp_verification": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 0,
+      "verified": true,
+      "verification_type": "source_region_clearance_only",
+      "source_visible_frames": 0,
+      "source_absent_frames": 3,
+      "required_absent_frames": 2,
+      "source_radius": 0.04,
+      "frames": [
+        {
+          "frame": 0,
+          "source_visible": false,
+          "matching_detections": []
+        },
+        {
+          "frame": 1,
+          "source_visible": false,
+          "matching_detections": []
+        },
+        {
+          "frame": 2,
+          "source_visible": false,
+          "matching_detections": []
+        }
+      ]
+    }
+  ],
+  "transport_attempts": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 0,
+      "attempt": 0,
+      "target": [
+        0.5,
+        0.0,
+        0.55
+      ],
+      "success": true
+    }
+  ],
+  "carry_height_plans": [
+    {
+      "tallest_tower_count": 0,
+      "tallest_obstacle_count": 1,
+      "highest_obstacle_top": 0.35,
+      "clearance": 0.045,
+      "required_cube_center_z": 0.42,
+      "required_ee_z": 0.4029,
+      "legacy_lift_ee_z": 0.505,
+      "minimum_transit_ee_z": 0.55,
+      "selected_ee_z": 0.55,
+      "lift_position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.55
+      ],
+      "transit_position": [
+        0.5,
+        0.0,
+        0.55
+      ]
+    },
+    {
+      "tallest_tower_count": 1,
+      "tallest_obstacle_count": 1,
+      "highest_obstacle_top": 0.35,
+      "clearance": 0.045,
+      "required_cube_center_z": 0.42,
+      "required_ee_z": 0.4029,
+      "legacy_lift_ee_z": 0.505,
+      "minimum_transit_ee_z": 0.55,
+      "selected_ee_z": 0.55,
+      "lift_position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.55
+      ],
+      "transit_position": [
+        0.49640689768864754,
+        -8.871857558896612e-05,
+        0.55
+      ]
+    }
+  ],
+  "motion_parameters": {
+    "GRASP_Z_OFFSET": -0.0171,
+    "APPROACH_HEIGHT": 0.15,
+    "LIFT_HEIGHT": 0.18,
+    "MIN_TRANSIT_HEIGHT": 0.25,
+    "TRANSIT_CLEARANCE": 0.02,
+    "TRANSIT_RETRY_STEP": 0.015,
+    "MOVE_STEPS": 300,
+    "GRIPPER_STEPS": 150,
+    "GRASP_WAIT_STEPS": 150,
+    "RELEASE_WAIT_STEPS": 200,
+    "STABILITY_WAIT_STEPS": 200
+  },
+  "grasp_orientation_strategy": "camera_yaw_with_square_symmetry",
+  "carry_height_strategy": "dynamic_highest_tower_clearance",
+  "placement_verification_strategy": "camera_center_and_optional_yaw_verification",
+  "aborted": true,
+  "abort_reason": "Robot failed during lift. The gripper remains closed because the cube may still be held.",
+  "gripper_commanded_closed": true,
+  "expected_cubes_per_color": 2,
+  "perceived_cubes_per_color": {
+    "red": 2,
+    "green": 2,
+    "blue": 2
+  },
+  "orientation_estimates": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 0,
+      "source_yaw": 0.0,
+      "source_yaw_valid": true,
+      "target_yaw": 0.0,
+      "grasp_yaw_offset": 0.0
+    },
+    {
+      "table": 1,
+      "color": "red",
+      "level": 1,
+      "source_yaw": -0.14189693539486026,
+      "source_yaw_valid": true,
+      "target_yaw": -0.14189693539486026,
+      "grasp_yaw_offset": 0.0
+    }
+  ],
+  "job_geometry": [
+    {
+      "table": 1,
+      "color": "red",
+      "level": 0,
+      "source": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.325
+      ],
+      "nominal_target_xy": [
+        0.5,
+        0.0
+      ],
+      "corrected_target_xy": [
+        0.5,
+        0.0
+      ],
+      "target_z": 0.325,
+      "grasp_position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.3079
+      ],
+      "approach_position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.475
+      ],
+      "lift_position": [
+        0.42199644785492935,
+        0.05951769455864022,
+        0.55
+      ],
+      "transit_position": [
+        0.5,
+        0.0,
+        0.55
+      ],
+      "place_position": [
+        0.5,
+        0.0,
+        0.3079
+      ],
+      "carry_geometry": {
+        "tallest_tower_count": 0,
+        "tallest_obstacle_count": 1,
+        "highest_obstacle_top": 0.35,
+        "clearance": 0.045,
+        "required_cube_center_z": 0.42,
+        "required_ee_z": 0.4029,
+        "legacy_lift_ee_z": 0.505,
+        "minimum_transit_ee_z": 0.55,
+        "selected_ee_z": 0.55,
+        "lift_position": [
+          0.42199644785492935,
+          0.05951769455864022,
+          0.55
+        ],
+        "transit_position": [
+          0.5,
+          0.0,
+          0.55
+        ]
+      }
+    },
+    {
+      "table": 1,
+      "color": "red",
+      "level": 1,
+      "source": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.325
+      ],
+      "nominal_target_xy": [
+        0.5,
+        0.0
+      ],
+      "corrected_target_xy": [
+        0.49640689768864754,
+        -8.871857558896612e-05
+      ],
+      "target_z": 0.375,
+      "grasp_position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.3079
+      ],
+      "approach_position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.475
+      ],
+      "lift_position": [
+        0.6488070431168766,
+        0.3547364767044058,
+        0.55
+      ],
+      "transit_position": [
+        0.49640689768864754,
+        -8.871857558896612e-05,
+        0.55
+      ],
+      "place_position": [
+        0.49640689768864754,
+        -8.871857558896612e-05,
+        0.3579
+      ],
+      "carry_geometry": {
+        "tallest_tower_count": 1,
+        "tallest_obstacle_count": 1,
+        "highest_obstacle_top": 0.35,
+        "clearance": 0.045,
+        "required_cube_center_z": 0.42,
+        "required_ee_z": 0.4029,
+        "legacy_lift_ee_z": 0.505,
+        "minimum_transit_ee_z": 0.55,
+        "selected_ee_z": 0.55,
+        "lift_position": [
+          0.6488070431168766,
+          0.3547364767044058,
+          0.55
+        ],
+        "transit_position": [
+          0.49640689768864754,
+          -8.871857558896612e-05,
+          0.55
+        ]
+      }
+    }
+  ],
+  "not_completed": 5,
+  "all_jobs_completed": false
+}

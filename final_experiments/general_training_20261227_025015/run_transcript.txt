@@ -1,0 +1,30 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227025015
+Username: ALEX01\alexa
+RunAs User: ALEX01\alexa
+Configuration Name: 
+Machine: ALEX01 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\PyCharm 2024.3.1.1\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+Process ID: 43812
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== MTCTC GENERAL OPENEvolve EXPERIMENT ===
+Run root: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_025015
+Training: 2 iterations; seeds 0,7,17,42; k=1,2,3
+Final evaluation: 1 seeds per k; k=1,2,3,4
+Video retention: final placement > 45 percent
+
+
+PS>TerminatingError(run_final_experiment.ps1): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: OpenEvolve training failed with exit code 1"
+**********************
+Windows PowerShell transcript end
+End time: 20261227025249
+**********************

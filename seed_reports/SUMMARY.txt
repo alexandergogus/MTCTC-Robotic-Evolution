@@ -1,0 +1,100 @@
+SEED 0: FAIL/UNKNOWN
+  Completed: 0/6
+  assignment: {'red': 1, 'green': 2, 'blue': 2}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.513684114212621, 0.3784183891874819, 0.325], 'centroid_uv': [324.10035842293905, 66.60931899641577], 'pixel_area': 279, 'bbox': [316, 57, 18, 21], 'confidence': 0.9028648138046265, 'yaw': -1.441853584
+    - stack_height_errors: {'red': 0.05012555706296723, 'green': 0.05012555706296734, 'blue': 0.050125557062967285}
+    - max_xy_errors: {'red': 0.2565235640013402, 'green': 0.24039710480707524, 'blue': 0.13097921659761558}
+    - tower_center_errors: {'red': 0.10415213382879829, 'green': 0.17685949233399062, 'blue': 0.12388387949439693}
+    - placements: [{'color': 'red', 'position': [0.41251895176823605, 0.2411460244089076, 0.32487444293703277], 'target_table': 1, 'actual_table': 2, 'inside_table': True, 'xy_error': 0.2565235640013402, 'tilt_degrees': 0.0, 'linear_speed': 1.7057558206141
+
+SEED 1: FAIL/UNKNOWN
+  Completed: 1/6
+  assignment: {'red': 1, 'green': 0, 'blue': 0}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.5118790134129402, -0.023405184843317647, 0.325], 'centroid_uv': [323.5594713656388, 187.01321585903085], 'pixel_area': 227, 'bbox': [316, 179, 17, 17], 'confidence': 0.9229325652122498, 'yaw': 0.0, 'y
+    - stack_height_errors: {'red': 0.05012555706296734, 'green': 0.050125557062967285, 'blue': 0.05012555706296734}
+    - max_xy_errors: {'red': 0.17930503403306416, 'green': 0.38241066895503467, 'blue': 0.15943542594076385}
+    - tower_center_errors: {'red': 0.0849550377955387, 'green': 0.20358120547311936, 'blue': 0.13685308608953609}
+    - placements: [{'color': 'red', 'position': [0.6711762009158662, -0.053376057081891366, 0.32487444293703266], 'target_table': 1, 'actual_table': 1, 'inside_table': True, 'xy_error': 0.17930503403306416, 'tilt_degrees': 0.0, 'linear_speed': 1.5770337508
+
+SEED 2: FAIL/UNKNOWN
+  Completed: 6/6
+  assignment: {'red': 0, 'green': 0, 'blue': 0}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.5682432841198176, -0.3254562571783347, 0.325], 'centroid_uv': [340.4486692015209, 277.5209125475285], 'pixel_area': 263, 'bbox': [332, 268, 18, 21], 'confidence': 0.9101601243019104, 'yaw': 0.0, 'yaw_
+    - stack_height_errors: {'red': 0.05012555706296745, 'green': 0.0005490593543739375, 'blue': 0.00048349143106785064}
+    - max_xy_errors: {'red': 0.07452574162365243, 'green': 0.008494168528446387, 'blue': 0.0073210204471665236}
+    - tower_center_errors: {'red': 0.047262246909152816, 'green': 0.003056997885221215, 'blue': 0.005731377991675337}
+    - placements: [{'color': 'red', 'position': [0.42787381566293897, -0.29124101022091825, 0.32487444293703255], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.07452574162365243, 'tilt_degrees': 90.00000001320544, 'linear_speed'
+
+SEED 3: FAIL/UNKNOWN
+  Completed: 1/6
+  assignment: {'red': 0, 'green': 0, 'blue': 0}
+  Important messages:
+    - {'detections': [{'color': 'blue', 'position': [0.5731556710235415, 0.28063754972119215, 0.325], 'centroid_uv': [341.92063492063494, 95.90873015873017], 'pixel_area': 252, 'bbox': [335, 88, 15, 17], 'confidence': 0.9010965824127197, 'yaw': 1.455290980
+    - stack_height_errors: {'red': 0.05012555706296734, 'green': 0.05012555706296651, 'blue': 0.050125557062967174}
+    - max_xy_errors: {'red': 0.6726675917951727, 'green': 0.09689030032416437, 'blue': 0.49950448524586744}
+    - tower_center_errors: {'red': 0.3254447147267858, 'green': 0.07860247536724628, 'blue': 0.2212613641450221}
+    - placements: [{'color': 'red', 'position': [0.39998799527084955, 0.3551911664789103, 0.32487444293703266], 'target_table': 0, 'actual_table': 2, 'inside_table': True, 'xy_error': 0.6726675917951727, 'tilt_degrees': 0.0, 'linear_speed': 1.5470492132039
+
+SEED 4: FAIL/UNKNOWN
+  Completed: 5/6
+  assignment: {'red': 2, 'green': 0, 'blue': 2}
+  failures: [{'table': 2, 'color': 'blue', 'level': 1, 'stage': 'place', 'position': [0.4969023471988027, 0.4007646103578902, 0.3579]}]
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.6390444552771408, 0.009709808329409302, 0.325], 'centroid_uv': [361.66379310344826, 177.0905172413793], 'pixel_area': 232, 'bbox': [353, 168, 19, 20], 'confidence': 0.9141155481338501, 'yaw': 0.0, 'ya
+    - stack_height_errors: {'red': 0.00048771716209128346, 'green': 0.00047780460328411545, 'blue': 0.050125557071408144}
+    - max_xy_errors: {'red': 0.008484133559913733, 'green': 0.007359329156018494, 'blue': 0.058265113599759936}
+    - tower_center_errors: {'red': 0.005092190500001732, 'green': 0.006374860999640596, 'blue': 0.029296874205798813}
+    - placements: [{'color': 'red', 'position': [0.49413057178237546, 0.3038737993290615, 0.3745122828379087], 'target_table': 2, 'actual_table': 2, 'inside_table': True, 'xy_error': 0.008484133559913733, 'tilt_degrees': 0.14444272093405297, 'linear_speed'
+
+SEED 5: FAIL/UNKNOWN
+  Completed: 6/6
+  assignment: {'red': 2, 'green': 0, 'blue': 0}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.32470064881660043, -0.23289379853435213, 0.325], 'centroid_uv': [267.47265625, 249.78515625], 'pixel_area': 256, 'bbox': [258, 240, 20, 21], 'confidence': 0.9139363765716553, 'yaw': 0.9864997463191392
+    - stack_height_errors: {'red': 0.00048198389346310044, 'green': 0.0005196450375620221, 'blue': 0.0004816358711217106}
+    - max_xy_errors: {'red': 0.004709987316976652, 'green': 0.01863958461341797, 'blue': 0.004907788951012979}
+    - tower_center_errors: {'red': 0.004079572120975703, 'green': 0.011358266411834144, 'blue': 0.0038972891587933166}
+    - placements: [{'color': 'red', 'position': [0.4973737542038291, 0.3060901645118783, 0.3247618754228597], 'target_table': 2, 'actual_table': 2, 'inside_table': True, 'xy_error': 0.004709987316976652, 'tilt_degrees': 0.04505126055932641, 'linear_speed':
+
+SEED 6: PASS
+  Completed: 6/6
+  assignment: {'red': 1, 'green': 0, 'blue': 1}
+  Important messages:
+    - {'detections': [{'color': 'red', 'position': [0.6841053039723805, 0.023063830462413993, 0.325], 'centroid_uv': [375.165991902834, 173.08906882591094], 'pixel_area': 247, 'bbox': [367, 164, 19, 20], 'confidence': 0.9110195636749268, 'yaw': 0.0, 'yaw_v
+    - stack_height_errors: {'red': 0.00037154166623443174, 'green': 0.0005003929277312413, 'blue': 0.0005078149490360673}
+    - max_xy_errors: {'red': 0.006826867146976966, 'green': 0.007032596753107426, 'blue': 0.023170565062705237}
+    - tower_center_errors: {'red': 0.004374567828030073, 'green': 0.003642157356334774, 'blue': 0.015432737252950036}
+    - placements: [{'color': 'red', 'position': [0.49793925659724647, -0.0019768022220605364, 0.3247620390491743], 'target_table': 1, 'actual_table': 1, 'inside_table': True, 'xy_error': 0.002855592827616652, 'tilt_degrees': 0.05522549502862094, 'linear_sp
+
+SEED 7: PASS
+  Completed: 6/6
+  assignment: {'red': 1, 'green': 1, 'blue': 1}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.4129384209099908, 0.2771859981988281, 0.325], 'centroid_uv': [293.9125475285171, 96.94296577946768], 'pixel_area': 263, 'bbox': [286, 88, 18, 20], 'confidence': 0.913377046585083, 'yaw': 0.0, 'yaw_val
+    - stack_height_errors: {'red': 0.0005506346468004963, 'green': 0.00048160497405053126, 'blue': 0.0004914816890952411}
+    - max_xy_errors: {'red': 0.021239244440026988, 'green': 0.00702221354765419, 'blue': 0.006191406208205503}
+    - tower_center_errors: {'red': 0.013475982362175643, 'green': 0.005939290166249286, 'blue': 0.004684648046948696}
+    - placements: [{'color': 'red', 'position': [0.4787608474057881, 6.246169225826888e-05, 0.3744493653531995], 'target_table': 1, 'actual_table': 1, 'inside_table': True, 'xy_error': 0.021239244440026988, 'tilt_degrees': 0.46747921523033636, 'linear_spee
+
+SEED 8: PASS
+  Completed: 6/6
+  assignment: {'red': 0, 'green': 1, 'blue': 2}
+  Important messages:
+    - {'detections': [{'color': 'green', 'position': [0.404696361070808, -0.044630996379010364, 0.325], 'centroid_uv': [291.4177215189873, 193.39240506329114], 'pixel_area': 237, 'bbox': [283, 185, 18, 18], 'confidence': 0.9385596513748169, 'yaw': 0.0, 'ya
+    - stack_height_errors: {'red': 0.0004900537999745769, 'green': 0.00048552505415294656, 'blue': 0.00048360285157422744}
+    - max_xy_errors: {'red': 0.006468792225178525, 'green': 0.0064119414052188715, 'blue': 0.005744187002164713}
+    - tower_center_errors: {'red': 0.004498801747968953, 'green': 0.0039943044102769484, 'blue': 0.0030844537518207407}
+    - placements: [{'color': 'red', 'position': [0.4936278144855341, -0.30888621159021956, 0.3745099462000254], 'target_table': 0, 'actual_table': 0, 'inside_table': True, 'xy_error': 0.006468792225178525, 'tilt_degrees': 0.16104726341878392, 'linear_speed
+
+SEED 9: FAIL/UNKNOWN
+  Completed: 1/6
+  assignment: {'red': 1, 'green': 2, 'blue': 0}
+  Important messages:
+    - {'detections': [{'color': 'red', 'position': [0.4152414510984574, 0.01796516591624502, 0.325], 'centroid_uv': [294.6166666666667, 174.62083333333334], 'pixel_area': 240, 'bbox': [287, 167, 17, 17], 'confidence': 0.9191780090332031, 'yaw': 0.0, 'yaw_v
+    - stack_height_errors: {'red': 0.05012555706296745, 'green': 0.05012555706296723, 'blue': 0.050125557062967285}
+    - max_xy_errors: {'red': 0.05730494384468339, 'green': 0.19921842184440158, 'blue': 0.5662776525995221}
+    - tower_center_errors: {'red': 0.029516822662166608, 'green': 0.1805878381347967, 'blue': 0.2198037051298967}
+    - placements: [{'color': 'red', 'position': [0.49849084868130245, -0.0014561261184572805, 0.3248744429370325], 'target_table': 1, 'actual_table': 1, 'inside_table': True, 'xy_error': 0.0020971029959398835, 'tilt_degrees': 0.0, 'linear_speed': 1.7078702

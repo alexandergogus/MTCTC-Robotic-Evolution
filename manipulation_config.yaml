@@ -1,0 +1,43 @@
+max_iterations: 10
+random_seed: 42
+checkpoint_interval: 2
+log_level: "INFO"
+diff_based_evolution: true
+full_rewrite_probability: 0.0
+max_code_length: 12000
+enforce_evolve_blocks: true
+early_stopping_patience: 5
+convergence_threshold: 0.001
+
+llm:
+  models:
+    - name: "openai/gpt-oss-120b"
+      weight: 1.0
+  api_base: "https://api.groq.com/openai/v1"
+  api_key: ${GROQ_API_KEY}
+  temperature: 0.6
+  max_tokens: 8000
+  timeout: 180
+  retries: 3
+  retry_delay: 5
+
+database:
+  population_size: 30
+  num_islands: 3
+  migration_interval: 5
+
+evaluator:
+  cascade_evaluation: false
+  use_llm_feedback: false
+  enable_artifacts: true
+
+prompt:
+  system_message: >-
+    Optimize the MTCTC manipulation diagnostic. Only edit inside EVOLVE-BLOCK
+    markers. Preserve get_motion_parameters() and choose_grasp_orientation()
+    signatures. The orientation chooser receives only IK feasibility flags
+    and numerical residuals. It must return an index feasible at BOTH source
+    and destination, or None. Motion parameters are bounded by the evaluator.
+    Do not access files, environment objects, simulator state, cube positions,
+    metadata, RGB frames, network or hidden state. Do not weaken evaluation
+    thresholds. Optimize robust multi-seed physical completion.

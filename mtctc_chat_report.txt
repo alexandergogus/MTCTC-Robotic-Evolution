@@ -1,0 +1,30 @@
+MTCTC MULTI-SEED DIAGNOSTIC REPORT
+Please compare seeds and identify common failure causes.
+=======================================================
+
+SEED FILE MISSING: .\seed_0.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_1.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_2.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_3.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_4.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_5.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_6.txt
+---------------------------------------------
+
+SEED FILE MISSING: .\seed_7.txt
+---------------------------------------------
+
+=======================================================
+END OF REPORT

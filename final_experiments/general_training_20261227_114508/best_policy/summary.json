@@ -1,0 +1,338 @@
+[
+  {
+    "k": 1,
+    "cubes_per_episode": 3,
+    "episodes": 10,
+    "completed_runs": 10,
+    "error_runs": 0,
+    "full_task_success_count": 3,
+    "full_task_success_pct": 30.0,
+    "vision": {
+      "detection_precision_pct": {
+        "mean": 95.0,
+        "std": 10.540925533894598,
+        "n": 10
+      },
+      "detection_recall_pct": {
+        "mean": 90.0,
+        "std": 16.101529717988264,
+        "n": 10
+      },
+      "detection_f1_pct": {
+        "mean": 91.14285714285714,
+        "std": 9.566570669598237,
+        "n": 10
+      },
+      "color_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "table_mapping_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "mean_world_position_error_m": {
+        "mean": 0.005704378301639191,
+        "std": 0.004119501949467254,
+        "n": 10
+      }
+    },
+    "mechanics": {
+      "final_placement_success_pct": {
+        "mean": 66.66666666666667,
+        "std": 27.216552697590867,
+        "n": 10
+      },
+      "stacking_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "grasp_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "lift_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "transport_retention_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "release_completion_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "mean_final_xy_error_m": {
+        "mean": 0.03988711638715161,
+        "std": 0.031666570458455764,
+        "n": 10
+      },
+      "mean_final_z_error_m": {
+        "mean": 0.0008038108374483635,
+        "std": 0.0014310882380099462,
+        "n": 10
+      }
+    },
+    "videos_saved": 7
+  },
+  {
+    "k": 2,
+    "cubes_per_episode": 6,
+    "episodes": 10,
+    "completed_runs": 10,
+    "error_runs": 0,
+    "full_task_success_count": 0,
+    "full_task_success_pct": 0.0,
+    "vision": {
+      "detection_precision_pct": {
+        "mean": 90.11904761904762,
+        "std": 11.308479483947039,
+        "n": 10
+      },
+      "detection_recall_pct": {
+        "mean": 90.0,
+        "std": 8.606629658238706,
+        "n": 10
+      },
+      "detection_f1_pct": {
+        "mean": 89.42224442224442,
+        "std": 6.1863323020693315,
+        "n": 10
+      },
+      "color_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "table_mapping_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "mean_world_position_error_m": {
+        "mean": 0.005692456678900081,
+        "std": 0.0025401187961830514,
+        "n": 10
+      }
+    },
+    "mechanics": {
+      "final_placement_success_pct": {
+        "mean": 51.66666666666667,
+        "std": 19.95364999563108,
+        "n": 10
+      },
+      "stacking_success_pct": {
+        "mean": 40.0,
+        "std": 21.0818510677892,
+        "n": 10
+      },
+      "grasp_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "lift_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "transport_retention_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "release_completion_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "mean_final_xy_error_m": {
+        "mean": 0.060724453902010485,
+        "std": 0.01788028850604902,
+        "n": 10
+      },
+      "mean_final_z_error_m": {
+        "mean": 0.02038414383835658,
+        "std": 0.02018747509304729,
+        "n": 10
+      }
+    },
+    "videos_saved": 7
+  },
+  {
+    "k": 3,
+    "cubes_per_episode": 9,
+    "episodes": 10,
+    "completed_runs": 10,
+    "error_runs": 0,
+    "full_task_success_count": 0,
+    "full_task_success_pct": 0.0,
+    "vision": {
+      "detection_precision_pct": {
+        "mean": 89.62698412698413,
+        "std": 8.03691338191341,
+        "n": 10
+      },
+      "detection_recall_pct": {
+        "mean": 83.33333333333333,
+        "std": 9.442628728875528,
+        "n": 10
+      },
+      "detection_f1_pct": {
+        "mean": 86.10896112831097,
+        "std": 7.447058009592663,
+        "n": 10
+      },
+      "color_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "table_mapping_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "mean_world_position_error_m": {
+        "mean": 0.005041134960896897,
+        "std": 0.001774155893597627,
+        "n": 10
+      }
+    },
+    "mechanics": {
+      "final_placement_success_pct": {
+        "mean": 26.666666666666668,
+        "std": 24.679009257715084,
+        "n": 10
+      },
+      "stacking_success_pct": {
+        "mean": 15.000000000000002,
+        "std": 22.838671990104963,
+        "n": 10
+      },
+      "grasp_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "lift_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "transport_retention_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "release_completion_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "mean_final_xy_error_m": {
+        "mean": 0.13348346786028514,
+        "std": 0.0980606164181729,
+        "n": 10
+      },
+      "mean_final_z_error_m": {
+        "mean": 0.04014269269812527,
+        "std": 0.015353222924979622,
+        "n": 10
+      }
+    },
+    "videos_saved": 2
+  },
+  {
+    "k": 4,
+    "cubes_per_episode": 12,
+    "episodes": 10,
+    "completed_runs": 10,
+    "error_runs": 0,
+    "full_task_success_count": 0,
+    "full_task_success_pct": 0.0,
+    "vision": {
+      "detection_precision_pct": {
+        "mean": 87.98437673437674,
+        "std": 6.143944105007078,
+        "n": 10
+      },
+      "detection_recall_pct": {
+        "mean": 82.5,
+        "std": 12.076147288491198,
+        "n": 10
+      },
+      "detection_f1_pct": {
+        "mean": 84.63381401207488,
+        "std": 7.556732299615657,
+        "n": 10
+      },
+      "color_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "table_mapping_accuracy_pct": {
+        "mean": 100.0,
+        "std": 0.0,
+        "n": 10
+      },
+      "mean_world_position_error_m": {
+        "mean": 0.00448602221721012,
+        "std": 0.0012924347426939739,
+        "n": 10
+      }
+    },
+    "mechanics": {
+      "final_placement_success_pct": {
+        "mean": 15.833333333333334,
+        "std": 13.292762348894888,
+        "n": 10
+      },
+      "stacking_success_pct": {
+        "mean": 6.666666666666667,
+        "std": 14.054567378526132,
+        "n": 10
+      },
+      "grasp_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "lift_success_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "transport_retention_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "release_completion_pct": {
+        "mean": null,
+        "std": null,
+        "n": 0
+      },
+      "mean_final_xy_error_m": {
+        "mean": 0.11370556055024203,
+        "std": 0.03130664037293656,
+        "n": 10
+      },
+      "mean_final_z_error_m": {
+        "mean": 0.06565753525450396,
+        "std": 0.014695672260956284,
+        "n": 10
+      }
+    },
+    "videos_saved": 0
+  }
+]

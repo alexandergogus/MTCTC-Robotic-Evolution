@@ -1,0 +1,7 @@
+mujoco==4.1.0
+mujoco-menagerie==2026.11.2
+numpy>=1.26
+opencv-python>=4.9
+imageio>=2.34
+imageio-ffmpeg>=0.5
+python-dotenv>=1.0

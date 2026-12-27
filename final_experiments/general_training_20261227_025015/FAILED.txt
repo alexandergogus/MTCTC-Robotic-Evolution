@@ -1,0 +1,8 @@
+﻿OpenEvolve training failed with exit code 1
+At C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\run_final_experiment.ps1:51 char:32
++ ... DE -ne 0) { throw "OpenEvolve training failed with exit code $LASTEXI ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (OpenEvolve trai...ith exit code 1:String) [], RuntimeException
+    + FullyQualifiedErrorId : OpenEvolve training failed with exit code 1
+ 
+

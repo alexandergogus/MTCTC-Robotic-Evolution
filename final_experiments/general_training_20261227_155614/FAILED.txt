@@ -1,0 +1,8 @@
+﻿episodes.json contains 1 entries; expected 40.
+At C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\run_final_experiment.ps1:251 char:9
++         throw "episodes.json contains $($Episodes.Count) entries; exp ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (episodes.json c...s; expected 40.:String) [], RuntimeException
+    + FullyQualifiedErrorId : episodes.json contains 1 entries; expected 40.
+ 
+

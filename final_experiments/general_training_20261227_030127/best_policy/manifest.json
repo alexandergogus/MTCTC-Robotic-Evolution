@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-12-27T03:02:13+03:00",
+  "program": "C:\\Users\\alexa\\Desktop\\Laboratory\\Computer_Science\\MTCTC_OpenEvolve_withoutRL\\MTCTC_full_implementation\\mtctc_project\\final_experiments\\general_training_20261227_030127\\openevolve\\best_program.py",
+  "program_sha256": "7d30b31e7be91182bb6a8b6300884d655e0ffa2fb2d6e0e7be1d1a35ec845cb7",
+  "yolo_model": "C:\\Users\\alexa\\Desktop\\Laboratory\\Computer_Science\\MTCTC_OpenEvolve_withoutRL\\MTCTC_full_implementation\\mtctc_project\\runs\\segment\\runs\\mtctc\\yolo11s_seg_gpu\\weights\\best.pt",
+  "seeds": [
+    100
+  ],
+  "k_values": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "episodes_planned": 4,
+  "video_threshold_pct": 45.0,
+  "video_trigger_metric": "mechanics.final_placement_success_pct",
+  "record_video": true,
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "finished_at": "2026-12-27T03:02:15+03:00",
+  "episodes_completed": 4,
+  "episode_errors": 4
+}

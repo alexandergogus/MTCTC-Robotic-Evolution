@@ -1,0 +1,140 @@
+{
+  "id": "9652ebb5-c058-41b3-9b04-603c2702b113",
+  "generation": 0,
+  "iteration": 0,
+  "timestamp": 1798329698.2913244,
+  "parent_id": null,
+  "metrics": {
+    "combined_score": 0.0,
+    "quality_score": 0.0,
+    "placement_rate": 0.0,
+    "task_success_rate": 0.0,
+    "simulation_steps": 0.0,
+    "episode_count": 12,
+    "error_count": 12,
+    "evaluation_seconds": 6.114643000008073,
+    "train_k_values": [
+      1,
+      2,
+      3
+    ],
+    "train_seeds": [
+      0,
+      7,
+      17,
+      42
+    ],
+    "episode_details": [
+      {
+        "seed": 0,
+        "k": 1,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 7,
+        "k": 1,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 17,
+        "k": 1,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 42,
+        "k": 1,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 0,
+        "k": 2,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 7,
+        "k": 2,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 17,
+        "k": 2,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 42,
+        "k": 2,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 0,
+        "k": 3,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 7,
+        "k": 3,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 17,
+        "k": 3,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      },
+      {
+        "seed": 42,
+        "k": 3,
+        "combined_score": 0.0,
+        "quality_score": 0.0,
+        "placement_rate": 0.0,
+        "task_success": false,
+        "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n"
+      }
+    ]
+  },
+  "language": "python",
+  "saved_at": 1798329726.8875432
+}

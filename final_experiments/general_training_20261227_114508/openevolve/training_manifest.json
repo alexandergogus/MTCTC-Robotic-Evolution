@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-27T11:45:12+0300",
+  "iterations_requested": 15,
+  "train_seeds": [
+    0,
+    7,
+    17,
+    42
+  ],
+  "train_k_values": [
+    1,
+    2,
+    3
+  ],
+  "episodes_per_candidate": 12,
+  "yolo_model": "C:\\Users\\alexa\\Desktop\\Laboratory\\Computer_Science\\MTCTC_OpenEvolve_withoutRL\\MTCTC_full_implementation\\mtctc_project\\runs\\segment\\runs\\mtctc\\yolo11s_seg_gpu\\weights\\best.pt",
+  "yolo_model_sha256": "1cad8cf127b12539a8e52806690c480ea94591afe1e40a0a68261a04548f85f3",
+  "initial_program_sha256": "fdff710caa560432079c0d6a032c493c18e78ca8c4024b8f2a6c57d74fbf4517",
+  "config_sha256": "5fe36acb5a61795d0767b0c7680f4f725ce8ec5b2e7bb7b13cad05a18b0fe25b",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "api_key_source": "GROQ_API_KEY environment variable (value not saved)"
+}

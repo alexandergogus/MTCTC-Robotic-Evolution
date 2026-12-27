@@ -1,0 +1,12 @@
+{
+  "combined_score": 0.7928779943665772,
+  "segmentation_map50_95": 0.6283743458651158,
+  "segmentation_map50": 0.9885256410256411,
+  "precision": 0.9982242840153469,
+  "recall": 0.9983333333333334,
+  "epochs": 5.0,
+  "training_seconds": 319.46654639999906,
+  "weights": "C:\\Users\\alexa\\Desktop\\Laboratory\\Computer_Science\\MTCTC_full_implementation\\mtctc_project\\openevolve_yolo_output\\training_runs\\c418e4bed40a19a6\\train\\weights\\best.pt",
+  "candidate_hash": "c418e4bed40a19a6",
+  "error_count": 0.0
+}

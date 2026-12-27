@@ -1,0 +1,64 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227112925
+Username: ALEX01\alexa
+RunAs User: ALEX01\alexa
+Configuration Name: 
+Machine: ALEX01 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\PyCharm 2024.3.1.1\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+Process ID: 12080
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+============================================
+ MTCTC GENERAL OPENEvolve EXPERIMENT
+============================================
+Run root: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_112925
+Python: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\.venv/Scripts\python.exe
+Model: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\runs\segment\runs\mtctc\yolo11s_seg_gpu\weights\best.pt
+Device: cpu
+Training iterations: 1
+Training seeds: 0,7,17,42
+Training k: 1,2,3
+Test seeds: 1
+First test seed: 900
+Test k: 1,2,3,4
+Video threshold: > 45 percent
+Source snapshot saved.
+
+[1/5] Running preflight...
+
+
+[2/5] Starting OpenEvolve...
+
+Training result validation passed.
+
+[3/5] Evaluating initial baseline policy...
+
+Benchmark validation passed: 4 episodes.
+
+[4/5] Evaluating evolved policy...
+
+Benchmark validation passed: 4 episodes.
+
+[5/5] Saving experiment metadata...
+
+
+============================================
+ EXPERIMENT COMPLETED SUCCESSFULLY
+============================================
+Results: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_112925
+Baseline: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_112925\baseline_policy
+Evolved: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_112925\best_policy
+Videos: baseline_policy/videos and best_policy/videos
+**********************
+Windows PowerShell transcript end
+End time: 20261227114446
+**********************

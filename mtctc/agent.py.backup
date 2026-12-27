@@ -1,0 +1,1868 @@
+from __future__ import annotations
+
+import os
+from pathlib import Path
+from typing import Any
+
+import cv2
+import numpy as np
+
+from .yolo_perception import YOLOPerception
+from .planning import assign_colors, order_objects, tower_position_xy
+from .evolved_manipulation import get_motion_parameters
+from .placement_geometry import (
+    find_tower_top_detection,
+    plan_next_placement,
+)
+
+
+# ---------------------------------------------------------------------
+# Robot and camera configuration
+# ---------------------------------------------------------------------
+
+HAND_ORIENTATION = [
+    0.0,
+    0.7071067811865476,
+    0.7071067811865476,
+    0.0,
+]
+
+OBSERVATION_POSE = np.array([0.18, 0.0, 0.65], dtype=float)
+
+OBSERVATION_RETREAT_HEIGHT = 0.20
+OBSERVATION_WAIT_STEPS = 150
+
+CAMERA_Z = 1.85
+
+# ---------------------------------------------------------------------
+# Initial perception
+# ---------------------------------------------------------------------
+
+INITIAL_SCAN_FRAMES = 5
+INITIAL_SCAN_WAIT_STEPS = 60
+
+DETECTION_FUSION_DISTANCE = 0.022
+MIN_DETECTION_AREA = 60
+MIN_DETECTION_CONFIDENCE = 0.25
+
+# ---------------------------------------------------------------------
+# Grasp verification
+# ---------------------------------------------------------------------
+
+GRASP_VERIFY_FRAMES = 3
+GRASP_VERIFY_WAIT_STEPS = 50
+GRASP_SOURCE_RADIUS = 0.040
+MIN_GRASP_ABSENT_FRAMES = 2
+
+# ---------------------------------------------------------------------
+# Tower verification
+# ---------------------------------------------------------------------
+
+TOWER_VERIFY_FRAMES = 3
+TOWER_VERIFY_WAIT_STEPS = 60
+MIN_TOWER_VERIFY_FRAMES = 2
+
+TOWER_MAX_CENTER_VARIATION = 0.020
+
+# The expected projected area grows as the cube is placed higher
+# and becomes closer to the overhead camera.
+TOWER_AREA_SAFETY_FACTOR = 0.92
+TOWER_MIN_AREA_GROWTH = 1.02
+
+
+# =====================================================================
+# Restricted robot API
+# =====================================================================
+
+class AgentRobotAPI:
+    """Restricted interface available to the policy.
+
+    This wrapper deliberately exposes no MuJoCo model/data or oracle state.
+    """
+
+    def __init__(self, env):
+        self._env = env
+        self.cfg = env.cfg
+
+    def observe_rgb(self):
+        return self._env.observe_rgb()
+
+    def move_ee(self, position, steps=None, orientation_wxyz=None):
+        if steps is None:
+            steps = self.cfg.move_steps
+
+        return self._env.move_ee(
+            position,
+            steps=steps,
+            orientation_wxyz=orientation_wxyz,
+        )
+
+    def set_gripper(self, opened, steps=None):
+        if steps is None:
+            steps = self.cfg.gripper_steps
+
+        return self._env.set_gripper(opened, steps=steps)
+
+    def wait(self, steps=100):
+        return self._env.wait(steps=steps)
+
+
+# =====================================================================
+# MTCTC agent
+# =====================================================================
+
+class MTCTCAgent:
+    """Camera-driven MTCTC reference agent.
+
+    Policy inputs:
+      - RGB camera observations
+      - restricted robot API
+      - public task configuration
+
+    The policy does not access MuJoCo state, model/data, cube_states,
+    or oracle_state().
+    """
+
+    def __init__(self, env):
+        if isinstance(env, AgentRobotAPI):
+            self.robot = env
+        else:
+            self.robot = AgentRobotAPI(env)
+
+        self.cfg = self.robot.cfg
+
+        self.motion_parameters = get_motion_parameters()
+
+        self.move_steps = int(
+            self.motion_parameters["MOVE_STEPS"]
+        )
+
+        self.gripper_steps = int(
+            self.motion_parameters["GRIPPER_STEPS"]
+        )
+
+        model_path = Path(
+            os.getenv(
+                "MTCTC_YOLO_MODEL",
+                "openevolve_yolo_output/training_runs/"
+                "bf4a159170c02430/train/weights/best.pt",
+            )
+        )
+
+        if not model_path.is_absolute():
+            model_path = Path.cwd() / model_path
+
+        if not model_path.exists():
+            raise FileNotFoundError(
+                f"YOLO model not found: {model_path}\n"
+                "Set MTCTC_YOLO_MODEL to the path of best.pt."
+            )
+
+        device = os.getenv("MTCTC_DEVICE", "0")
+
+        self.perception = YOLOPerception(
+            model_path=str(model_path),
+            width=self.cfg.image_width,
+            height=self.cfg.image_height,
+            camera_xyz=(0.50, 0.0, CAMERA_Z),
+            fovy_deg=self.cfg.camera_fovy_deg,
+            table_z=self.cfg.table_top,
+            cube_half=self.cfg.cube_half,
+            table_centers=self.cfg.table_centers,
+            confidence=MIN_DETECTION_CONFIDENCE,
+            device=device,
+        )
+
+    # =================================================================
+    # Basic RGB perception
+    # =================================================================
+
+    def scan(self, debug_filename="debug_rgb.png"):
+        """Capture one RGB image and return YOLO detections."""
+
+        rgb = self.robot.observe_rgb()
+
+        if rgb is None:
+            return []
+
+        image = np.asarray(rgb)
+
+        if image.ndim != 3 or image.shape[2] < 3:
+            return []
+
+        image = image[:, :, :3]
+
+        try:
+            cv2.imwrite(
+                debug_filename,
+                cv2.cvtColor(image, cv2.COLOR_RGB2BGR),
+            )
+        except (ValueError, cv2.error):
+            pass
+
+        detections = self.perception.detect(image)
+
+        for detection in detections:
+            if detection.get("centroid_uv") is not None:
+                continue
+
+            bbox = detection.get("bbox")
+
+            if bbox is None:
+                continue
+
+            bbox = np.asarray(bbox, dtype=float)
+
+            if bbox.shape != (4,) or not np.all(np.isfinite(bbox)):
+                continue
+
+            x, y, width, height = bbox
+
+            detection["centroid_uv"] = [
+                float(x + 0.5 * width),
+                float(y + 0.5 * height),
+            ]
+
+        return detections
+
+    # =================================================================
+    # Initial camera positioning
+    # =================================================================
+
+    def _move_to_initial_observation_pose(self, log):
+        """Move the arm away from the camera view before initial scanning."""
+
+        result = self.robot.move_ee(
+            OBSERVATION_POSE.tolist(),
+            steps=self.move_steps,
+            orientation_wxyz=HAND_ORIENTATION,
+        )
+
+        if result is False:
+            log["observation_warnings"].append({
+                "stage": "initial_observation_pose",
+                "reason": (
+                    "Could not reach the dedicated initial observation "
+                    "pose. Scanning will continue from the current pose."
+                ),
+            })
+            return False
+
+        self.robot.wait(steps=OBSERVATION_WAIT_STEPS)
+        return True
+
+    # =================================================================
+    # Detection utilities
+    # =================================================================
+
+    @staticmethod
+    def _detection_position(detection):
+        try:
+            position = np.asarray(
+                detection.get("position"),
+                dtype=float,
+            )
+
+            if position.shape != (3,):
+                return None
+
+            if not np.all(np.isfinite(position)):
+                return None
+
+            return position
+
+        except (TypeError, ValueError):
+            return None
+
+    @staticmethod
+    def _detection_score(detection):
+        try:
+            confidence = float(
+                detection.get("confidence", 0.0)
+            )
+            area = float(
+                detection.get("pixel_area", 0.0)
+            )
+        except (TypeError, ValueError):
+            return -float("inf")
+
+        if not np.isfinite(confidence) or not np.isfinite(area):
+            return -float("inf")
+
+        return confidence + 0.0001 * area
+
+    # =================================================================
+    # Multi-frame detection fusion
+    # =================================================================
+
+    def _fuse_detections(self, frame_detections):
+        """Merge repeated RGB observations into distinct cube hypotheses.
+
+        Association uses:
+          - same predicted color
+          - nearby RGB-derived world positions
+          - at most one detection from each frame per cluster
+
+        The last condition is important: two different cubes of the
+        same color must not be merged merely because they are close.
+        """
+
+        clusters = []
+
+        for frame_index, detections in enumerate(frame_detections):
+            for detection in detections:
+                color = str(
+                    detection.get("color", "")
+                ).lower()
+
+                if color not in ("red", "green", "blue"):
+                    continue
+
+                position = self._detection_position(detection)
+
+                if position is None:
+                    continue
+
+                try:
+                    confidence = float(
+                        detection.get("confidence", 0.0)
+                    )
+                    area = int(
+                        detection.get("pixel_area", 0)
+                    )
+                except (TypeError, ValueError):
+                    continue
+
+                if (
+                    confidence < MIN_DETECTION_CONFIDENCE
+                    or area < MIN_DETECTION_AREA
+                ):
+                    continue
+
+                best_cluster = None
+                best_distance = float("inf")
+
+                for cluster in clusters:
+                    if cluster["color"] != color:
+                        continue
+
+                    # Never merge two detections from the same frame.
+                    if frame_index in cluster["frame_indices"]:
+                        continue
+
+                    cluster_position = np.asarray(
+                        cluster["position"],
+                        dtype=float,
+                    )
+
+                    distance = float(
+                        np.linalg.norm(
+                            position[:2] - cluster_position[:2]
+                        )
+                    )
+
+                    if (
+                        distance <= DETECTION_FUSION_DISTANCE
+                        and distance < best_distance
+                    ):
+                        best_cluster = cluster
+                        best_distance = distance
+
+                candidate = dict(detection)
+                candidate["_frame_index"] = int(frame_index)
+
+                if best_cluster is None:
+                    clusters.append({
+                        "color": color,
+                        "position": position.tolist(),
+                        "best": candidate,
+                        "observations": [candidate],
+                        "frame_indices": {int(frame_index)},
+                    })
+                    continue
+
+                best_cluster["observations"].append(candidate)
+                best_cluster["frame_indices"].add(
+                    int(frame_index)
+                )
+
+                if (
+                    self._detection_score(candidate)
+                    > self._detection_score(best_cluster["best"])
+                ):
+                    best_cluster["best"] = candidate
+
+                positions = [
+                    self._detection_position(item)
+                    for item in best_cluster["observations"]
+                ]
+
+                positions = [
+                    item for item in positions
+                    if item is not None
+                ]
+
+                best_cluster["position"] = np.mean(
+                    np.asarray(positions, dtype=float),
+                    axis=0,
+                ).tolist()
+
+        fused = []
+
+        for cluster in clusters:
+            detection = dict(cluster["best"])
+
+            detection["position"] = list(
+                cluster["position"]
+            )
+
+            detection["observation_count"] = len(
+                cluster["observations"]
+            )
+
+            detection["observed_frame_count"] = len(
+                cluster["frame_indices"]
+            )
+
+            fused.append(detection)
+
+        return fused
+
+    def _initial_scan(self, log):
+        """Capture and fuse several RGB frames from the clear pose."""
+
+        self._move_to_initial_observation_pose(log)
+
+        frame_detections = []
+
+        for frame_index in range(INITIAL_SCAN_FRAMES):
+            if frame_index > 0:
+                self.robot.wait(
+                    steps=INITIAL_SCAN_WAIT_STEPS
+                )
+
+            filename = (
+                "debug_initial_rgb.png"
+                if frame_index == 0
+                else f"debug_initial_rgb_{frame_index}.png"
+            )
+
+            detections = self.scan(
+                debug_filename=filename
+            )
+
+            frame_detections.append(detections)
+
+            log["initial_scan_frames"].append({
+                "frame": frame_index,
+                "detection_count": len(detections),
+            })
+
+        fused = self._fuse_detections(
+            frame_detections
+        )
+
+        log["initial_raw_detection_count"] = sum(
+            len(frame) for frame in frame_detections
+        )
+
+        log["initial_fused_detection_count"] = len(
+            fused
+        )
+
+        log["initial_fused_detections"] = fused
+
+        return fused
+
+    # =================================================================
+    # Inventory validation
+    # =================================================================
+
+    def _expected_cubes_per_color(self):
+        """Read the public benchmark inventory configuration."""
+
+        value = getattr(
+            self.cfg,
+            "cubes_per_color",
+            None,
+        )
+
+        if value is None:
+            raise AttributeError(
+                "MTCTC configuration does not expose "
+                "cubes_per_color. The agent cannot validate "
+                "the expected inventory."
+            )
+
+        value = int(value)
+
+        if value <= 0:
+            raise ValueError(
+                f"Invalid cubes_per_color value: {value}"
+            )
+
+        return value
+
+    def _validate_inventory(self, detections, log):
+        expected = self._expected_cubes_per_color()
+
+        counts = {
+            "red": 0,
+            "green": 0,
+            "blue": 0,
+        }
+
+        for detection in detections:
+            color = str(
+                detection.get("color", "")
+            ).lower()
+
+            if color in counts:
+                counts[color] += 1
+
+        log["expected_cubes_per_color"] = expected
+        log["perceived_cubes_per_color"] = dict(counts)
+
+        errors = {}
+
+        for color, count in counts.items():
+            if count != expected:
+                errors[color] = {
+                    "expected": expected,
+                    "detected": count,
+                    "difference": count - expected,
+                }
+
+        log["inventory_validation"] = {
+            "valid": not errors,
+            "errors": errors,
+        }
+
+        return not errors
+
+    # =================================================================
+    # Grasp orientation
+    # =================================================================
+
+    @staticmethod
+    def _orientation_for_detection(detection):
+        """Use a fixed, conservative grasp orientation.
+
+        YOLO mask yaw is not used for the grasp in this baseline.
+        This avoids propagating uncertain orientation estimates into
+        the end-effector pose.
+        """
+
+        return HAND_ORIENTATION.copy()
+
+    # =================================================================
+    # Movement and waits
+    # =================================================================
+
+    def _move(
+        self,
+        position,
+        orientation,
+        stage,
+        job,
+        log,
+        steps=None,
+    ):
+        if steps is None:
+            steps = self.move_steps
+
+        try:
+            position = np.asarray(
+                position,
+                dtype=float,
+            )
+        except (TypeError, ValueError):
+            position = np.asarray([], dtype=float)
+
+        if (
+            position.shape != (3,)
+            or not np.all(np.isfinite(position))
+        ):
+            log["failures"].append({
+                **job,
+                "stage": f"{stage}_invalid_position",
+                "position": position.tolist(),
+            })
+            return False
+
+        result = self.robot.move_ee(
+            position.tolist(),
+            steps=steps,
+            orientation_wxyz=orientation,
+        )
+
+        if result is False:
+            log["failures"].append({
+                **job,
+                "stage": stage,
+                "position": position.tolist(),
+            })
+            return False
+
+        return True
+
+    def _wait(self, parameter_name):
+        steps = int(
+            self.motion_parameters[parameter_name]
+        )
+
+        if steps > 0:
+            self.robot.wait(steps)
+
+    def _transport(self, target, orientation, job, log):
+        """Try the requested transit height and bounded higher retries."""
+
+        target = np.asarray(
+            target,
+            dtype=float,
+        )
+
+        retry_step = float(
+            self.motion_parameters["TRANSIT_RETRY_STEP"]
+        )
+
+        max_retries = 3
+
+        for attempt in range(max_retries + 1):
+            candidate = target.copy()
+            candidate[2] += attempt * retry_step
+
+            stage = (
+                "transport"
+                if attempt == 0
+                else f"transport_retry_{attempt}"
+            )
+
+            if self._move(
+                candidate,
+                orientation,
+                stage,
+                job,
+                log,
+            ):
+                log.setdefault(
+                    "transport_attempts",
+                    [],
+                ).append({
+                    **job,
+                    "attempt": attempt,
+                    "target": candidate.tolist(),
+                    "success": True,
+                })
+
+                return True
+
+            log.setdefault(
+                "transport_attempts",
+                [],
+            ).append({
+                **job,
+                "attempt": attempt,
+                "target": candidate.tolist(),
+                "success": False,
+            })
+
+        return False
+
+    # =================================================================
+    # Grasp verification
+    # =================================================================
+
+    def _verify_grasp(
+        self,
+        source,
+        color,
+        orientation,
+        job,
+        log,
+    ):
+        """Check whether the original source region is clear after lifting.
+
+        This is an RGB-only source-clearance test. It does not prove
+        that the cube is securely held; that would require positive
+        visual evidence of the carried cube or another sensor.
+        """
+
+        source = np.asarray(
+            source,
+            dtype=float,
+        )
+
+        safe_position = source.copy()
+
+        safe_position[2] = max(
+            float(source[2]) + 0.28,
+            float(self.cfg.table_top) + 0.30,
+        )
+
+        if not self._move(
+            safe_position,
+            orientation,
+            "grasp_verification_vertical_retreat",
+            job,
+            log,
+        ):
+            log["grasp_verification"].append({
+                **job,
+                "verified": False,
+                "verification_type": "source_region_clearance_only",
+                "reason": (
+                    "Could not reach the safe height for "
+                    "grasp verification."
+                ),
+            })
+
+            return False
+
+        if not self._move(
+            OBSERVATION_POSE,
+            HAND_ORIENTATION,
+            "grasp_verification_observation_pose",
+            job,
+            log,
+        ):
+            log["grasp_verification"].append({
+                **job,
+                "verified": False,
+                "verification_type": "source_region_clearance_only",
+                "reason": (
+                    "Could not reach the camera observation pose."
+                ),
+            })
+
+            return False
+
+        source_observations = []
+        frame_results = []
+
+        for frame_index in range(GRASP_VERIFY_FRAMES):
+            if frame_index > 0:
+                self.robot.wait(
+                    steps=GRASP_VERIFY_WAIT_STEPS
+                )
+
+            filename = (
+                f"debug_grasp_verify_{job['table']}_"
+                f"{color}_{job['level']}_{frame_index}.png"
+            )
+
+            detections = self.scan(
+                debug_filename=filename
+            )
+
+            matching = []
+
+            for detection in detections:
+                detected_color = str(
+                    detection.get("color", "")
+                ).lower()
+
+                if detected_color != str(color).lower():
+                    continue
+
+                position = self._detection_position(
+                    detection
+                )
+
+                if position is None:
+                    continue
+
+                distance = float(
+                    np.linalg.norm(
+                        position[:2] - source[:2]
+                    )
+                )
+
+                if distance <= GRASP_SOURCE_RADIUS:
+                    matching.append({
+                        "distance": distance,
+                        "confidence": float(
+                            detection.get("confidence", 0.0)
+                        ),
+                        "position": position.tolist(),
+                    })
+
+            source_visible = bool(matching)
+
+            source_observations.append(
+                source_visible
+            )
+
+            frame_results.append({
+                "frame": frame_index,
+                "source_visible": source_visible,
+                "matching_detections": matching,
+            })
+
+        absent_count = sum(
+            not visible
+            for visible in source_observations
+        )
+
+        verified = (
+            absent_count >= MIN_GRASP_ABSENT_FRAMES
+        )
+
+        log["grasp_verification"].append({
+            **job,
+            "verified": verified,
+            "verification_type": "source_region_clearance_only",
+            "source_visible_frames": sum(
+                source_observations
+            ),
+            "source_absent_frames": absent_count,
+            "required_absent_frames": MIN_GRASP_ABSENT_FRAMES,
+            "source_radius": GRASP_SOURCE_RADIUS,
+            "frames": frame_results,
+        })
+
+        return verified
+
+    # =================================================================
+    # Camera observation positioning
+    # =================================================================
+
+    def _prepare_camera_observation(
+        self,
+        place_position,
+        orientation,
+        job,
+        log,
+    ):
+        place_position = np.asarray(
+            place_position,
+            dtype=float,
+        )
+
+        retreat_position = place_position.copy()
+
+        retreat_position[2] = max(
+            float(place_position[2])
+            + OBSERVATION_RETREAT_HEIGHT,
+            float(self.cfg.table_top)
+            + OBSERVATION_RETREAT_HEIGHT,
+        )
+
+        retreat_ok = self._move(
+            retreat_position,
+            orientation,
+            "observation_vertical_retreat",
+            job,
+            log,
+        )
+
+        if not retreat_ok:
+            log["observation_warnings"].append({
+                **job,
+                "reason": (
+                    "Could not complete vertical retreat "
+                    "before observation."
+                ),
+            })
+
+            return False
+
+        observation_ok = self._move(
+            OBSERVATION_POSE,
+            HAND_ORIENTATION,
+            "observation_clear_pose",
+            job,
+            log,
+        )
+
+        if not observation_ok:
+            log["observation_warnings"].append({
+                **job,
+                "reason": (
+                    "Dedicated observation pose was unreachable; "
+                    "scanning from the vertical retreat position."
+                ),
+            })
+
+        self.robot.wait(
+            steps=OBSERVATION_WAIT_STEPS
+        )
+
+        return True
+
+    # =================================================================
+    # Tower observation utilities
+    # =================================================================
+
+    @staticmethod
+    def _detection_signature(detection):
+        """Build a compact signature for diagnostic logging."""
+
+        centroid = detection.get("centroid_uv")
+        bbox = detection.get("bbox")
+
+        if centroid is None or bbox is None:
+            return None
+
+        centroid = np.asarray(
+            centroid,
+            dtype=float,
+        )
+
+        bbox = np.asarray(
+            bbox,
+            dtype=float,
+        )
+
+        if (
+            centroid.shape != (2,)
+            or bbox.shape != (4,)
+            or not np.all(np.isfinite(centroid))
+            or not np.all(np.isfinite(bbox))
+        ):
+            return None
+
+        return {
+            "centroid": centroid.tolist(),
+            "bbox": bbox.tolist(),
+            "area": float(
+                detection.get("pixel_area", 0.0)
+            ),
+        }
+
+    # =================================================================
+    # Tower verification
+    # =================================================================
+
+    def _verify_tower_top(
+        self,
+        table,
+        color,
+        level,
+        nominal_target_xy,
+        target_yaw,
+        tower_centers_xy,
+        tower_yaws,
+        place_position,
+        log,
+    ):
+        """Verify a placement using multiple fresh RGB observations.
+
+        Verification uses:
+          1. A matching color detection near the expected tower.
+          2. Consistent projected XY position across frames.
+          3. Apparent pixel-area growth relative to level zero.
+
+        Pixel area is only an indirect height cue. It is not a
+        substitute for depth sensing or physical contact verification.
+        """
+
+        cube_half = float(
+            self.cfg.cube_half
+        )
+
+        table_top = float(
+            self.cfg.table_top
+        )
+
+        placed_count = int(level) + 1
+
+        top_surface_z = (
+            table_top
+            + 2.0 * cube_half * placed_count
+        )
+
+        job = {
+            "table": int(table),
+            "color": color,
+            "level": int(level),
+        }
+
+        observation_ready = self._prepare_camera_observation(
+            place_position=place_position,
+            orientation=HAND_ORIENTATION,
+            job=job,
+            log=log,
+        )
+
+        if not observation_ready:
+            log["verification_failures"].append({
+                **job,
+                "reason": (
+                    "Could not move to a camera-clear "
+                    "observation position."
+                ),
+            })
+
+            return False
+
+        frame_candidates = []
+
+        for frame_index in range(TOWER_VERIFY_FRAMES):
+            if frame_index > 0:
+                self.robot.wait(
+                    steps=TOWER_VERIFY_WAIT_STEPS
+                )
+
+            detections = self.scan(
+                debug_filename=(
+                    f"debug_verification_{table}_"
+                    f"{color}_{level}_{frame_index}.png"
+                )
+            )
+
+            found = find_tower_top_detection(
+                detections=detections,
+                color=color,
+                nominal_xy=nominal_target_xy,
+                camera_geometry=self.perception.geometry,
+                object_z=top_surface_z,
+                max_distance=0.045,
+                min_confidence=MIN_DETECTION_CONFIDENCE,
+            )
+
+            if found is None:
+                continue
+
+            observed_detection, observed_xyz = found
+
+            observed_xyz = np.asarray(
+                observed_xyz,
+                dtype=float,
+            )
+
+            if (
+                observed_xyz.shape != (3,)
+                or not np.all(np.isfinite(observed_xyz))
+            ):
+                continue
+
+            try:
+                pixel_area = float(
+                    observed_detection.get("pixel_area", 0.0)
+                )
+
+                confidence = float(
+                    observed_detection.get("confidence", 0.0)
+                )
+            except (TypeError, ValueError):
+                continue
+
+            if (
+                not np.isfinite(pixel_area)
+                or pixel_area <= 0
+                or not np.isfinite(confidence)
+            ):
+                continue
+
+            frame_candidates.append({
+                "frame": frame_index,
+                "detection": observed_detection,
+                "xyz": observed_xyz,
+                "pixel_area": pixel_area,
+                "confidence": confidence,
+            })
+
+        if len(frame_candidates) < MIN_TOWER_VERIFY_FRAMES:
+            log["verification_failures"].append({
+                **job,
+                "reason": (
+                    "The tower top was not detected consistently "
+                    "in enough fresh RGB frames."
+                ),
+                "valid_frames": len(frame_candidates),
+                "required_frames": MIN_TOWER_VERIFY_FRAMES,
+                "total_frames": TOWER_VERIFY_FRAMES,
+            })
+
+            return False
+
+        # Use the median to reduce frame-to-frame segmentation noise.
+        centers = np.asarray(
+            [
+                item["xyz"][:2]
+                for item in frame_candidates
+            ],
+            dtype=float,
+        )
+
+        observed_center_xy = np.median(
+            centers,
+            axis=0,
+        )
+
+        center_deviations = np.linalg.norm(
+            centers - observed_center_xy[None, :],
+            axis=1,
+        )
+
+        maximum_center_deviation = float(
+            np.max(center_deviations)
+        )
+
+        if (
+            maximum_center_deviation
+            > TOWER_MAX_CENTER_VARIATION
+        ):
+            log["verification_failures"].append({
+                **job,
+                "reason": (
+                    "Tower-top projected position was inconsistent "
+                    "across verification frames."
+                ),
+                "maximum_center_deviation": (
+                    maximum_center_deviation
+                ),
+                "allowed_center_deviation": (
+                    TOWER_MAX_CENTER_VARIATION
+                ),
+                "frame_centers": centers.tolist(),
+            })
+
+            return False
+
+        observed_area = float(
+            np.median([
+                item["pixel_area"]
+                for item in frame_candidates
+            ])
+        )
+
+        observed_confidence = float(
+            np.median([
+                item["confidence"]
+                for item in frame_candidates
+            ])
+        )
+
+        # Use the highest-confidence frame as the diagnostic image.
+        representative = max(
+            frame_candidates,
+            key=lambda item: item["confidence"],
+        )
+
+        observed_detection = representative["detection"]
+
+        signature = self._detection_signature(
+            observed_detection
+        )
+
+        tower_key = f"{int(table)}:{color}"
+
+        base_areas = log["tower_base_pixel_area"]
+
+        observed_area_ratio = 1.0
+        minimum_area_ratio = 1.0
+        expected_area_ratio = 1.0
+
+        if level == 0:
+            # The first verified cube establishes the reference area.
+            base_areas[tower_key] = observed_area
+
+        else:
+            base_area = base_areas.get(tower_key)
+
+            if base_area is None or base_area <= 0:
+                log["verification_failures"].append({
+                    **job,
+                    "reason": (
+                        "No valid level-zero pixel-area reference "
+                        "exists for this tower."
+                    ),
+                })
+
+                return False
+
+            first_top_z = (
+                table_top + 2.0 * cube_half
+            )
+
+            camera_distance_first = (
+                CAMERA_Z - first_top_z
+            )
+
+            camera_distance_current = (
+                CAMERA_Z - top_surface_z
+            )
+
+            if (
+                camera_distance_first <= 0
+                or camera_distance_current <= 0
+            ):
+                log["verification_failures"].append({
+                    **job,
+                    "reason": (
+                        "Invalid camera-to-tower geometry "
+                        "for the pixel-area check."
+                    ),
+                })
+
+                return False
+
+            expected_area_ratio = (
+                camera_distance_first
+                / camera_distance_current
+            ) ** 2
+
+            observed_area_ratio = (
+                observed_area / float(base_area)
+            )
+
+            minimum_area_ratio = max(
+                TOWER_MIN_AREA_GROWTH,
+                expected_area_ratio
+                * TOWER_AREA_SAFETY_FACTOR,
+            )
+
+            if observed_area_ratio < minimum_area_ratio:
+                log["verification_failures"].append({
+                    **job,
+                    "reason": (
+                        "The detected top does not show enough "
+                        "apparent pixel-area growth to support "
+                        "the expected increase in tower height."
+                    ),
+                    "base_pixel_area": float(base_area),
+                    "observed_pixel_area": observed_area,
+                    "observed_area_ratio": observed_area_ratio,
+                    "expected_area_ratio": expected_area_ratio,
+                    "minimum_area_ratio": minimum_area_ratio,
+                })
+
+                return False
+
+        # The baseline uses a fixed grasp orientation, so the intended
+        # tower yaw is retained instead of trusting uncertain YOLO yaw.
+        observed_yaw = float(target_yaw)
+
+        key = (
+            int(table),
+            str(color),
+        )
+
+        tower_centers_xy.setdefault(
+            key,
+            [],
+        ).append(
+            observed_center_xy.tolist()
+        )
+
+        tower_yaws.setdefault(
+            key,
+            [],
+        ).append(
+            observed_yaw
+        )
+
+        if signature is not None:
+            log["tower_top_signatures"].setdefault(
+                tower_key,
+                [],
+            ).append(signature)
+
+        log["tower_observations"].append({
+            "table": int(table),
+            "color": color,
+            "level": int(level),
+            "observed_center_xy": (
+                observed_center_xy.tolist()
+            ),
+            "observed_yaw": observed_yaw,
+            "top_surface_z": float(top_surface_z),
+            "confidence": observed_confidence,
+            "pixel_area": observed_area,
+            "observed_area_ratio": observed_area_ratio,
+            "expected_area_ratio": expected_area_ratio,
+            "minimum_area_ratio": minimum_area_ratio,
+            "maximum_center_deviation": (
+                maximum_center_deviation
+            ),
+            "valid_verification_frames": len(
+                frame_candidates
+            ),
+            "observation_detection": {
+                "bbox": observed_detection.get("bbox"),
+                "centroid_uv": observed_detection.get(
+                    "centroid_uv"
+                ),
+            },
+        })
+
+        return True
+
+    # =================================================================
+    # Main policy
+    # =================================================================
+
+    def run(self):
+        log: dict[str, Any] = {
+            "detections": [],
+            "count_matrix": None,
+            "assignment": {},
+            "completed": 0,
+            "attempted": 0,
+            "failures": [],
+            "verification_failures": [],
+            "geometry_rejections": [],
+            "observation_warnings": [],
+            "initial_scan_frames": [],
+            "initial_raw_detection_count": 0,
+            "initial_fused_detection_count": 0,
+            "initial_fused_detections": [],
+            "inventory_validation": None,
+            "tower_observations": [],
+            "tower_top_signatures": {},
+            "tower_base_pixel_area": {},
+            "placed_per_tower": {},
+            "grasp_verification": [],
+            "transport_attempts": [],
+            "motion_parameters": dict(
+                self.motion_parameters
+            ),
+            "grasp_orientation_strategy": (
+                "fixed_hand_orientation"
+            ),
+            "aborted": False,
+            "abort_reason": None,
+            "gripper_commanded_closed": False,
+        }
+
+        # -------------------------------------------------------------
+        # 1. Initial RGB scan
+        # -------------------------------------------------------------
+
+        try:
+            detections = self._initial_scan(log)
+
+        except Exception as exc:
+            log["aborted"] = True
+            log["abort_reason"] = (
+                f"Initial RGB perception failed: "
+                f"{type(exc).__name__}: {exc}"
+            )
+            log["not_completed"] = 0
+            return log
+
+        log["detections"] = detections
+
+        # -------------------------------------------------------------
+        # 2. Validate inventory
+        # -------------------------------------------------------------
+
+        try:
+            inventory_valid = self._validate_inventory(
+                detections,
+                log,
+            )
+
+        except (
+            AttributeError,
+            TypeError,
+            ValueError,
+        ) as exc:
+            log["aborted"] = True
+            log["abort_reason"] = (
+                f"Could not validate benchmark inventory: {exc}"
+            )
+            log["not_completed"] = 0
+            return log
+
+        if not inventory_valid:
+            log["aborted"] = True
+            log["abort_reason"] = (
+                "Initial perception inventory does not match "
+                "the configured number of cubes per color. "
+                "No manipulation was started."
+            )
+            log["not_completed"] = 0
+            return log
+
+        # -------------------------------------------------------------
+        # 3. Estimate distribution and build manipulation jobs
+        # -------------------------------------------------------------
+
+        assignment, counts = assign_colors(
+            detections,
+            self.cfg.table_centers,
+        )
+
+        jobs = order_objects(
+            detections,
+            assignment,
+            self.cfg.table_centers,
+        )
+
+        log["count_matrix"] = counts.tolist()
+        log["assignment"] = assignment
+        log["attempted"] = len(jobs)
+
+        expected_total = (
+            3 * self._expected_cubes_per_color()
+        )
+
+        if len(jobs) != expected_total:
+            log["aborted"] = True
+            log["abort_reason"] = (
+                f"Planning produced {len(jobs)} jobs, but "
+                f"the configured inventory requires "
+                f"{expected_total}. No manipulation was started."
+            )
+            log["not_completed"] = 0
+            return log
+
+        if not jobs:
+            log["aborted"] = True
+            log["abort_reason"] = (
+                "No valid cube manipulation jobs were created."
+            )
+            log["not_completed"] = 0
+            return log
+
+        # -------------------------------------------------------------
+        # 4. Open gripper before manipulation
+        # -------------------------------------------------------------
+
+        self.robot.set_gripper(
+            True,
+            steps=self.gripper_steps,
+        )
+
+        table_top = float(
+            self.cfg.table_top
+        )
+
+        cube_half = float(
+            self.cfg.cube_half
+        )
+
+        parameters = self.motion_parameters
+
+        approach_height = float(
+            parameters["APPROACH_HEIGHT"]
+        )
+
+        lift_height = float(
+            parameters["LIFT_HEIGHT"]
+        )
+
+        grasp_offset = float(
+            parameters["GRASP_Z_OFFSET"]
+        )
+
+        min_transit_height = float(
+            parameters["MIN_TRANSIT_HEIGHT"]
+        )
+
+        transit_clearance = float(
+            parameters["TRANSIT_CLEARANCE"]
+        )
+
+        tower_centers_xy: dict[
+            tuple[int, str],
+            list[list[float]],
+        ] = {}
+
+        tower_yaws: dict[
+            tuple[int, str],
+            list[float],
+        ] = {}
+
+        # -------------------------------------------------------------
+        # 5. Execute pick-and-place jobs
+        # -------------------------------------------------------------
+
+        for table, color, detection, level in jobs:
+            table = int(table)
+            level = int(level)
+
+            job = {
+                "table": table,
+                "color": color,
+                "level": level,
+            }
+
+            source = self._detection_position(
+                detection
+            )
+
+            if source is None:
+                log["failures"].append({
+                    **job,
+                    "stage": "invalid_detection_position",
+                })
+
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "A cube detection had an invalid 3D position."
+                )
+
+                break
+
+            orientation = self._orientation_for_detection(
+                detection
+            )
+
+            key = (
+                table,
+                str(color),
+            )
+
+            nominal_target_xy = np.asarray(
+                tower_position_xy(
+                    table,
+                    color,
+                    self.cfg.table_centers,
+                ),
+                dtype=float,
+            )
+
+            # Fixed orientation baseline: keep grasp and placement
+            # yaw assumptions consistent.
+            source_yaw = 0.0
+
+            if level == 0:
+                target_xy = nominal_target_xy.copy()
+                target_yaw = 0.0
+
+            else:
+                known_centers = tower_centers_xy.get(
+                    key,
+                    [],
+                )
+
+                known_yaws = tower_yaws.get(
+                    key,
+                    [],
+                )
+
+                if len(known_centers) != level:
+                    log["geometry_rejections"].append({
+                        **job,
+                        "reason": (
+                            "Missing visually verified lower tower levels."
+                        ),
+                        "verified_levels": len(
+                            known_centers
+                        ),
+                    })
+
+                    log["aborted"] = True
+                    log["abort_reason"] = (
+                        "Tower history is incomplete; refusing to stack."
+                    )
+
+                    break
+
+                try:
+                    placement_plan = plan_next_placement(
+                        tower_centers_xy=known_centers,
+                        default_target_xy=nominal_target_xy,
+                        cube_half=cube_half,
+                        tower_yaws=known_yaws,
+                        desired_yaw=source_yaw,
+                        safety_margin=0.003,
+                        max_center_correction=0.012,
+                    )
+
+                except (
+                    TypeError,
+                    ValueError,
+                    FloatingPointError,
+                ) as exc:
+                    log["geometry_rejections"].append({
+                        **job,
+                        "reason": (
+                            f"Placement geometry error: {exc}"
+                        ),
+                    })
+
+                    log["aborted"] = True
+                    log["abort_reason"] = (
+                        "Placement geometry could not be evaluated."
+                    )
+
+                    break
+
+                if not placement_plan.stable:
+                    log["geometry_rejections"].append({
+                        **job,
+                        "reason": placement_plan.reason,
+                        "minimum_support_margin": float(
+                            placement_plan.minimum_support_margin
+                        ),
+                    })
+
+                    log["aborted"] = True
+                    log["abort_reason"] = (
+                        "The proposed tower extension failed "
+                        "the support check."
+                    )
+
+                    break
+
+                target_xy = np.asarray(
+                    placement_plan.target_xy,
+                    dtype=float,
+                )
+
+                target_yaw = 0.0
+
+            # ---------------------------------------------------------
+            # 5.1 Compute source, target, and transit poses
+            # ---------------------------------------------------------
+
+            target_z = (
+                table_top
+                + cube_half
+                + 2.0 * cube_half * level
+            )
+
+            target_center = np.array(
+                [
+                    target_xy[0],
+                    target_xy[1],
+                    target_z,
+                ],
+                dtype=float,
+            )
+
+            grasp_position = source.copy()
+            grasp_position[2] += grasp_offset
+
+            approach_position = source.copy()
+            approach_position[2] += approach_height
+
+            lift_position = source.copy()
+            lift_position[2] += lift_height
+
+            place_position = target_center.copy()
+            place_position[2] += grasp_offset
+
+            transit_z = max(
+                table_top + min_transit_height,
+                source[2] + lift_height + transit_clearance,
+                target_z + cube_half + transit_clearance,
+            )
+
+            transit_position = np.array(
+                [
+                    target_xy[0],
+                    target_xy[1],
+                    transit_z,
+                ],
+                dtype=float,
+            )
+
+            # ---------------------------------------------------------
+            # 5.2 Approach source
+            # ---------------------------------------------------------
+
+            if not self._move(
+                approach_position,
+                orientation,
+                "approach",
+                job,
+                log,
+            ):
+                self.robot.set_gripper(
+                    True,
+                    steps=self.gripper_steps,
+                )
+
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "Robot failed to reach the source approach waypoint."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.3 Descend to grasp
+            # ---------------------------------------------------------
+
+            if not self._move(
+                grasp_position,
+                orientation,
+                "grasp",
+                job,
+                log,
+            ):
+                self.robot.set_gripper(
+                    True,
+                    steps=self.gripper_steps,
+                )
+
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "Robot failed to reach the grasp waypoint."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.4 Close gripper
+            # ---------------------------------------------------------
+
+            self.robot.set_gripper(
+                False,
+                steps=self.gripper_steps,
+            )
+
+            log["gripper_commanded_closed"] = True
+
+            self._wait(
+                "GRASP_WAIT_STEPS"
+            )
+
+            # ---------------------------------------------------------
+            # 5.5 Lift
+            # ---------------------------------------------------------
+
+            if not self._move(
+                lift_position,
+                orientation,
+                "lift",
+                job,
+                log,
+            ):
+                # IMPORTANT:
+                # Do not open the gripper here. The cube may still
+                # be held, and opening it could drop the cube.
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "Robot failed during lift. The gripper remains "
+                    "closed because the cube may still be held."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.6 Verify source-region clearance
+            # ---------------------------------------------------------
+
+            if not self._verify_grasp(
+                source=source,
+                color=color,
+                orientation=orientation,
+                job=job,
+                log=log,
+            ):
+                # Keep the gripper closed. Do not release an object
+                # whose grasp status is uncertain.
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "The original source region could not be "
+                    "verified as clear after lifting. The gripper "
+                    "remains closed."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.7 Transport above destination
+            # ---------------------------------------------------------
+
+            if not self._transport(
+                transit_position,
+                orientation,
+                job,
+                log,
+            ):
+                # Keep the gripper closed if transport fails.
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "All transit-height attempts failed. "
+                    "The gripper remains closed."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.8 Descend to target
+            # ---------------------------------------------------------
+
+            if not self._move(
+                place_position,
+                orientation,
+                "place",
+                job,
+                log,
+            ):
+                # The cube may still be held.
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "Robot failed to reach the placement waypoint. "
+                    "The gripper remains closed."
+                )
+
+                break
+
+            # ---------------------------------------------------------
+            # 5.9 Release
+            # ---------------------------------------------------------
+
+            self.robot.set_gripper(
+                True,
+                steps=self.gripper_steps,
+            )
+
+            log["gripper_commanded_closed"] = False
+
+            self._wait(
+                "RELEASE_WAIT_STEPS"
+            )
+
+            # ---------------------------------------------------------
+            # 5.10 Verify placement from fresh RGB observations
+            # ---------------------------------------------------------
+
+            if not self._verify_tower_top(
+                table=table,
+                color=color,
+                level=level,
+                nominal_target_xy=nominal_target_xy,
+                target_yaw=target_yaw,
+                tower_centers_xy=tower_centers_xy,
+                tower_yaws=tower_yaws,
+                place_position=place_position,
+                log=log,
+            ):
+                log["aborted"] = True
+                log["abort_reason"] = (
+                    "A released cube could not be reliably "
+                    "verified from the RGB observations."
+                )
+
+                break
+
+            # Count only visually verified placements.
+            log["completed"] += 1
+
+            tower_key = f"{table}:{color}"
+
+            log["placed_per_tower"][tower_key] = (
+                log["placed_per_tower"].get(
+                    tower_key,
+                    0,
+                ) + 1
+            )
+
+        # -------------------------------------------------------------
+        # 6. Final settling and result accounting
+        # -------------------------------------------------------------
+
+        self._wait(
+            "STABILITY_WAIT_STEPS"
+        )
+
+        log["not_completed"] = max(
+            0,
+            len(jobs) - int(log["completed"]),
+        )
+
+        log["all_jobs_completed"] = (
+            log["completed"] == len(jobs)
+            and not log["aborted"]
+        )
+
+        return log

@@ -1,0 +1,61 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227030127
+Username: ALEX01\alexa
+RunAs User: ALEX01\alexa
+Configuration Name: 
+Machine: ALEX01 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Program Files\JetBrains\PyCharm 2024.3.1.1\plugins\terminal\shell-integrations\powershell\powershell-integration.ps1
+Process ID: 23148
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+=== MTCTC GENERAL OPENEvolve EXPERIMENT ===
+Run root: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_030127
+Training: 1 iterations; seeds 0,7,17,42; k=1,2,3
+Final evaluation: 1 seeds per k; k=1,2,3,4
+Video retention: final placement > 45 percent
+
+
+
+
+
+
+Experiment completed. Results: C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_030127
+Main files: openevolve/training_result.json; baseline_policy/summary.json; best_policy/summary.json
+Videos (if threshold exceeded): baseline_policy/videos and best_policy/videos
+ZipArchiveHelper : The process cannot access the file 'C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvol
+ve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_030127\run_transcript.t
+xt' because it is being used by another process.
+At 
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:642 
+char:30
++ ... sArchived = ZipArchiveHelper $sourceFilePaths $destinationPath $compr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\alexa\..._transcript.txt:String) [Write-Error], IOException
+    + FullyQualifiedErrorId : CompressArchiveUnauthorizedAccessError,ZipArchiveHelper
+ZipArchiveHelper : The process cannot access the file
+'C:\Users\alexa\Desktop\Laboratory\Computer_Science\MTCTC_OpenEvolve_withoutRL\MTCTC_full_implementation\mtctc_project\final_experiments\general_training_20261227_030127\run_transcript.txt' because it is being used by another
+process.
+At C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:642 char:30
++ ... sArchived = ZipArchiveHelper $sourceFilePaths $destinationPath $compr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\alexa\..._transcript.txt:String) [Write-Error], IOException
+    + FullyQualifiedErrorId : CompressArchiveUnauthorizedAccessError,ZipArchiveHelper
+
+PS>TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+PS>TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+>> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+>> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+PS>TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+PS>TerminatingError(run_final_experiment.ps1): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+**********************
+Windows PowerShell transcript end
+End time: 20261227030217
+**********************

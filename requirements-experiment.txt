@@ -1,0 +1,3 @@
+-r requirements.txt
+openevolve
+ultralytics>=8.3

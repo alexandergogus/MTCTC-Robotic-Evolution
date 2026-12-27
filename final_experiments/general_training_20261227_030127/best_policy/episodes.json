@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 100,
+    "k": 1,
+    "status": "error",
+    "video_saved": false,
+    "video_path": null,
+    "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n",
+    "captured_console": "",
+    "duration_seconds": 0.5962932999827899
+  },
+  {
+    "seed": 100,
+    "k": 2,
+    "status": "error",
+    "video_saved": false,
+    "video_path": null,
+    "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n",
+    "captured_console": "",
+    "duration_seconds": 0.4110159999981988
+  },
+  {
+    "seed": 100,
+    "k": 3,
+    "status": "error",
+    "video_saved": false,
+    "video_path": null,
+    "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n",
+    "captured_console": "",
+    "duration_seconds": 0.38044409998110496
+  },
+  {
+    "seed": 100,
+    "k": 4,
+    "status": "error",
+    "video_saved": false,
+    "video_path": null,
+    "error": "ValueError: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.\n\ntorch.cuda.is_available(): False\ntorch.cuda.device_count(): 0\nos.environ['CUDA_VISIBLE_DEVICES']: None\nSee https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.\n",
+    "captured_console": "",
+    "duration_seconds": 0.38670870001078583
+  }
+]

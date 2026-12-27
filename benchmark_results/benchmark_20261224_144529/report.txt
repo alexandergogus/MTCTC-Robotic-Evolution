@@ -1,0 +1,152 @@
+MTCTC BENCHMARK REPORT
+========================================================================
+Generated: 2026-12-24T15:05:07
+Seeds: 30
+Seed range: 0 ... 29
+k means cubes per color.
+Total cubes per episode = 3 * k.
+
+========================================================================
+BLOCK COUNT k=2 | 6 total cubes
+========================================================================
+Episodes: 30/30 completed; 0 errors
+Overall task success: 6.67% (n=30)
+
+COMPUTER VISION MODEL
+----------------------------------------
+Segmentation mean IoU: N/A (ground-truth image masks are not exposed)
+Detection box mAP@50: N/A (ground-truth image boxes are not exposed)
+Detection precision: 100.00 ± 0.00% (n=30)
+Detection recall: 100.00 ± 0.00% (n=30)
+Detection F1: 100.00 ± 0.00% (n=30)
+Color classification accuracy: 100.00 ± 0.00% (n=30)
+Detection-to-table mapping accuracy: 100.00 ± 0.00% (n=30)
+Bounding-box output coverage: 100.00 ± 0.00% (n=30)
+Mean world-position error: 0.00 ± 0.00 m (n=30)
+
+MECHANICAL MODEL
+----------------------------------------
+Grasp success: 0.00 ± 0.00% (n=30)
+Lift success: 0.00 ± 0.00% (n=30)
+Transport retention: 0.00 ± 0.00% (n=30)
+Release completion: 38.33 ± 33.09% (n=30)
+Final placement success: 28.89 ± 32.44% (n=30)
+Stacking success: 22.22 ± 33.14% (n=30)
+Mean final XY error: 0.18 ± 0.10 m (n=30)
+Mean final Z error: 0.03 ± 0.01 m (n=30)
+
+========================================================================
+BLOCK COUNT k=3 | 9 total cubes
+========================================================================
+Episodes: 30/30 completed; 0 errors
+Overall task success: 0.00% (n=30)
+
+COMPUTER VISION MODEL
+----------------------------------------
+Segmentation mean IoU: N/A (ground-truth image masks are not exposed)
+Detection box mAP@50: N/A (ground-truth image boxes are not exposed)
+Detection precision: 100.00 ± 0.00% (n=30)
+Detection recall: 100.00 ± 0.00% (n=30)
+Detection F1: 100.00 ± 0.00% (n=30)
+Color classification accuracy: 100.00 ± 0.00% (n=30)
+Detection-to-table mapping accuracy: 100.00 ± 0.00% (n=30)
+Bounding-box output coverage: 100.00 ± 0.00% (n=30)
+Mean world-position error: 0.00 ± 0.00 m (n=30)
+
+MECHANICAL MODEL
+----------------------------------------
+Grasp success: 0.00 ± 0.00% (n=30)
+Lift success: 0.00 ± 0.00% (n=30)
+Transport retention: 0.00 ± 0.00% (n=30)
+Release completion: 25.93 ± 21.71% (n=30)
+Final placement success: 16.67 ± 15.92% (n=30)
+Stacking success: 7.78 ± 13.66% (n=30)
+Mean final XY error: 0.22 ± 0.06 m (n=30)
+Mean final Z error: 0.04 ± 0.01 m (n=30)
+
+========================================================================
+BLOCK COUNT k=4 | 12 total cubes
+========================================================================
+Episodes: 30/30 completed; 0 errors
+Overall task success: 0.00% (n=30)
+
+COMPUTER VISION MODEL
+----------------------------------------
+Segmentation mean IoU: N/A (ground-truth image masks are not exposed)
+Detection box mAP@50: N/A (ground-truth image boxes are not exposed)
+Detection precision: 100.00 ± 0.00% (n=30)
+Detection recall: 100.00 ± 0.00% (n=30)
+Detection F1: 100.00 ± 0.00% (n=30)
+Color classification accuracy: 100.00 ± 0.00% (n=30)
+Detection-to-table mapping accuracy: 100.00 ± 0.00% (n=30)
+Bounding-box output coverage: 100.00 ± 0.00% (n=30)
+Mean world-position error: 0.00 ± 0.00 m (n=30)
+
+MECHANICAL MODEL
+----------------------------------------
+Grasp success: 0.00 ± 0.00% (n=30)
+Lift success: 0.00 ± 0.00% (n=30)
+Transport retention: 0.00 ± 0.00% (n=30)
+Release completion: 16.67 ± 10.94% (n=30)
+Final placement success: 7.50 ± 8.85% (n=30)
+Stacking success: 2.96 ± 9.20% (n=30)
+Mean final XY error: 0.24 ± 0.06 m (n=30)
+Mean final Z error: 0.07 ± 0.01 m (n=30)
+
+========================================================================
+BLOCK COUNT k=5 | 15 total cubes
+========================================================================
+Episodes: 30/30 completed; 0 errors
+Overall task success: 0.00% (n=30)
+
+COMPUTER VISION MODEL
+----------------------------------------
+Segmentation mean IoU: N/A (ground-truth image masks are not exposed)
+Detection box mAP@50: N/A (ground-truth image boxes are not exposed)
+Detection precision: 100.00 ± 0.00% (n=30)
+Detection recall: 100.00 ± 0.00% (n=30)
+Detection F1: 100.00 ± 0.00% (n=30)
+Color classification accuracy: 100.00 ± 0.00% (n=30)
+Detection-to-table mapping accuracy: 100.00 ± 0.00% (n=30)
+Bounding-box output coverage: 100.00 ± 0.00% (n=30)
+Mean world-position error: 0.00 ± 0.00 m (n=30)
+
+MECHANICAL MODEL
+----------------------------------------
+Grasp success: 0.00 ± 0.00% (n=30)
+Lift success: 0.00 ± 0.00% (n=30)
+Transport retention: 0.00 ± 0.00% (n=30)
+Release completion: 12.67 ± 8.28% (n=30)
+Final placement success: 6.22 ± 7.41% (n=30)
+Stacking success: 1.94 ± 7.48% (n=30)
+Mean final XY error: 0.25 ± 0.04 m (n=30)
+Mean final Z error: 0.09 ± 0.01 m (n=30)
+
+========================================================================
+BLOCK COUNT k=6 | 18 total cubes
+========================================================================
+Episodes: 30/30 completed; 0 errors
+Overall task success: 0.00% (n=30)
+
+COMPUTER VISION MODEL
+----------------------------------------
+Segmentation mean IoU: N/A (ground-truth image masks are not exposed)
+Detection box mAP@50: N/A (ground-truth image boxes are not exposed)
+Detection precision: 100.00 ± 0.00% (n=30)
+Detection recall: 100.00 ± 0.00% (n=30)
+Detection F1: 100.00 ± 0.00% (n=30)
+Color classification accuracy: 100.00 ± 0.00% (n=30)
+Detection-to-table mapping accuracy: 100.00 ± 0.00% (n=30)
+Bounding-box output coverage: 100.00 ± 0.00% (n=30)
+Mean world-position error: 0.00 ± 0.00 m (n=30)
+
+MECHANICAL MODEL
+----------------------------------------
+Grasp success: 0.00 ± 0.00% (n=30)
+Lift success: 0.00 ± 0.00% (n=30)
+Transport retention: 0.00 ± 0.00% (n=30)
+Release completion: 9.63 ± 7.29% (n=30)
+Final placement success: 3.89 ± 3.31% (n=30)
+Stacking success: 0.00 ± 0.00% (n=30)
+Mean final XY error: 0.26 ± 0.05 m (n=30)
+Mean final Z error: 0.12 ± 0.01 m (n=30)

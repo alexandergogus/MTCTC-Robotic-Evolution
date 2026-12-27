@@ -1,0 +1,1863 @@
+[
+  {
+    "seed": 900,
+    "k": 1,
+    "status": "ok",
+    "evaluation": {
+      "success": false,
+      "inventory_ok": true,
+      "color_complete": true,
+      "assignment_ok": true,
+      "correct_tables": true,
+      "horizontal_alignment_ok": false,
+      "vertical_alignment_ok": true,
+      "upright_ok": false,
+      "stable": true,
+      "expected_assignment": {
+        "red": 1,
+        "green": 0,
+        "blue": 2
+      },
+      "assignment": {
+        "red": 1,
+        "green": 0,
+        "blue": 2
+      },
+      "initial_count_matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "final_color_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1
+      },
+      "tower_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1
+      },
+      "cube_count": 3,
+      "expected_cube_count": 3,
+      "stack_height_errors": {
+        "red": 0.0001255570629672964,
+        "green": 0.00012555706296740743,
+        "blue": 0.00012555706296735192
+      },
+      "max_xy_errors": {
+        "red": 0.05626366955266121,
+        "green": 0.03804272100365677,
+        "blue": 0.001227414121626727
+      },
+      "max_tilt_degrees": {
+        "red": 89.99999998630491,
+        "green": 0.0,
+        "blue": 0.0
+      },
+      "tower_spreads": {
+        "red": 0.05626366955266121,
+        "green": 0.03804272100365677,
+        "blue": 0.001227414121626727
+      },
+      "tower_center_errors": {
+        "red": 0.05626366955266121,
+        "green": 0.03804272100365677,
+        "blue": 0.001227414121626727
+      },
+      "max_cube_speeds": {
+        "red": 2.06120012162239e-10,
+        "green": 1.6272789050181654e-10,
+        "blue": 1.706098077890776e-10
+      },
+      "placements": [
+        {
+          "color": "red",
+          "position": [
+            0.5523302173326643,
+            -0.020667580057838832,
+            0.3248744429370327
+          ],
+          "target_table": 1,
+          "actual_table": 1,
+          "inside_table": true,
+          "xy_error": 0.05626366955266121,
+          "tilt_degrees": 89.99999998630491,
+          "linear_speed": 2.06120012162239e-10
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5193334492807151,
+            -0.3722362035125341,
+            0.3248744429370326
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.03804272100365677,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.6272789050181654e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.49880434072120455,
+            0.4047226116170438,
+            0.32487444293703266
+          ],
+          "target_table": 2,
+          "actual_table": 2,
+          "inside_table": true,
+          "xy_error": 0.001227414121626727,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.706098077890776e-10
+        }
+      ],
+      "agent_completed": 3,
+      "agent_attempted": 3,
+      "agent_failures": [],
+      "sim_steps": 16767.0,
+      "moves": 15.0
+    },
+    "vision": {
+      "ground_truth_objects": 3,
+      "expected_cube_count": 3,
+      "predicted_objects": 3,
+      "matched_objects": 3,
+      "detection_precision_pct": 100.0,
+      "detection_recall_pct": 100.0,
+      "detection_f1_pct": 100.0,
+      "color_accuracy_pct": 100.0,
+      "table_mapping_accuracy_pct": 100.0,
+      "mean_world_position_error_m": 0.0034420890536415224,
+      "predictions_with_bbox": 3,
+      "bbox_output_coverage_pct": 100.0,
+      "segmentation_mean_iou_pct": null,
+      "bbox_map50_pct": null,
+      "detection_match_tolerance_m": 0.055
+    },
+    "mechanics": {
+      "stage_trace_available": false,
+      "stage_jobs_recorded": 0,
+      "grasp_success_pct": null,
+      "lift_success_pct": null,
+      "transport_retention_pct": null,
+      "release_completion_pct": null,
+      "final_placement_success_pct": 66.66666666666667,
+      "stacking_success_pct": null,
+      "mean_final_xy_error_m": 0.0318446015593149,
+      "mean_final_z_error_m": 0.00012555706296735192,
+      "agent_attempted": 3,
+      "agent_completed": 3,
+      "agent_failures": 0,
+      "verification_failures": 0,
+      "all_towers_horizontal_ok": false,
+      "all_towers_vertical_ok": true,
+      "all_cubes_stable": true,
+      "overall_task_success": false
+    },
+    "agent": {
+      "success": true,
+      "detections": [
+        {
+          "color": "green",
+          "position": [
+            0.5997745882497033,
+            -0.3095607911251411,
+            0.325
+          ],
+          "centroid_uv": [
+            349.8968253968254,
+            272.7579365079365
+          ],
+          "pixel_area": 252,
+          "bbox": [
+            343,
+            263,
+            17,
+            21
+          ],
+          "confidence": 0.8650552034378052,
+          "yaw": 0.3487721497846814,
+          "yaw_valid": true,
+          "orientation_confidence": 0.5692848198984398
+        },
+        {
+          "color": "red",
+          "position": [
+            0.32550526579359035,
+            0.06548049819704445,
+            0.325
+          ],
+          "centroid_uv": [
+            267.71375464684013,
+            160.37918215613382
+          ],
+          "pixel_area": 269,
+          "bbox": [
+            258,
+            152,
+            20,
+            20
+          ],
+          "confidence": 0.8539818525314331,
+          "yaw": -0.46364760900080615,
+          "yaw_valid": true,
+          "orientation_confidence": 0.3219360128915795
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.4994196005069442,
+            0.2887091751025686,
+            0.325
+          ],
+          "centroid_uv": [
+            319.82608695652175,
+            93.4901185770751
+          ],
+          "pixel_area": 253,
+          "bbox": [
+            313,
+            85,
+            16,
+            18
+          ],
+          "confidence": 0.6636576652526855,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6965183608446242
+        }
+      ],
+      "count_matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "assignment": {
+        "red": 1,
+        "green": 0,
+        "blue": 2
+      },
+      "completed": 3,
+      "attempted": 3,
+      "failures": [],
+      "placed_per_color": {
+        "red": 1,
+        "green": 1,
+        "blue": 1
+      }
+    },
+    "debug_trace": [],
+    "captured_console": "\n=== YOLO RAW DETECTIONS ===\nDetection 0: class=green_cube, confidence=0.8651, bbox=[342.00433349609375, 262.5767822265625, 359.64056396484375, 283.1978759765625]\nDetection 1: class=red_cube, confidence=0.8540, bbox=[257.64447021484375, 151.81825256347656, 277.52490234375, 171.20030212402344]\nDetection 2: class=blue_cube, confidence=0.6637, bbox=[312.6435546875, 84.51913452148438, 328.8133544921875, 102.94160461425781]\nDetection 3: class=red_cube, confidence=0.0557, bbox=[287.8023681640625, 191.67657470703125, 297.0574951171875, 199.65338134765625]\n[YOLO DEBUG] raw_boxes= 4 raw_masks= 4\n[YOLO DEBUG] accepted_detections= 3 rejected_low_confidence= 1 rejected_small_mask= 0\n[IK SEED 00] SUCCESS iterations=15 position=0.000160m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000302m orientation=0.007deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000235m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=10 position=0.000312m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=12 position=0.000070m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=42 position=0.000005m orientation=0.001deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.101359m best_orientation=0.885deg best_score=16.445310 final_position=0.101359m final_orientation=0.885deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=7 position=0.000458m orientation=0.011deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000477m orientation=0.006deg\n[IK SEED 00] SUCCESS iterations=5 position=0.000820m orientation=0.101deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.141625m best_orientation=0.955deg best_score=32.100712 final_position=0.141625m final_orientation=0.955deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.000172m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=27 position=0.000000m orientation=0.205deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000098m orientation=0.004deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000066m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000693m orientation=0.007deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.142462m best_orientation=0.871deg best_score=32.479827 final_position=0.142462m final_orientation=0.871deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.000052m orientation=0.002deg\n",
+    "duration_seconds": 31.219700900022872,
+    "placement_success_pct": 66.66666666666667,
+    "video_saved": true,
+    "video_path": "videos\\k1_seed900_placed_66.7pct.mp4",
+    "video_threshold_pct": 45.0,
+    "video_trigger_metric": "mechanics.final_placement_success_pct"
+  },
+  {
+    "seed": 900,
+    "k": 2,
+    "status": "ok",
+    "evaluation": {
+      "success": false,
+      "inventory_ok": true,
+      "color_complete": true,
+      "assignment_ok": true,
+      "correct_tables": true,
+      "horizontal_alignment_ok": false,
+      "vertical_alignment_ok": false,
+      "upright_ok": true,
+      "stable": true,
+      "expected_assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "initial_count_matrix": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "final_color_counts": {
+        "red": 2,
+        "green": 2,
+        "blue": 2
+      },
+      "tower_counts": {
+        "red": 2,
+        "green": 2,
+        "blue": 2
+      },
+      "cube_count": 6,
+      "expected_cube_count": 6,
+      "stack_height_errors": {
+        "red": 0.0006060674998477067,
+        "green": 0.0005182388543206184,
+        "blue": 0.05012555706296723
+      },
+      "max_xy_errors": {
+        "red": 0.019057879670095246,
+        "green": 0.01292135008687239,
+        "blue": 0.1260102751426008
+      },
+      "max_tilt_degrees": {
+        "red": 0.9061578410140901,
+        "green": 0.3196413234893951,
+        "blue": 0.0
+      },
+      "tower_spreads": {
+        "red": 0.019057879670095246,
+        "green": 0.01292135008687239,
+        "blue": 0.1260102751426008
+      },
+      "tower_center_errors": {
+        "red": 0.009363108137226676,
+        "green": 0.006720711315028432,
+        "blue": 0.06368655416059864
+      },
+      "max_cube_speeds": {
+        "red": 0.00017953066370406557,
+        "green": 6.734612918190316e-05,
+        "blue": 1.973740340782602e-10
+      },
+      "placements": [
+        {
+          "color": "red",
+          "position": [
+            0.5087310408461457,
+            -0.32694023917371784,
+            0.3743939325001523
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.019057879670095246,
+          "tilt_degrees": 0.9061578410140901,
+          "linear_speed": 0.00017953066370406557
+        },
+        {
+          "color": "red",
+          "position": [
+            0.49204859046257865,
+            -0.31176974080970427,
+            0.3247688773571835
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.008145974230583346,
+          "tilt_degrees": 0.21446816257237114,
+          "linear_speed": 7.319302394513462e-07
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5008063638368458,
+            -0.40437036045058,
+            0.3744817611456794
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.0010230682282069987,
+          "tilt_degrees": 0.3196413234893951,
+          "linear_speed": 6.734612918190316e-05
+        },
+        {
+          "color": "green",
+          "position": [
+            0.49789745035821303,
+            -0.39225085990855313,
+            0.32476384076662085
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.01292135008687239,
+          "tilt_degrees": 0.11967865694767714,
+          "linear_speed": 2.795632083803771e-07
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.49839880270369064,
+            -0.21431454443686074,
+            0.3248744429370325
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.0017417468561036582,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.973740340782602e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.37862277749679696,
+            -0.24885497450777205,
+            0.32487444293703277
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.1260102751426008,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.7741898748787452e-10
+        }
+      ],
+      "agent_completed": 5,
+      "agent_attempted": 7,
+      "agent_failures": [
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "blue",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "sim_steps": 36770.0,
+      "moves": 31.0
+    },
+    "vision": {
+      "ground_truth_objects": 6,
+      "expected_cube_count": 6,
+      "predicted_objects": 7,
+      "matched_objects": 6,
+      "detection_precision_pct": 85.71428571428571,
+      "detection_recall_pct": 100.0,
+      "detection_f1_pct": 92.30769230769229,
+      "color_accuracy_pct": 100.0,
+      "table_mapping_accuracy_pct": 100.0,
+      "mean_world_position_error_m": 0.0036151647497463008,
+      "predictions_with_bbox": 7,
+      "bbox_output_coverage_pct": 100.0,
+      "segmentation_mean_iou_pct": null,
+      "bbox_map50_pct": null,
+      "detection_match_tolerance_m": 0.055
+    },
+    "mechanics": {
+      "stage_trace_available": false,
+      "stage_jobs_recorded": 0,
+      "grasp_success_pct": null,
+      "lift_success_pct": null,
+      "transport_retention_pct": null,
+      "release_completion_pct": null,
+      "final_placement_success_pct": 83.33333333333333,
+      "stacking_success_pct": 66.66666666666667,
+      "mean_final_xy_error_m": 0.028150049035743738,
+      "mean_final_z_error_m": 0.008640450392716456,
+      "agent_attempted": 7,
+      "agent_completed": 5,
+      "agent_failures": 2,
+      "verification_failures": 0,
+      "all_towers_horizontal_ok": false,
+      "all_towers_vertical_ok": false,
+      "all_cubes_stable": true,
+      "overall_task_success": false
+    },
+    "agent": {
+      "success": false,
+      "detections": [
+        {
+          "color": "green",
+          "position": [
+            0.38200007133154723,
+            -0.37372801453039095,
+            0.325
+          ],
+          "centroid_uv": [
+            284.6420664206642,
+            291.98523985239854
+          ],
+          "pixel_area": 271,
+          "bbox": [
+            276,
+            283,
+            18,
+            20
+          ],
+          "confidence": 0.874602198600769,
+          "yaw": -0.32174950206746944,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6240856214345321
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.3761549909836919,
+            -0.24649067689266885,
+            0.325
+          ],
+          "centroid_uv": [
+            282.890625,
+            253.859375
+          ],
+          "pixel_area": 256,
+          "bbox": [
+            275,
+            244,
+            18,
+            21
+          ],
+          "confidence": 0.8630914688110352,
+          "yaw": -0.4636460028124836,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7381011254305149
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5691503722784602,
+            0.2617807367045488,
+            0.325
+          ],
+          "centroid_uv": [
+            340.7204724409449,
+            101.55905511811024
+          ],
+          "pixel_area": 254,
+          "bbox": [
+            333,
+            93,
+            17,
+            19
+          ],
+          "confidence": 0.861552894115448,
+          "yaw": 0.32174997859294985,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7796298908234223
+        },
+        {
+          "color": "red",
+          "position": [
+            0.32562004712525106,
+            0.06539866250781802,
+            0.325
+          ],
+          "centroid_uv": [
+            267.7481481481482,
+            160.4037037037037
+          ],
+          "pixel_area": 270,
+          "bbox": [
+            258,
+            152,
+            20,
+            20
+          ],
+          "confidence": 0.8555448651313782,
+          "yaw": -0.540419500270584,
+          "yaw_valid": true,
+          "orientation_confidence": 0.3107787846203604
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5982118856463764,
+            -0.3086497954504987,
+            0.325
+          ],
+          "centroid_uv": [
+            349.42857142857144,
+            272.48496240601503
+          ],
+          "pixel_area": 266,
+          "bbox": [
+            341,
+            263,
+            18,
+            21
+          ],
+          "confidence": 0.8402349948883057,
+          "yaw": 0.3587702790194176,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6046836424801587
+        },
+        {
+          "color": "green",
+          "position": [
+            0.49953090201615463,
+            0.2889375524496445,
+            0.325
+          ],
+          "centroid_uv": [
+            319.859437751004,
+            93.42168674698796
+          ],
+          "pixel_area": 249,
+          "bbox": [
+            313,
+            85,
+            16,
+            18
+          ],
+          "confidence": 0.8282783627510071,
+          "yaw": -0.1243536481830203,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6994458480903756
+        },
+        {
+          "color": "green",
+          "position": [
+            0.3871408949260282,
+            -0.361037081006116,
+            0.325
+          ],
+          "centroid_uv": [
+            286.1824817518248,
+            288.1824817518248
+          ],
+          "pixel_area": 137,
+          "bbox": [
+            279,
+            282,
+            14,
+            13
+          ],
+          "confidence": 0.44012120366096497,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.15875824872896865
+        }
+      ],
+      "count_matrix": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "completed": 5,
+      "attempted": 7,
+      "failures": [
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "blue",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "placed_per_color": {
+        "red": 2,
+        "green": 2,
+        "blue": 1
+      }
+    },
+    "debug_trace": [],
+    "captured_console": "\n=== YOLO RAW DETECTIONS ===\nDetection 0: class=green_cube, confidence=0.8746, bbox=[275.8650817871094, 282.92047119140625, 293.6274108886719, 302.706787109375]\nDetection 1: class=blue_cube, confidence=0.8631, bbox=[274.02337646484375, 243.95179748535156, 292.8687744140625, 264.25]\nDetection 2: class=blue_cube, confidence=0.8616, bbox=[332.0509033203125, 92.2498779296875, 349.8409423828125, 111.95962524414062]\nDetection 3: class=red_cube, confidence=0.8555, bbox=[257.65673828125, 151.815185546875, 277.5477294921875, 171.1949462890625]\nDetection 4: class=red_cube, confidence=0.8402, bbox=[340.49456787109375, 262.37762451171875, 358.22564697265625, 283.68524169921875]\nDetection 5: class=green_cube, confidence=0.8283, bbox=[312.6165771484375, 84.68492126464844, 328.685546875, 102.97419738769531]\nDetection 6: class=green_cube, confidence=0.4401, bbox=[278.32537841796875, 281.16778564453125, 292.8682861328125, 294.22723388671875]\nDetection 7: class=red_cube, confidence=0.0635, bbox=[287.80242919921875, 191.67919921875, 297.07989501953125, 199.65478515625]\n[YOLO DEBUG] raw_boxes= 8 raw_masks= 8\n[YOLO DEBUG] accepted_detections= 7 rejected_low_confidence= 1 rejected_small_mask= 0\n[IK SEED 00] SUCCESS iterations=15 position=0.000002m orientation=0.000deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.100760m best_orientation=0.964deg best_score=16.252732 final_position=0.100760m final_orientation=0.964deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=7 position=0.000258m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000339m orientation=0.002deg\n[IK SEED 00] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.086634m best_orientation=4.449deg best_score=12.194864 final_position=0.086634m final_orientation=4.449deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=10 position=0.000435m orientation=0.007deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143500m best_orientation=0.875deg best_score=32.954632 final_position=0.143500m final_orientation=0.875deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000305m orientation=0.009deg\n[IK SEED 00] SUCCESS iterations=21 position=0.000049m orientation=0.956deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000142m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000099m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=20 position=0.000244m orientation=0.010deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.144506m best_orientation=0.671deg best_score=33.415534 final_position=0.144506m final_orientation=0.671deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.001311m orientation=0.043deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000000m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000148m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000032m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=10 position=0.001480m orientation=0.152deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.141229m best_orientation=1.050deg best_score=31.923420 final_position=0.141229m final_orientation=1.050deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.000009m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000354m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000146m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000028m orientation=0.000deg\n[IK SEED 00] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.122992m best_orientation=6.137deg best_score=24.557192 final_position=0.122992m final_orientation=6.137deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.124375m best_orientation=7.897deg best_score=25.336853 final_position=0.124375m final_orientation=7.897deg final_damping=0.80000\n[IK SEED 02] SUCCESS iterations=15 position=0.000573m orientation=0.012deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.141638m best_orientation=0.898deg best_score=32.105629 final_position=0.141638m final_orientation=0.898deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=27 accepted=6 rejected=21 best_position=0.192548m best_orientation=11.337deg best_score=60.527935 final_position=0.192548m final_orientation=11.337deg final_damping=0.80000\n[IK SEED 02] SUCCESS iterations=26 position=0.000101m orientation=0.008deg\n[IK SEED 00] SUCCESS iterations=24 position=0.000152m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=5 position=0.000983m orientation=0.013deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000629m orientation=0.008deg\n[IK SEED 00] stop=stagnation iterations=28 accepted=13 rejected=15 best_position=0.181766m best_orientation=11.820deg best_score=54.175906 final_position=0.181766m final_orientation=11.820deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=65 accepted=39 rejected=26 best_position=0.130976m best_orientation=18.982deg best_score=30.834871 final_position=0.130976m final_orientation=18.982deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=22 accepted=7 rejected=15 best_position=0.246946m best_orientation=8.793deg best_score=98.298325 final_position=0.246946m final_orientation=8.793deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=35 accepted=13 rejected=22 best_position=0.184295m best_orientation=9.297deg best_score=55.156353 final_position=0.184295m final_orientation=9.297deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=38 accepted=16 rejected=22 best_position=0.154648m best_orientation=19.118deg best_score=41.701824 final_position=0.154648m final_orientation=19.118deg final_damping=0.80000\n[IK SEED 05] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.003746m best_orientation=2.573deg best_score=0.084711 final_position=0.003746m final_orientation=2.573deg final_damping=0.15585\n[IK SEED 06] stop=stagnation iterations=50 accepted=22 rejected=28 best_position=0.120937m best_orientation=28.867deg best_score=31.235883 final_position=0.120937m final_orientation=28.867deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=75 accepted=37 rejected=38 best_position=0.074958m best_orientation=12.331deg best_score=10.419402 final_position=0.074958m final_orientation=12.331deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=39 accepted=17 rejected=22 best_position=0.075116m best_orientation=18.991deg best_score=12.418673 final_position=0.075116m final_orientation=18.991deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=29 accepted=14 rejected=15 best_position=0.242609m best_orientation=10.872deg best_score=95.285893 final_position=0.242609m final_orientation=10.872deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=55 accepted=26 rejected=29 best_position=0.108890m best_orientation=16.615deg best_score=21.566904 final_position=0.108890m final_orientation=16.615deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=28 accepted=13 rejected=15 best_position=0.186627m best_orientation=11.291deg best_score=56.926187 final_position=0.186627m final_orientation=11.291deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=34 accepted=13 rejected=21 best_position=0.194734m best_orientation=10.640deg best_score=61.738580 final_position=0.194734m final_orientation=10.640deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=35 accepted=13 rejected=22 best_position=0.183361m best_orientation=9.563deg best_score=54.653741 final_position=0.183361m final_orientation=9.563deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=36 accepted=14 rejected=22 best_position=0.191521m best_orientation=8.842deg best_score=59.423488 final_position=0.191521m final_orientation=8.842deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=74 accepted=43 rejected=31 best_position=0.074338m best_orientation=12.021deg best_score=10.200323 final_position=0.074338m final_orientation=12.021deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=33 accepted=10 rejected=23 best_position=0.215499m best_orientation=2.376deg best_score=74.356860 final_position=0.215499m final_orientation=2.376deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=35 accepted=13 rejected=22 best_position=0.186347m best_orientation=9.279deg best_score=56.369967 final_position=0.186347m final_orientation=9.279deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=57 accepted=28 rejected=29 best_position=0.096477m best_orientation=15.576deg best_score=17.173342 final_position=0.096477m final_orientation=15.576deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=65 accepted=39 rejected=26 best_position=0.125179m best_orientation=19.148deg best_score=28.518910 final_position=0.125179m final_orientation=19.148deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=39 accepted=15 rejected=24 best_position=0.100678m best_orientation=25.281deg best_score=22.226468 final_position=0.100678m final_orientation=25.281deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=63 accepted=37 rejected=26 best_position=0.128882m best_orientation=19.443deg best_score=30.130816 final_position=0.128882m final_orientation=19.443deg final_damping=0.80000\n[IK SEED 22] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.003717m best_orientation=2.586deg best_score=0.084976 final_position=0.003717m final_orientation=2.586deg final_damping=0.15274\n\n========== GLOBAL IK RESULT ==========\nBest seed: 5\nBest score: 0.084710799\nStored best position residual: 0.003745963 m\nStored best orientation residual: 0.044913236 rad (2.5733 deg)\nRecomputed position residual: 0.003745963 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.044913236 rad (2.5733 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] stop=stagnation iterations=18 accepted=1 rejected=17 best_position=0.127217m best_orientation=3.841deg best_score=26.033440 final_position=0.127217m final_orientation=3.841deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=31 accepted=9 rejected=22 best_position=0.245979m best_orientation=21.094deg best_score=100.992840 final_position=0.245979m final_orientation=21.094deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.197724m best_orientation=11.410deg best_score=63.775542 final_position=0.197724m final_orientation=11.410deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.060222m best_orientation=11.805deg best_score=7.113020 final_position=0.060222m final_orientation=11.805deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.263827m best_orientation=11.281deg best_score=112.563668 final_position=0.263827m final_orientation=11.281deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.158612m best_orientation=9.349deg best_score=41.074314 final_position=0.158612m final_orientation=9.349deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=26 accepted=6 rejected=20 best_position=0.187209m best_orientation=17.949deg best_score=59.104411 final_position=0.187209m final_orientation=17.949deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=43 accepted=17 rejected=26 best_position=0.028529m best_orientation=21.160deg best_score=5.511791 final_position=0.028529m final_orientation=21.160deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.033111m best_orientation=11.589deg best_score=3.016869 final_position=0.033111m final_orientation=11.589deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=28 accepted=6 rejected=22 best_position=0.139522m best_orientation=12.975deg best_score=32.729215 final_position=0.139522m final_orientation=12.975deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.147993m best_orientation=17.526deg best_score=37.930832 final_position=0.147993m final_orientation=17.526deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.218406m best_orientation=21.381deg best_score=80.619708 final_position=0.218406m final_orientation=21.381deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.119858m best_orientation=25.980deg best_score=29.331326 final_position=0.119858m final_orientation=25.980deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=18 accepted=1 rejected=17 best_position=0.129353m best_orientation=18.550deg best_score=30.006717 final_position=0.129353m final_orientation=18.550deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=18 accepted=1 rejected=17 best_position=0.124896m best_orientation=15.696deg best_score=27.275011 final_position=0.124896m final_orientation=15.696deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.023429m best_orientation=11.769deg best_score=2.180613 final_position=0.023429m final_orientation=11.769deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.162936m best_orientation=8.243deg best_score=43.115680 final_position=0.162936m final_orientation=8.243deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=25 accepted=4 rejected=21 best_position=0.071311m best_orientation=24.958deg best_score=13.992872 final_position=0.071311m final_orientation=24.958deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=29 accepted=6 rejected=23 best_position=0.333480m best_orientation=31.718deg best_score=187.392190 final_position=0.333480m final_orientation=31.718deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=23 accepted=5 rejected=18 best_position=0.210449m best_orientation=21.604deg best_score=75.250332 final_position=0.210449m final_orientation=21.604deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.161401m best_orientation=8.877deg best_score=42.421581 final_position=0.161401m final_orientation=8.877deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=25 accepted=5 rejected=20 best_position=0.064848m best_orientation=17.744deg best_score=9.688697 final_position=0.064848m final_orientation=17.744deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.346017m best_orientation=29.657deg best_score=199.834004 final_position=0.346017m final_orientation=29.657deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 15\nBest score: 2.180612913\nStored best position residual: 0.023429351 m\nStored best orientation residual: 0.205414448 rad (11.7694 deg)\nRecomputed position residual: 0.023429351 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.205414448 rad (11.7694 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.223658m best_orientation=12.709deg best_score=81.555452 final_position=0.223658m final_orientation=12.709deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=30 accepted=6 rejected=24 best_position=0.249880m best_orientation=21.700deg best_score=104.331541 final_position=0.249880m final_orientation=21.700deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.253678m best_orientation=5.847deg best_score=103.285194 final_position=0.253678m final_orientation=5.847deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=25 accepted=5 rejected=20 best_position=0.232937m best_orientation=17.232deg best_score=89.606997 final_position=0.232937m final_orientation=17.232deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.318630m best_orientation=16.359deg best_score=164.955789 final_position=0.318630m final_orientation=16.359deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.221440m best_orientation=29.515deg best_score=86.647168 final_position=0.221440m final_orientation=29.515deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=25 accepted=5 rejected=20 best_position=0.273892m best_orientation=18.445deg best_score=123.225699 final_position=0.273892m final_orientation=18.445deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=32 accepted=9 rejected=23 best_position=0.159101m best_orientation=27.725deg best_score=47.727799 final_position=0.159101m final_orientation=27.725deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=43 accepted=16 rejected=27 best_position=0.174241m best_orientation=8.444deg best_score=49.246126 final_position=0.174241m final_orientation=8.444deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.220707m best_orientation=27.304deg best_score=84.947516 final_position=0.220707m final_orientation=27.304deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.238117m best_orientation=11.470deg best_score=91.956650 final_position=0.238117m final_orientation=11.470deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.304339m best_orientation=20.709deg best_score=152.227815 final_position=0.304339m final_orientation=20.709deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.142241m best_orientation=34.069deg best_score=43.284761 final_position=0.142241m final_orientation=34.069deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.224684m best_orientation=8.502deg best_score=81.452403 final_position=0.224684m final_orientation=8.502deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.226249m best_orientation=31.551deg best_score=91.260731 final_position=0.226249m final_orientation=31.551deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=20 accepted=5 rejected=15 best_position=0.203539m best_orientation=23.411deg best_score=71.438302 final_position=0.203539m final_orientation=23.411deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.238897m best_orientation=8.200deg best_score=91.947267 final_position=0.238897m final_orientation=8.200deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=20 accepted=2 rejected=18 best_position=0.124489m best_orientation=37.499deg best_score=38.016669 final_position=0.124489m final_orientation=37.499deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.350923m best_orientation=27.038deg best_score=203.907992 final_position=0.350923m final_orientation=27.038deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=25 accepted=4 rejected=21 best_position=0.238049m best_orientation=25.050deg best_score=96.567376 final_position=0.238049m final_orientation=25.050deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.248747m best_orientation=23.161deg best_score=104.043247 final_position=0.248747m final_orientation=23.161deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=23 accepted=5 rejected=18 best_position=0.147828m best_orientation=33.044deg best_score=45.231335 final_position=0.147828m final_orientation=33.044deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.329025m best_orientation=31.827deg best_score=182.736074 final_position=0.329025m final_orientation=31.827deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 17\nBest score: 38.016668849\nStored best position residual: 0.124489114 m\nStored best orientation residual: 0.654482713 rad (37.4991 deg)\nRecomputed position residual: 0.124489114 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.654482713 rad (37.4991 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: False\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] SUCCESS iterations=42 position=0.000036m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000219m orientation=0.013deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000537m orientation=0.016deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.480020m best_orientation=0.672deg best_score=368.675064 final_position=0.480020m final_orientation=0.672deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.656709m best_orientation=20.006deg best_score=693.790285 final_position=0.656709m final_orientation=20.006deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.291682m best_orientation=20.123deg best_score=139.932441 final_position=0.291682m final_orientation=20.123deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.494464m best_orientation=17.713deg best_score=394.140985 final_position=0.494464m final_orientation=17.713deg final_damping=0.80000\n[IK SEED 04] SUCCESS iterations=19 position=0.000000m orientation=0.000deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.144011m best_orientation=0.746deg best_score=33.187891 final_position=0.144011m final_orientation=0.746deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000059m orientation=0.001deg\n",
+    "duration_seconds": 74.08507919998374,
+    "placement_success_pct": 83.33333333333333,
+    "video_saved": true,
+    "video_path": "videos\\k2_seed900_placed_83.3pct.mp4",
+    "video_threshold_pct": 45.0,
+    "video_trigger_metric": "mechanics.final_placement_success_pct"
+  },
+  {
+    "seed": 900,
+    "k": 3,
+    "status": "ok",
+    "evaluation": {
+      "success": false,
+      "inventory_ok": true,
+      "color_complete": true,
+      "assignment_ok": true,
+      "correct_tables": false,
+      "horizontal_alignment_ok": false,
+      "vertical_alignment_ok": false,
+      "upright_ok": false,
+      "stable": true,
+      "expected_assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "initial_count_matrix": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "final_color_counts": {
+        "red": 3,
+        "green": 3,
+        "blue": 3
+      },
+      "tower_counts": {
+        "red": 3,
+        "green": 3,
+        "blue": 3
+      },
+      "cube_count": 9,
+      "expected_cube_count": 9,
+      "stack_height_errors": {
+        "red": 0.05028862631566172,
+        "green": 0.30038101979150744,
+        "blue": 0.10012555706296716
+      },
+      "max_xy_errors": {
+        "red": 0.07049280566098748,
+        "green": 0.14767327146165324,
+        "blue": 0.18649648382798675
+      },
+      "max_tilt_degrees": {
+        "red": 90.00962228982638,
+        "green": 89.99999999873779,
+        "blue": 0.06924158518933819
+      },
+      "tower_spreads": {
+        "red": 0.07049280566098748,
+        "green": 0.14767327146165324,
+        "blue": 0.18649648382798675
+      },
+      "tower_center_errors": {
+        "red": 0.03455514629792064,
+        "green": 0.088255433812662,
+        "blue": 0.022662089459786608
+      },
+      "max_cube_speeds": {
+        "red": 1.6254988265251375e-06,
+        "green": 1.7804483466002707e-05,
+        "blue": 1.1880209735854044e-06
+      },
+      "placements": [
+        {
+          "color": "red",
+          "position": [
+            0.5691996289957586,
+            -0.3234404983838812,
+            0.3248474969318932
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.07049280566098748,
+          "tilt_degrees": 89.94800548980284,
+          "linear_speed": 1.264797044744906e-06
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5090677924705658,
+            -0.30247516931211904,
+            0.32482038424612264
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.011783375457419842,
+          "tilt_degrees": 0.03350932308491571,
+          "linear_speed": 1.6254988265251375e-06
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5242087133353683,
+            -0.31974207853842207,
+            0.3747113736843383
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.026095399893521935,
+          "tilt_degrees": 90.00962228982638,
+          "linear_speed": 1.5997172978071625e-06
+        },
+        {
+          "color": "green",
+          "position": [
+            0.4852274685207173,
+            -0.5447725978237405,
+            0.024762663272453227
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": false,
+          "xy_error": 0.14055108248855114,
+          "tilt_degrees": 0.08334237068017941,
+          "linear_speed": 7.424569850659577e-08
+        },
+        {
+          "color": "green",
+          "position": [
+            0.489525823553324,
+            -0.5523013466739223,
+            0.07461898020849256
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": false,
+          "xy_error": 0.14767327146165324,
+          "tilt_degrees": 89.9103222349086,
+          "linear_speed": 1.7804483466002707e-05
+        },
+        {
+          "color": "green",
+          "position": [
+            0.4629341318872069,
+            -0.3752552945028157,
+            0.3248744429370325
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.04752500482976515,
+          "tilt_degrees": 89.99999999873779,
+          "linear_speed": 1.6592199643430986e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.4947350110607558,
+            -0.2174102481076963,
+            0.3248744429370325
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.005790458053644586,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.7824053372089877e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5248613624285454,
+            -0.36180231062284934,
+            0.32483827146222066
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.14889259802290722,
+          "tilt_degrees": 0.06924158518933819,
+          "linear_speed": 1.1880209735854044e-06
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5398576616341365,
+            -0.03281244474646131,
+            0.3248744429370329
+          ],
+          "target_table": 0,
+          "actual_table": 1,
+          "inside_table": true,
+          "xy_error": 0.18649648382798675,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.649917541262454e-10
+        }
+      ],
+      "agent_completed": 6,
+      "agent_attempted": 9,
+      "agent_failures": [
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "blue",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "sim_steps": 50420.0,
+      "moves": 41.0
+    },
+    "vision": {
+      "ground_truth_objects": 9,
+      "expected_cube_count": 9,
+      "predicted_objects": 9,
+      "matched_objects": 8,
+      "detection_precision_pct": 88.88888888888889,
+      "detection_recall_pct": 88.88888888888889,
+      "detection_f1_pct": 88.88888888888889,
+      "color_accuracy_pct": 100.0,
+      "table_mapping_accuracy_pct": 100.0,
+      "mean_world_position_error_m": 0.0031890616800183957,
+      "predictions_with_bbox": 9,
+      "bbox_output_coverage_pct": 100.0,
+      "segmentation_mean_iou_pct": null,
+      "bbox_map50_pct": null,
+      "detection_match_tolerance_m": 0.055
+    },
+    "mechanics": {
+      "stage_trace_available": false,
+      "stage_jobs_recorded": 0,
+      "grasp_success_pct": null,
+      "lift_success_pct": null,
+      "transport_retention_pct": null,
+      "release_completion_pct": null,
+      "final_placement_success_pct": 11.11111111111111,
+      "stacking_success_pct": 0.0,
+      "mean_final_xy_error_m": 0.0872556088551597,
+      "mean_final_z_error_m": 0.10575305570926463,
+      "agent_attempted": 9,
+      "agent_completed": 6,
+      "agent_failures": 3,
+      "verification_failures": 0,
+      "all_towers_horizontal_ok": false,
+      "all_towers_vertical_ok": false,
+      "all_cubes_stable": true,
+      "overall_task_success": false
+    },
+    "agent": {
+      "success": false,
+      "detections": [
+        {
+          "color": "green",
+          "position": [
+            0.37527755092892506,
+            -0.25012391529798667,
+            0.325
+          ],
+          "centroid_uv": [
+            282.6277056277056,
+            254.94805194805195
+          ],
+          "pixel_area": 231,
+          "bbox": [
+            274,
+            248,
+            18,
+            17
+          ],
+          "confidence": 0.8995534181594849,
+          "yaw": -0.3805077039635876,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6298030682267114
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5690543487760746,
+            0.26173378957304183,
+            0.325
+          ],
+          "centroid_uv": [
+            340.69169960474306,
+            101.57312252964427
+          ],
+          "pixel_area": 253,
+          "bbox": [
+            333,
+            93,
+            17,
+            19
+          ],
+          "confidence": 0.878530740737915,
+          "yaw": 0.32174997859294985,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7761802010410177
+        },
+        {
+          "color": "green",
+          "position": [
+            0.3818967642672081,
+            -0.3738143546066795,
+            0.325
+          ],
+          "centroid_uv": [
+            284.6111111111111,
+            292.0111111111111
+          ],
+          "pixel_area": 270,
+          "bbox": [
+            276,
+            283,
+            18,
+            20
+          ],
+          "confidence": 0.8761270642280579,
+          "yaw": -0.3487707223155896,
+          "yaw_valid": true,
+          "orientation_confidence": 0.5977378452791859
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5012322327698725,
+            -0.3843411023780082,
+            0.325
+          ],
+          "centroid_uv": [
+            320.3692307692308,
+            295.1653846153846
+          ],
+          "pixel_area": 260,
+          "bbox": [
+            313,
+            287,
+            17,
+            19
+          ],
+          "confidence": 0.8679865002632141,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6446600566131828
+        },
+        {
+          "color": "red",
+          "position": [
+            0.32562004712525106,
+            0.06539866250781802,
+            0.325
+          ],
+          "centroid_uv": [
+            267.7481481481482,
+            160.4037037037037
+          ],
+          "pixel_area": 270,
+          "bbox": [
+            258,
+            152,
+            20,
+            20
+          ],
+          "confidence": 0.8564224243164062,
+          "yaw": -0.540419500270584,
+          "yaw_valid": true,
+          "orientation_confidence": 0.3107787846203604
+        },
+        {
+          "color": "red",
+          "position": [
+            0.6000796502334833,
+            -0.30957029509909956,
+            0.325
+          ],
+          "centroid_uv": [
+            349.98823529411766,
+            272.7607843137255
+          ],
+          "pixel_area": 255,
+          "bbox": [
+            343,
+            263,
+            17,
+            21
+          ],
+          "confidence": 0.8471905589103699,
+          "yaw": 0.3487721497846814,
+          "yaw_valid": true,
+          "orientation_confidence": 0.5878175070737411
+        },
+        {
+          "color": "red",
+          "position": [
+            0.4999482589599214,
+            0.2886373920785861,
+            0.325
+          ],
+          "centroid_uv": [
+            319.984496124031,
+            93.51162790697674
+          ],
+          "pixel_area": 258,
+          "bbox": [
+            313,
+            85,
+            16,
+            18
+          ],
+          "confidence": 0.7915628552436829,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7121353644510059
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5682319834223204,
+            0.3752003473793264,
+            0.325
+          ],
+          "centroid_uv": [
+            340.44528301886794,
+            67.57358490566038
+          ],
+          "pixel_area": 265,
+          "bbox": [
+            333,
+            57,
+            17,
+            22
+          ],
+          "confidence": 0.7347177267074585,
+          "yaw": -0.7853981633974483,
+          "yaw_valid": true,
+          "orientation_confidence": 0.2940845288940474
+        },
+        {
+          "color": "green",
+          "position": [
+            0.3861636456361284,
+            -0.36137173470827866,
+            0.325
+          ],
+          "centroid_uv": [
+            285.88965517241377,
+            288.28275862068966
+          ],
+          "pixel_area": 145,
+          "bbox": [
+            279,
+            282,
+            14,
+            13
+          ],
+          "confidence": 0.43115612864494324,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.16953369547527872
+        }
+      ],
+      "count_matrix": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "completed": 6,
+      "attempted": 9,
+      "failures": [
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "blue",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "placed_per_color": {
+        "red": 3,
+        "green": 2,
+        "blue": 1
+      }
+    },
+    "debug_trace": [],
+    "captured_console": "\n=== YOLO RAW DETECTIONS ===\nDetection 0: class=green_cube, confidence=0.8996, bbox=[273.52471923828125, 247.00723266601562, 291.2305908203125, 264.9988098144531]\nDetection 1: class=green_cube, confidence=0.8785, bbox=[332.0306396484375, 92.37736511230469, 349.82977294921875, 111.94825744628906]\nDetection 2: class=green_cube, confidence=0.8761, bbox=[275.86553955078125, 282.9385681152344, 293.61981201171875, 302.7107238769531]\nDetection 3: class=blue_cube, confidence=0.8680, bbox=[312.4619445800781, 286.59674072265625, 329.9765930175781, 305.23712158203125]\nDetection 4: class=red_cube, confidence=0.8564, bbox=[257.6588134765625, 151.81497192382812, 277.5528564453125, 171.19497680664062]\nDetection 5: class=red_cube, confidence=0.8472, bbox=[342.0062255859375, 262.6416931152344, 359.837158203125, 283.2707214355469]\nDetection 6: class=red_cube, confidence=0.7916, bbox=[312.6018981933594, 84.75541687011719, 328.7548522949219, 102.86170959472656]\nDetection 7: class=blue_cube, confidence=0.7347, bbox=[332.8444519042969, 56.330810546875, 349.9141540527344, 79.78790283203125]\nDetection 8: class=green_cube, confidence=0.4312, bbox=[278.3265380859375, 281.16961669921875, 292.7279052734375, 294.14752197265625]\nDetection 9: class=red_cube, confidence=0.0692, bbox=[287.81024169921875, 191.68215942382812, 297.09954833984375, 199.65200805664062]\n[YOLO DEBUG] raw_boxes= 10 raw_masks= 10\n[YOLO DEBUG] accepted_detections= 9 rejected_low_confidence= 1 rejected_small_mask= 0\n[IK SEED 00] SUCCESS iterations=14 position=0.000011m orientation=1.567deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.100713m best_orientation=1.875deg best_score=16.261993 final_position=0.100713m final_orientation=1.875deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=7 position=0.000349m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000477m orientation=0.002deg\n[IK SEED 00] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.089484m best_orientation=4.872deg best_score=13.034874 final_position=0.089484m final_orientation=4.872deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=10 position=0.001063m orientation=0.015deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143733m best_orientation=0.870deg best_score=33.061746 final_position=0.143733m final_orientation=0.870deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000263m orientation=0.009deg\n[IK SEED 00] SUCCESS iterations=21 position=0.000050m orientation=0.958deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000146m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000102m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=20 position=0.000085m orientation=0.004deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.144545m best_orientation=0.676deg best_score=33.433589 final_position=0.144545m final_orientation=0.676deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.001349m orientation=0.042deg\n[IK SEED 00] SUCCESS iterations=29 position=0.000172m orientation=0.548deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000058m orientation=0.007deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000079m orientation=0.007deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.606573m best_orientation=0.511deg best_score=588.692411 final_position=0.606573m final_orientation=0.511deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.769553m best_orientation=20.028deg best_score=951.310947 final_position=0.769553m final_orientation=20.028deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.427379m best_orientation=20.092deg best_score=296.039197 final_position=0.427379m final_orientation=20.092deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.605214m best_orientation=17.471deg best_score=588.923825 final_position=0.605214m final_orientation=17.471deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.632450m best_orientation=16.917deg best_score=642.679829 final_position=0.632450m final_orientation=16.917deg final_damping=0.80000\n[IK SEED 05] SUCCESS iterations=32 position=0.000410m orientation=0.007deg\n[IK SEED 00] stop=stagnation iterations=27 accepted=6 rejected=21 best_position=0.139391m best_orientation=7.731deg best_score=31.649810 final_position=0.139391m final_orientation=7.731deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.248925m best_orientation=20.070deg best_score=102.928888 final_position=0.248925m final_orientation=20.070deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.247990m best_orientation=22.127deg best_score=103.001730 final_position=0.247990m final_orientation=22.127deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.056018m best_orientation=17.608deg best_score=7.935722 final_position=0.056018m final_orientation=17.608deg final_damping=0.80000\n[IK SEED 04] SUCCESS iterations=14 position=0.000520m orientation=0.007deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000372m orientation=0.005deg\n[IK SEED 00] SUCCESS iterations=5 position=0.000835m orientation=0.035deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000379m orientation=0.007deg\n[IK SEED 00] SUCCESS iterations=14 position=0.000325m orientation=0.003deg\n[IK SEED 00] SUCCESS iterations=8 position=0.001022m orientation=0.009deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000056m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=5 position=0.000789m orientation=0.010deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000377m orientation=0.007deg\n[IK SEED 00] SUCCESS iterations=14 position=0.000450m orientation=0.001deg\n[IK SEED 00] stop=stagnation iterations=29 accepted=7 rejected=22 best_position=0.096679m best_orientation=16.639deg best_score=17.557953 final_position=0.096679m final_orientation=16.639deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.262497m best_orientation=19.997deg best_score=114.007071 final_position=0.262497m final_orientation=19.997deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.240759m best_orientation=25.763deg best_score=98.983605 final_position=0.240759m final_orientation=25.763deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.038604m best_orientation=15.149deg best_score=4.542118 final_position=0.038604m final_orientation=15.149deg final_damping=0.80000\n[IK SEED 04] SUCCESS iterations=11 position=0.001187m orientation=0.022deg\n[IK SEED 00] SUCCESS iterations=11 position=0.000082m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=5 position=0.000803m orientation=0.008deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000299m orientation=0.007deg\n[IK SEED 00] stop=iteration_limit iterations=300 accepted=202 rejected=98 best_position=0.003728m best_orientation=2.574deg best_score=0.084553 final_position=0.003728m final_orientation=2.574deg final_damping=0.14543\n[IK SEED 01] stop=iteration_limit iterations=150 accepted=102 rejected=48 best_position=0.003737m best_orientation=2.577deg best_score=0.084778 final_position=0.003737m final_orientation=2.577deg final_damping=0.25469\n[IK SEED 02] stop=stagnation iterations=32 accepted=10 rejected=22 best_position=0.150954m best_orientation=12.359deg best_score=37.895368 final_position=0.150954m final_orientation=12.359deg final_damping=0.80000\n[IK SEED 03] stop=iteration_limit iterations=150 accepted=99 rejected=51 best_position=0.003722m best_orientation=2.581deg best_score=0.084769 final_position=0.003722m final_orientation=2.581deg final_damping=0.13259\n[IK SEED 04] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.234974m best_orientation=15.862deg best_score=90.706255 final_position=0.234974m final_orientation=15.862deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.252350m best_orientation=23.951deg best_score=107.282013 final_position=0.252350m final_orientation=23.951deg final_damping=0.80000\n[IK SEED 06] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003731m best_orientation=2.575deg best_score=0.084612 final_position=0.003731m final_orientation=2.575deg final_damping=0.08914\n[IK SEED 07] stop=stagnation iterations=34 accepted=10 rejected=24 best_position=0.126574m best_orientation=9.207deg best_score=26.430708 final_position=0.126574m final_orientation=9.207deg final_damping=0.80000\n[IK SEED 08] stop=iteration_limit iterations=150 accepted=105 rejected=45 best_position=0.003725m best_orientation=2.578deg best_score=0.084692 final_position=0.003725m final_orientation=2.578deg final_damping=0.18942\n[IK SEED 09] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003710m best_orientation=2.581deg best_score=0.084667 final_position=0.003710m final_orientation=2.581deg final_damping=0.13977\n[IK SEED 10] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.167962m best_orientation=19.852deg best_score=48.843623 final_position=0.167962m final_orientation=19.852deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.171110m best_orientation=25.441deg best_score=52.930848 final_position=0.171110m final_orientation=25.441deg final_damping=0.80000\n[IK SEED 12] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003719m best_orientation=2.578deg best_score=0.084618 final_position=0.003719m final_orientation=2.578deg final_damping=0.13977\n[IK SEED 13] stop=iteration_limit iterations=150 accepted=99 rejected=51 best_position=0.003750m best_orientation=2.599deg best_score=0.085991 final_position=0.003750m final_orientation=2.599deg final_damping=0.18417\n[IK SEED 14] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003720m best_orientation=2.578deg best_score=0.084634 final_position=0.003720m final_orientation=2.578deg final_damping=0.12734\n[IK SEED 15] stop=stagnation iterations=42 accepted=14 rejected=28 best_position=0.078288m best_orientation=15.458deg best_score=12.052928 final_position=0.078288m final_orientation=15.458deg final_damping=0.80000\n[IK SEED 16] stop=iteration_limit iterations=150 accepted=101 rejected=49 best_position=0.003723m best_orientation=2.582deg best_score=0.084840 final_position=0.003723m final_orientation=2.582deg final_damping=0.13424\n[IK SEED 17] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003713m best_orientation=2.580deg best_score=0.084656 final_position=0.003713m final_orientation=2.580deg final_damping=0.13806\n[IK SEED 18] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.205145m best_orientation=17.842deg best_score=70.327674 final_position=0.205145m final_orientation=17.842deg final_damping=0.80000\n[IK SEED 19] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.003714m best_orientation=2.591deg best_score=0.085205 final_position=0.003714m final_orientation=2.591deg final_damping=0.20955\n[IK SEED 20] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.253612m best_orientation=13.157deg best_score=104.537937 final_position=0.253612m final_orientation=13.157deg final_damping=0.80000\n[IK SEED 21] stop=iteration_limit iterations=150 accepted=99 rejected=51 best_position=0.003741m best_orientation=2.583deg best_score=0.085119 final_position=0.003741m final_orientation=2.583deg final_damping=0.35656\n[IK SEED 22] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.181081m best_orientation=18.496deg best_score=55.680885 final_position=0.181081m final_orientation=18.496deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 0\nBest score: 0.084553324\nStored best position residual: 0.003728415 m\nStored best orientation residual: 0.044932123 rad (2.5744 deg)\nRecomputed position residual: 0.003728415 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.044932123 rad (2.5744 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.131864m best_orientation=2.210deg best_score=27.866936 final_position=0.131864m final_orientation=2.210deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=25 accepted=5 rejected=20 best_position=0.229298m best_orientation=15.266deg best_score=86.315243 final_position=0.229298m final_orientation=15.266deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=27 accepted=5 rejected=22 best_position=0.203153m best_orientation=12.884deg best_score=67.594371 final_position=0.203153m final_orientation=12.884deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.060323m best_orientation=5.999deg best_score=6.160451 final_position=0.060323m final_orientation=5.999deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.272111m best_orientation=11.378deg best_score=119.688007 final_position=0.272111m final_orientation=11.378deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.180924m best_orientation=12.113deg best_score=53.752863 final_position=0.180924m final_orientation=12.113deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.180630m best_orientation=12.226deg best_score=53.608779 final_position=0.180630m final_orientation=12.226deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=42 accepted=16 rejected=26 best_position=0.025906m best_orientation=20.671deg best_score=5.091104 final_position=0.025906m final_orientation=20.671deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=21 accepted=6 rejected=15 best_position=0.030341m best_orientation=11.733deg best_score=2.767171 final_position=0.030341m final_orientation=11.733deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.115667m best_orientation=19.143deg best_score=24.851708 final_position=0.115667m final_orientation=19.143deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.116563m best_orientation=19.189deg best_score=25.201017 final_position=0.116563m final_orientation=19.189deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.211452m best_orientation=20.287deg best_score=75.408270 final_position=0.211452m final_orientation=20.287deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.120885m best_orientation=26.073deg best_score=29.772580 final_position=0.120885m final_orientation=26.073deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.132815m best_orientation=16.515deg best_score=30.787965 final_position=0.132815m final_orientation=16.515deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.132875m best_orientation=16.254deg best_score=30.732829 final_position=0.132875m final_orientation=16.254deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=21 accepted=6 rejected=15 best_position=0.023458m best_orientation=11.940deg best_score=2.220763 final_position=0.023458m final_orientation=11.940deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.164638m best_orientation=2.878deg best_score=43.446756 final_position=0.164638m final_orientation=2.878deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.072332m best_orientation=22.784deg best_score=13.251501 final_position=0.072332m final_orientation=22.784deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=24 accepted=3 rejected=21 best_position=0.329847m best_orientation=29.735deg best_score=182.391253 final_position=0.329847m final_orientation=29.735deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.201191m best_orientation=20.389deg best_score=68.673059 final_position=0.201191m final_orientation=20.389deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.200900m best_orientation=20.254deg best_score=68.434045 final_position=0.200900m final_orientation=20.254deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.067191m best_orientation=18.039deg best_score=10.282788 final_position=0.067191m final_orientation=18.039deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.323642m best_orientation=25.815deg best_score=173.856239 final_position=0.323642m final_orientation=25.815deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 15\nBest score: 2.220763489\nStored best position residual: 0.023457649 m\nStored best orientation residual: 0.208391918 rad (11.9400 deg)\nRecomputed position residual: 0.023457649 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.208391918 rad (11.9400 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] SUCCESS iterations=27 position=0.000275m orientation=0.011deg\n[IK SEED 00] SUCCESS iterations=10 position=0.000233m orientation=0.017deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000575m orientation=0.021deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.677442m best_orientation=0.731deg best_score=734.289302 final_position=0.677442m final_orientation=0.731deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.853217m best_orientation=20.026deg best_score=1168.537198 final_position=0.853217m final_orientation=20.026deg final_damping=0.80000\n[IK SEED 02] stop=iteration_limit iterations=150 accepted=101 rejected=49 best_position=0.003731m best_orientation=2.575deg best_score=0.084605 final_position=0.003731m final_orientation=2.575deg final_damping=0.06240\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.713205m best_orientation=17.827deg best_score=816.846939 final_position=0.713205m final_orientation=17.827deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=52 accepted=26 rejected=26 best_position=0.089626m best_orientation=13.557deg best_score=14.580538 final_position=0.089626m final_orientation=13.557deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.817458m best_orientation=19.904deg best_score=1072.904409 final_position=0.817458m final_orientation=19.904deg final_damping=0.80000\n[IK SEED 06] stop=iteration_limit iterations=150 accepted=98 rejected=52 best_position=0.003725m best_orientation=2.576deg best_score=0.084592 final_position=0.003725m final_orientation=2.576deg final_damping=0.23022\n[IK SEED 07] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.638049m best_orientation=25.135deg best_score=657.309812 final_position=0.638049m final_orientation=25.135deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.715146m best_orientation=26.435deg best_score=824.864956 final_position=0.715146m final_orientation=26.435deg final_damping=0.80000\n[IK SEED 09] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.003712m best_orientation=2.579deg best_score=0.084557 final_position=0.003712m final_orientation=2.579deg final_damping=0.13259\n[IK SEED 10] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.616617m best_orientation=19.825deg best_score=612.041811 final_position=0.616617m final_orientation=19.825deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.731458m best_orientation=22.374deg best_score=860.756285 final_position=0.731458m final_orientation=22.374deg final_damping=0.80000\n[IK SEED 12] stop=iteration_limit iterations=150 accepted=101 rejected=49 best_position=0.003720m best_orientation=2.577deg best_score=0.084561 final_position=0.003720m final_orientation=2.577deg final_damping=0.09471\n[IK SEED 13] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.677442m best_orientation=20.107deg best_score=738.085301 final_position=0.677442m final_orientation=20.107deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=55 accepted=25 rejected=30 best_position=0.142179m best_orientation=18.932deg best_score=35.713884 final_position=0.142179m final_orientation=18.932deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.783592m best_orientation=15.631deg best_score=984.722246 final_position=0.783592m final_orientation=15.631deg final_damping=0.80000\n[IK SEED 16] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.003713m best_orientation=2.578deg best_score=0.084557 final_position=0.003713m final_orientation=2.578deg final_damping=0.13259\n[IK SEED 17] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.642627m best_orientation=32.353deg best_score=670.592759 final_position=0.642627m final_orientation=32.353deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=49 accepted=24 rejected=25 best_position=0.103180m best_orientation=16.621deg best_score=19.631053 final_position=0.103180m final_orientation=16.621deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.818249m best_orientation=17.639deg best_score=1074.175898 final_position=0.818249m final_orientation=17.639deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=24 accepted=9 rejected=15 best_position=0.117497m best_orientation=25.250deg best_score=28.082940 final_position=0.117497m final_orientation=25.250deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=22 accepted=3 rejected=19 best_position=0.769339m best_orientation=39.150deg best_score=961.422993 final_position=0.769339m final_orientation=39.150deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=25 accepted=10 rejected=15 best_position=0.057830m best_orientation=23.461deg best_score=10.525881 final_position=0.057830m final_orientation=23.461deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 16\nBest score: 0.084556665\nStored best position residual: 0.003713119 m\nStored best orientation residual: 0.044998943 rad (2.5782 deg)\nRecomputed position residual: 0.003713119 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.044998943 rad (2.5782 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.085586m best_orientation=4.701deg best_score=11.927805 final_position=0.085586m final_orientation=4.701deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=22 accepted=4 rejected=18 best_position=0.226321m best_orientation=17.595deg best_score=84.864445 final_position=0.226321m final_orientation=17.595deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.208526m best_orientation=14.189deg best_score=71.465988 final_position=0.208526m final_orientation=14.189deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=25 accepted=4 rejected=21 best_position=0.065503m best_orientation=4.943deg best_score=7.094794 final_position=0.065503m final_orientation=4.943deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.267853m best_orientation=8.561deg best_score=115.481580 final_position=0.267853m final_orientation=8.561deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.179294m best_orientation=11.080deg best_score=52.588584 final_position=0.179294m final_orientation=11.080deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=27 accepted=6 rejected=21 best_position=0.192608m best_orientation=17.714deg best_score=62.306814 final_position=0.192608m final_orientation=17.714deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=42 accepted=16 rejected=26 best_position=0.026066m best_orientation=20.758deg best_score=5.138333 final_position=0.026066m final_orientation=20.758deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=25 accepted=5 rejected=20 best_position=0.030086m best_orientation=11.961deg best_score=2.793210 final_position=0.030086m final_orientation=11.961deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.168689m best_orientation=17.273deg best_score=48.334740 final_position=0.168689m final_orientation=17.273deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.169831m best_orientation=17.345deg best_score=48.976721 final_position=0.169831m final_orientation=17.345deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.214245m best_orientation=20.607deg best_score=77.433946 final_position=0.214245m final_orientation=20.607deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.106795m best_orientation=27.537deg best_score=25.377525 final_position=0.106795m final_orientation=27.537deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.086381m best_orientation=16.844deg best_score=14.606169 final_position=0.086381m final_orientation=16.844deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.085947m best_orientation=16.850deg best_score=14.488318 final_position=0.085947m final_orientation=16.850deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=20 accepted=5 rejected=15 best_position=0.021832m best_orientation=12.539deg best_score=2.240815 final_position=0.021832m final_orientation=12.539deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.167034m best_orientation=2.635deg best_score=44.705895 final_position=0.167034m final_orientation=2.635deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.073547m best_orientation=23.239deg best_score=13.732133 final_position=0.073547m final_orientation=23.239deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=24 accepted=3 rejected=21 best_position=0.332714m best_orientation=30.050deg best_score=185.607520 final_position=0.332714m final_orientation=30.050deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.203818m best_orientation=20.362deg best_score=70.365001 final_position=0.203818m final_orientation=20.362deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.203850m best_orientation=20.508deg best_score=70.441823 final_position=0.203850m final_orientation=20.508deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=20 accepted=3 rejected=17 best_position=0.060251m best_orientation=17.865deg best_score=8.808910 final_position=0.060251m final_orientation=17.865deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.338228m best_orientation=30.473deg best_score=191.768153 final_position=0.338228m final_orientation=30.473deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 15\nBest score: 2.240814689\nStored best position residual: 0.021832189 m\nStored best orientation residual: 0.218845029 rad (12.5389 deg)\nRecomputed position residual: 0.021832189 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.218845029 rad (12.5389 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.087381m best_orientation=16.946deg best_score=14.916642 final_position=0.087381m final_orientation=16.946deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=21 accepted=4 rejected=17 best_position=0.214102m best_orientation=18.500deg best_score=76.561525 final_position=0.214102m final_orientation=18.500deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=24 accepted=4 rejected=20 best_position=0.203268m best_orientation=11.935deg best_score=67.447436 final_position=0.203268m final_orientation=11.935deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.080230m best_orientation=4.371deg best_score=10.478455 final_position=0.080230m final_orientation=4.371deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.255599m best_orientation=17.714deg best_score=107.479211 final_position=0.255599m final_orientation=17.714deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.166940m best_orientation=22.190deg best_score=49.219514 final_position=0.166940m final_orientation=22.190deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.189083m best_orientation=15.249deg best_score=59.389956 final_position=0.189083m final_orientation=15.249deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=33 accepted=9 rejected=24 best_position=0.023499m best_orientation=17.499deg best_score=3.762460 final_position=0.023499m final_orientation=17.499deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=29 accepted=7 rejected=22 best_position=0.024693m best_orientation=9.902deg best_score=1.897531 final_position=0.024693m final_orientation=9.902deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.111126m best_orientation=27.171deg best_score=26.699571 final_position=0.111126m final_orientation=27.171deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.158810m best_orientation=12.679deg best_score=41.864137 final_position=0.158810m final_orientation=12.679deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.209728m best_orientation=21.061deg best_score=74.548046 final_position=0.209728m final_orientation=21.061deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=23 accepted=5 rejected=18 best_position=0.098209m best_orientation=27.863deg best_score=22.730803 final_position=0.098209m final_orientation=27.863deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.087137m best_orientation=5.177deg best_score=12.400511 final_position=0.087137m final_orientation=5.177deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.088740m best_orientation=36.222deg best_score=24.935139 final_position=0.088740m final_orientation=36.222deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.029346m best_orientation=14.097deg best_score=3.246349 final_position=0.029346m final_orientation=14.097deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.159376m best_orientation=9.613deg best_score=41.510190 final_position=0.159376m final_orientation=9.613deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=25 accepted=6 rejected=19 best_position=0.072955m best_orientation=18.173deg best_score=11.620963 final_position=0.072955m final_orientation=18.173deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.323914m best_orientation=31.352deg best_score=177.113521 final_position=0.323914m final_orientation=31.352deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=22 accepted=5 rejected=17 best_position=0.194207m best_orientation=27.237deg best_score=67.320592 final_position=0.194207m final_orientation=27.237deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.204921m best_orientation=29.888deg best_score=75.586640 final_position=0.204921m final_orientation=29.888deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=34 accepted=10 rejected=24 best_position=0.055760m best_orientation=18.161deg best_score=8.075590 final_position=0.055760m final_orientation=18.161deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=24 accepted=3 rejected=21 best_position=0.322421m best_orientation=33.885deg best_score=177.123383 final_position=0.322421m final_orientation=33.885deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 8\nBest score: 1.897530584\nStored best position residual: 0.024693148 m\nStored best orientation residual: 0.172830753 rad (9.9025 deg)\nRecomputed position residual: 0.024693148 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.172830753 rad (9.9025 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] SUCCESS iterations=33 position=0.000025m orientation=1.466deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.101510m best_orientation=1.713deg best_score=16.514464 final_position=0.101510m final_orientation=1.713deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=7 position=0.001998m orientation=0.099deg\n[IK SEED 00] SUCCESS iterations=14 position=0.000144m orientation=0.004deg\n[IK SEED 00] stop=stagnation iterations=25 accepted=10 rejected=15 best_position=0.351106m best_orientation=22.088deg best_score=201.827434 final_position=0.351106m final_orientation=22.088deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=25 accepted=10 rejected=15 best_position=0.544071m best_orientation=23.757deg best_score=478.928343 final_position=0.544071m final_orientation=23.757deg final_damping=0.80000\n[IK SEED 02] SUCCESS iterations=24 position=0.000096m orientation=0.029deg\n[IK SEED 00] SUCCESS iterations=7 position=0.000689m orientation=0.013deg\n",
+    "duration_seconds": 105.75010460001067,
+    "placement_success_pct": 11.11111111111111,
+    "video_saved": false,
+    "video_path": null,
+    "video_threshold_pct": 45.0,
+    "video_trigger_metric": "mechanics.final_placement_success_pct"
+  },
+  {
+    "seed": 900,
+    "k": 4,
+    "status": "ok",
+    "evaluation": {
+      "success": false,
+      "inventory_ok": true,
+      "color_complete": true,
+      "assignment_ok": true,
+      "correct_tables": false,
+      "horizontal_alignment_ok": false,
+      "vertical_alignment_ok": false,
+      "upright_ok": false,
+      "stable": true,
+      "expected_assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "initial_count_matrix": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "final_color_counts": {
+        "red": 4,
+        "green": 4,
+        "blue": 4
+      },
+      "tower_counts": {
+        "red": 4,
+        "green": 4,
+        "blue": 4
+      },
+      "cube_count": 12,
+      "expected_cube_count": 12,
+      "stack_height_errors": {
+        "red": 0.15012555706296749,
+        "green": 0.30012555706296695,
+        "blue": 0.10241798118770035
+      },
+      "max_xy_errors": {
+        "red": 0.15512272586789644,
+        "green": 0.2039599646139386,
+        "blue": 0.18649648410280348
+      },
+      "max_tilt_degrees": {
+        "red": 180.0,
+        "green": 90.00000000206266,
+        "blue": 16.701490564009095
+      },
+      "tower_spreads": {
+        "red": 0.15512272586789644,
+        "green": 0.2039599646139386,
+        "blue": 0.18649648410280348
+      },
+      "tower_center_errors": {
+        "red": 0.07305499997124239,
+        "green": 0.03326819768778275,
+        "blue": 0.09619166956385894
+      },
+      "max_cube_speeds": {
+        "red": 0.0008259772479438059,
+        "green": 0.0005987271782167215,
+        "blue": 0.0004437983217548549
+      },
+      "placements": [
+        {
+          "color": "red",
+          "position": [
+            0.6239687574324126,
+            -0.31743428239899835,
+            0.3248744429370325
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.12419147061744788,
+          "tilt_degrees": 180.0,
+          "linear_speed": 1.679739758360042e-10
+        },
+        {
+          "color": "red",
+          "position": [
+            0.4515800837128528,
+            -0.25035628348483935,
+            0.32487444293703255
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.07682357198799852,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.5080910424473314e-10
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5052173004012621,
+            -0.15496503666201764,
+            0.315048623679844
+          ],
+          "target_table": 0,
+          "actual_table": 1,
+          "inside_table": false,
+          "xy_error": 0.15512272586789644,
+          "tilt_degrees": 89.99596098447267,
+          "linear_speed": 0.0006272597073891713
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5074189333511308,
+            -0.2386480570293895,
+            0.3247648192880793
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.07173660389055071,
+          "tilt_degrees": 179.85258693810684,
+          "linear_speed": 0.0008259772479438059
+        },
+        {
+          "color": "green",
+          "position": [
+            0.622277749581217,
+            -0.5488971853800447,
+            0.024874442937033045
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": false,
+          "xy_error": 0.1888339164529131,
+          "tilt_degrees": 90.00000000206266,
+          "linear_speed": 1.580960893538315e-10
+        },
+        {
+          "color": "green",
+          "position": [
+            0.3622433348038478,
+            -0.2545913288425355,
+            0.3248744429370325
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.2039599646139386,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.5959132437501733e-10
+        },
+        {
+          "color": "green",
+          "position": [
+            0.49529214120954973,
+            -0.40089796305787734,
+            0.3248744429370326
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.006244248671005916,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.6576013037023106e-10
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5346390171027752,
+            -0.2833278457952813,
+            0.3248744578225261
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.12650681647509435,
+          "tilt_degrees": 4.331586748609498e-05,
+          "linear_speed": 0.0005987271782167215
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.5398576616663215,
+            -0.03281244447218609,
+            0.32487444293703355
+          ],
+          "target_table": 0,
+          "actual_table": 1,
+          "inside_table": true,
+          "xy_error": 0.18649648410280348,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.6032864070736926e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.49148001525697066,
+            -0.20741956480560317,
+            0.3725820188122997
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.011404084257751818,
+          "tilt_degrees": 16.701490564009095,
+          "linear_speed": 0.0004437983217548549
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.4004590660897222,
+            -0.21462356677922126,
+            0.32487444293703344
+          ],
+          "target_table": 0,
+          "actual_table": 0,
+          "inside_table": true,
+          "xy_error": 0.09954164568511009,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.6871222609455813e-10
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.4725657487988754,
+            -0.03245304528862451,
+            0.32487444293703277
+          ],
+          "target_table": 0,
+          "actual_table": 1,
+          "inside_table": true,
+          "xy_error": 0.18459693608877528,
+          "tilt_degrees": 0.0,
+          "linear_speed": 1.6279210057233178e-10
+        }
+      ],
+      "agent_completed": 7,
+      "agent_attempted": 10,
+      "agent_failures": [
+        {
+          "color": "red",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 0
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "sim_steps": 51327.0,
+      "moves": 42.0
+    },
+    "vision": {
+      "ground_truth_objects": 12,
+      "expected_cube_count": 12,
+      "predicted_objects": 10,
+      "matched_objects": 10,
+      "detection_precision_pct": 100.0,
+      "detection_recall_pct": 83.33333333333333,
+      "detection_f1_pct": 90.9090909090909,
+      "color_accuracy_pct": 100.0,
+      "table_mapping_accuracy_pct": 100.0,
+      "mean_world_position_error_m": 0.003484078285900749,
+      "predictions_with_bbox": 10,
+      "bbox_output_coverage_pct": 100.0,
+      "segmentation_mean_iou_pct": null,
+      "bbox_map50_pct": null,
+      "detection_match_tolerance_m": 0.055
+    },
+    "mechanics": {
+      "stage_trace_available": false,
+      "stage_jobs_recorded": 0,
+      "grasp_success_pct": null,
+      "lift_success_pct": null,
+      "transport_retention_pct": null,
+      "release_completion_pct": null,
+      "final_placement_success_pct": 0.0,
+      "stacking_success_pct": 0.0,
+      "mean_final_xy_error_m": 0.11962153905927385,
+      "mean_final_z_error_m": 0.09697787807508235,
+      "agent_attempted": 10,
+      "agent_completed": 7,
+      "agent_failures": 3,
+      "verification_failures": 0,
+      "all_towers_horizontal_ok": false,
+      "all_towers_vertical_ok": false,
+      "all_cubes_stable": true,
+      "overall_task_success": false
+    },
+    "agent": {
+      "success": false,
+      "detections": [
+        {
+          "color": "green",
+          "position": [
+            0.3751705790310167,
+            -0.250224731443696,
+            0.325
+          ],
+          "centroid_uv": [
+            282.59565217391304,
+            254.97826086956522
+          ],
+          "pixel_area": 230,
+          "bbox": [
+            274,
+            248,
+            18,
+            17
+          ],
+          "confidence": 0.8994941711425781,
+          "yaw": -0.3805073943654864,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6667624434818094
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5690543487760746,
+            0.26173378957304183,
+            0.325
+          ],
+          "centroid_uv": [
+            340.69169960474306,
+            101.57312252964427
+          ],
+          "pixel_area": 253,
+          "bbox": [
+            333,
+            93,
+            17,
+            19
+          ],
+          "confidence": 0.8786330223083496,
+          "yaw": 0.32174997859294985,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7761802010410177
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5011255198012395,
+            -0.38390695173911343,
+            0.325
+          ],
+          "centroid_uv": [
+            320.33725490196076,
+            295.0352941176471
+          ],
+          "pixel_area": 255,
+          "bbox": [
+            313,
+            287,
+            17,
+            18
+          ],
+          "confidence": 0.8650607466697693,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7408713768795208
+        },
+        {
+          "color": "red",
+          "position": [
+            0.3820948109376607,
+            -0.3747506518444356,
+            0.325
+          ],
+          "centroid_uv": [
+            284.67045454545456,
+            292.2916666666667
+          ],
+          "pixel_area": 264,
+          "bbox": [
+            276,
+            284,
+            18,
+            19
+          ],
+          "confidence": 0.8625137805938721,
+          "yaw": -0.32174950206746944,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6072534366240572
+        },
+        {
+          "color": "red",
+          "position": [
+            0.32562004712525106,
+            0.06539866250781802,
+            0.325
+          ],
+          "centroid_uv": [
+            267.7481481481482,
+            160.4037037037037
+          ],
+          "pixel_area": 270,
+          "bbox": [
+            258,
+            152,
+            20,
+            20
+          ],
+          "confidence": 0.8564615249633789,
+          "yaw": -0.540419500270584,
+          "yaw_valid": true,
+          "orientation_confidence": 0.3107787846203604
+        },
+        {
+          "color": "red",
+          "position": [
+            0.5980613308906588,
+            -0.3087627115172869,
+            0.325
+          ],
+          "centroid_uv": [
+            349.38345864661653,
+            272.5187969924812
+          ],
+          "pixel_area": 266,
+          "bbox": [
+            341,
+            263,
+            18,
+            21
+          ],
+          "confidence": 0.8450831174850464,
+          "yaw": 0.3487721497846814,
+          "yaw_valid": true,
+          "orientation_confidence": 0.6080895569278301
+        },
+        {
+          "color": "green",
+          "position": [
+            0.5666143636801456,
+            0.37498539899602884,
+            0.325
+          ],
+          "centroid_uv": [
+            339.9605734767025,
+            67.63799283154121
+          ],
+          "pixel_area": 279,
+          "bbox": [
+            331,
+            58,
+            19,
+            21
+          ],
+          "confidence": 0.8222716450691223,
+          "yaw": 0.7086269158583556,
+          "yaw_valid": true,
+          "orientation_confidence": 0.21596815621172508
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.45409541158085015,
+            -0.2563419439721636,
+            0.325
+          ],
+          "centroid_uv": [
+            306.2449799196787,
+            256.8112449799197
+          ],
+          "pixel_area": 249,
+          "bbox": [
+            298,
+            248,
+            17,
+            20
+          ],
+          "confidence": 0.8129907846450806,
+          "yaw": 0.6435011087932843,
+          "yaw_valid": true,
+          "orientation_confidence": 0.32577406831538813
+        },
+        {
+          "color": "red",
+          "position": [
+            0.49997422936613845,
+            0.28874706710176423,
+            0.325
+          ],
+          "centroid_uv": [
+            319.992277992278,
+            93.47876447876448
+          ],
+          "pixel_area": 259,
+          "bbox": [
+            313,
+            85,
+            16,
+            18
+          ],
+          "confidence": 0.790977418422699,
+          "yaw": 0.0,
+          "yaw_valid": true,
+          "orientation_confidence": 0.7152587651722823
+        },
+        {
+          "color": "blue",
+          "position": [
+            0.6759688984089949,
+            -0.2653470847103227,
+            0.325
+          ],
+          "centroid_uv": [
+            372.72796934865903,
+            259.5095785440613
+          ],
+          "pixel_area": 261,
+          "bbox": [
+            363,
+            250,
+            20,
+            21
+          ],
+          "confidence": 0.7355167865753174,
+          "yaw": -0.7853981633974483,
+          "yaw_valid": true,
+          "orientation_confidence": 0.266785825252783
+        }
+      ],
+      "count_matrix": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "assignment": {
+        "red": 0,
+        "green": 0,
+        "blue": 0
+      },
+      "completed": 7,
+      "attempted": 10,
+      "failures": [
+        {
+          "color": "red",
+          "table": 0,
+          "stage": 4
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 0
+        },
+        {
+          "color": "green",
+          "table": 0,
+          "stage": 0
+        }
+      ],
+      "placed_per_color": {
+        "red": 3,
+        "green": 2,
+        "blue": 2
+      }
+    },
+    "debug_trace": [],
+    "captured_console": "\n=== YOLO RAW DETECTIONS ===\nDetection 0: class=green_cube, confidence=0.8995, bbox=[273.536376953125, 247.03375244140625, 291.3087158203125, 264.99774169921875]\nDetection 1: class=green_cube, confidence=0.8786, bbox=[332.0257568359375, 92.37548065185547, 349.8275146484375, 111.94676971435547]\nDetection 2: class=green_cube, confidence=0.8651, bbox=[312.3656005859375, 286.56976318359375, 329.818359375, 305.19586181640625]\nDetection 3: class=red_cube, confidence=0.8625, bbox=[275.87237548828125, 283.0205078125, 293.65484619140625, 302.8251953125]\nDetection 4: class=red_cube, confidence=0.8565, bbox=[257.65875244140625, 151.81643676757812, 277.55328369140625, 171.19491577148438]\nDetection 5: class=red_cube, confidence=0.8451, bbox=[340.4853210449219, 262.3799743652344, 358.2206115722656, 283.6802062988281]\nDetection 6: class=green_cube, confidence=0.8223, bbox=[330.52093505859375, 57.31184005737305, 349.941650390625, 79.94889831542969]\nDetection 7: class=blue_cube, confidence=0.8130, bbox=[297.23846435546875, 247.76400756835938, 314.58111572265625, 267.7325134277344]\nDetection 8: class=red_cube, confidence=0.7910, bbox=[312.6002197265625, 84.75288391113281, 328.7506103515625, 102.85955810546875]\nDetection 9: class=blue_cube, confidence=0.7355, bbox=[362.73095703125, 249.68807983398438, 382.48626708984375, 271.4751281738281]\nDetection 10: class=red_cube, confidence=0.3928, bbox=[278.8405456542969, 281.078369140625, 290.2191467285156, 290.63531494140625]\nDetection 11: class=blue_cube, confidence=0.0881, bbox=[364.55438232421875, 248.4263916015625, 380.29376220703125, 263.84051513671875]\nDetection 12: class=red_cube, confidence=0.0727, bbox=[287.8111877441406, 191.68345642089844, 297.0989074707031, 199.65074157714844]\n[YOLO DEBUG] raw_boxes= 13 raw_masks= 13\n[YOLO DEBUG] accepted_detections= 10 rejected_low_confidence= 2 rejected_small_mask= 1\n[IK SEED 00] SUCCESS iterations=14 position=0.000011m orientation=1.611deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.100763m best_orientation=1.911deg best_score=16.279483 final_position=0.100763m final_orientation=1.911deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=7 position=0.000254m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000334m orientation=0.002deg\n[IK SEED 00] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.086949m best_orientation=4.793deg best_score=12.312206 final_position=0.086949m final_orientation=4.793deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=10 position=0.000418m orientation=0.007deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143528m best_orientation=0.873deg best_score=32.967530 final_position=0.143528m final_orientation=0.873deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000308m orientation=0.010deg\n[IK SEED 00] SUCCESS iterations=10 position=0.000000m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000154m orientation=0.003deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000031m orientation=0.001deg\n[IK SEED 00] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.079742m best_orientation=7.377deg best_score=10.685531 final_position=0.079742m final_orientation=7.377deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=15 position=0.000436m orientation=0.014deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143208m best_orientation=0.780deg best_score=32.819145 final_position=0.143208m final_orientation=0.780deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.001018m orientation=0.046deg\n[IK SEED 00] SUCCESS iterations=18 position=0.000008m orientation=0.001deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000280m orientation=0.003deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000241m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=22 position=0.000561m orientation=0.017deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143473m best_orientation=0.793deg best_score=32.941331 final_position=0.143473m final_orientation=0.793deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=12 position=0.000417m orientation=0.032deg\n[IK SEED 00] SUCCESS iterations=13 position=0.000312m orientation=0.003deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000103m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000067m orientation=0.002deg\n[IK SEED 00] stop=stagnation iterations=263 accepted=167 rejected=96 best_position=0.002466m best_orientation=1.629deg best_score=0.034690 final_position=0.002466m final_orientation=1.629deg final_damping=0.80000\n[IK SEED 01] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002456m best_orientation=1.634deg best_score=0.034758 final_position=0.002456m final_orientation=1.634deg final_damping=0.13155\n[IK SEED 02] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.136367m best_orientation=41.200deg best_score=45.712485 final_position=0.136367m final_orientation=41.200deg final_damping=0.80000\n[IK SEED 03] stop=iteration_limit iterations=150 accepted=102 rejected=48 best_position=0.002474m best_orientation=1.628deg best_score=0.034723 final_position=0.002474m final_orientation=1.628deg final_damping=0.12734\n[IK SEED 04] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002471m best_orientation=1.629deg best_score=0.034726 final_position=0.002471m final_orientation=1.629deg final_damping=0.13155\n[IK SEED 05] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.002460m best_orientation=1.631deg best_score=0.034706 final_position=0.002460m final_orientation=1.631deg final_damping=0.04794\n[IK SEED 06] stop=stagnation iterations=21 accepted=6 rejected=15 best_position=0.136018m best_orientation=39.562deg best_score=44.316786 final_position=0.136018m final_orientation=39.562deg final_damping=0.80000\n[IK SEED 07] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002453m best_orientation=1.633deg best_score=0.034693 final_position=0.002453m final_orientation=1.633deg final_damping=0.08222\n[IK SEED 08] stop=iteration_limit iterations=150 accepted=105 rejected=45 best_position=0.002469m best_orientation=1.629deg best_score=0.034707 final_position=0.002469m final_orientation=1.629deg final_damping=0.09471\n[IK SEED 09] stop=iteration_limit iterations=150 accepted=104 rejected=46 best_position=0.002461m best_orientation=1.631deg best_score=0.034701 final_position=0.002461m final_orientation=1.631deg final_damping=0.04892\n[IK SEED 10] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002460m best_orientation=1.631deg best_score=0.034705 final_position=0.002460m final_orientation=1.631deg final_damping=0.09209\n[IK SEED 11] stop=stagnation iterations=40 accepted=14 rejected=26 best_position=0.097098m best_orientation=30.544deg best_score=23.855929 final_position=0.097098m final_orientation=30.544deg final_damping=0.80000\n[IK SEED 12] stop=iteration_limit iterations=150 accepted=101 rejected=49 best_position=0.002467m best_orientation=1.630deg best_score=0.034720 final_position=0.002467m final_orientation=1.630deg final_damping=0.13424\n[IK SEED 13] stop=iteration_limit iterations=150 accepted=107 rejected=43 best_position=0.002463m best_orientation=1.630deg best_score=0.034694 final_position=0.002463m final_orientation=1.630deg final_damping=0.07425\n[IK SEED 14] stop=iteration_limit iterations=150 accepted=104 rejected=46 best_position=0.002459m best_orientation=1.632deg best_score=0.034712 final_position=0.002459m final_orientation=1.632deg final_damping=0.04892\n[IK SEED 15] stop=stagnation iterations=38 accepted=15 rejected=23 best_position=0.091574m best_orientation=16.821deg best_score=16.077533 final_position=0.091574m final_orientation=16.821deg final_damping=0.80000\n[IK SEED 16] stop=iteration_limit iterations=150 accepted=105 rejected=45 best_position=0.002463m best_orientation=1.630deg best_score=0.034692 final_position=0.002463m final_orientation=1.630deg final_damping=0.04992\n[IK SEED 17] stop=iteration_limit iterations=150 accepted=105 rejected=45 best_position=0.002462m best_orientation=1.631deg best_score=0.034702 final_position=0.002462m final_orientation=1.631deg final_damping=0.04992\n[IK SEED 18] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002479m best_orientation=1.628deg best_score=0.034748 final_position=0.002479m final_orientation=1.628deg final_damping=0.06367\n[IK SEED 19] stop=iteration_limit iterations=150 accepted=101 rejected=49 best_position=0.002466m best_orientation=1.630deg best_score=0.034712 final_position=0.002466m final_orientation=1.630deg final_damping=0.04604\n[IK SEED 20] stop=iteration_limit iterations=150 accepted=100 rejected=50 best_position=0.002471m best_orientation=1.631deg best_score=0.034795 final_position=0.002471m final_orientation=1.631deg final_damping=0.12480\n[IK SEED 21] stop=iteration_limit iterations=150 accepted=103 rejected=47 best_position=0.002463m best_orientation=1.630deg best_score=0.034697 final_position=0.002463m final_orientation=1.630deg final_damping=0.07484\n[IK SEED 22] stop=stagnation iterations=24 accepted=9 rejected=15 best_position=0.041387m best_orientation=24.378deg best_score=8.327981 final_position=0.041387m final_orientation=24.378deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 0\nBest score: 0.034690117\nStored best position residual: 0.002466399 m\nStored best orientation residual: 0.028436079 rad (1.6293 deg)\nRecomputed position residual: 0.002466399 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.028436079 rad (1.6293 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.097188m best_orientation=6.365deg best_score=15.493589 final_position=0.097188m final_orientation=6.365deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.204673m best_orientation=12.691deg best_score=68.539743 final_position=0.204673m final_orientation=12.691deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.205211m best_orientation=12.795deg best_score=68.917956 final_position=0.205211m final_orientation=12.795deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=27 accepted=6 rejected=21 best_position=0.071179m best_orientation=7.371deg best_score=8.617038 final_position=0.071179m final_orientation=7.371deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.261149m best_orientation=7.687deg best_score=109.673731 final_position=0.261149m final_orientation=7.687deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.179367m best_orientation=10.284deg best_score=52.470540 final_position=0.179367m final_orientation=10.284deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.179408m best_orientation=10.294deg best_score=52.495861 final_position=0.179408m final_orientation=10.294deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=22 accepted=7 rejected=15 best_position=0.030446m best_orientation=20.848deg best_score=5.569384 final_position=0.030446m final_orientation=20.848deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=20 accepted=5 rejected=15 best_position=0.023912m best_orientation=13.369deg best_score=2.595189 final_position=0.023912m final_orientation=13.369deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.118479m best_orientation=19.983deg best_score=26.214112 final_position=0.118479m final_orientation=19.983deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.118470m best_orientation=20.032deg best_score=26.228975 final_position=0.118470m final_orientation=20.032deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.212379m best_orientation=19.807deg best_score=75.856016 final_position=0.212379m final_orientation=19.807deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.107692m best_orientation=28.409deg best_score=26.143919 final_position=0.107692m final_orientation=28.409deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.097741m best_orientation=17.382deg best_score=18.126111 final_position=0.097741m final_orientation=17.382deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.097709m best_orientation=17.363deg best_score=18.109701 final_position=0.097709m final_orientation=17.363deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=19 accepted=4 rejected=15 best_position=0.026862m best_orientation=15.129deg best_score=3.306357 final_position=0.026862m final_orientation=15.129deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.162921m best_orientation=6.361deg best_score=42.849539 final_position=0.162921m final_orientation=6.361deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.066142m best_orientation=26.158deg best_score=13.432461 final_position=0.066142m final_orientation=26.158deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.320806m best_orientation=28.314deg best_score=172.203231 final_position=0.320806m final_orientation=28.314deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=20 accepted=3 rejected=17 best_position=0.203189m best_orientation=17.727deg best_score=69.011562 final_position=0.203189m final_orientation=17.727deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=20 accepted=3 rejected=17 best_position=0.203535m best_orientation=17.915deg best_score=69.299705 final_position=0.203535m final_orientation=17.915deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=21 accepted=3 rejected=18 best_position=0.064528m best_orientation=18.378deg best_score=9.837639 final_position=0.064528m final_orientation=18.378deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.331836m best_orientation=30.903deg best_score=185.162829 final_position=0.331836m final_orientation=30.903deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 8\nBest score: 2.595188607\nStored best position residual: 0.023911599 m\nStored best orientation residual: 0.233332027 rad (13.3689 deg)\nRecomputed position residual: 0.023911599 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.233332027 rad (13.3689 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.128988m best_orientation=3.637deg best_score=26.744832 final_position=0.128988m final_orientation=3.637deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=22 accepted=3 rejected=19 best_position=0.259701m best_orientation=13.711deg best_score=109.679045 final_position=0.259701m final_orientation=13.711deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.226212m best_orientation=10.204deg best_score=82.853519 final_position=0.226212m final_orientation=10.204deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.030523m best_orientation=12.522deg best_score=2.964721 final_position=0.030523m final_orientation=12.522deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.315655m best_orientation=7.951deg best_score=160.015004 final_position=0.315655m final_orientation=7.951deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=30 accepted=8 rejected=22 best_position=0.260874m best_orientation=20.177deg best_score=112.715991 final_position=0.260874m final_orientation=20.177deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.178599m best_orientation=3.503deg best_score=51.151782 final_position=0.178599m final_orientation=3.503deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=37 accepted=13 rejected=24 best_position=0.031938m best_orientation=24.619deg best_score=7.330510 final_position=0.031938m final_orientation=24.619deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.063458m best_orientation=20.721deg best_score=10.479874 final_position=0.063458m final_orientation=20.721deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.215088m best_orientation=13.310deg best_score=75.686305 final_position=0.215088m final_orientation=13.310deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.168614m best_orientation=17.613deg best_score=48.405460 final_position=0.168614m final_orientation=17.613deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.248657m best_orientation=19.764deg best_score=102.601090 final_position=0.248657m final_orientation=19.764deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.170596m best_orientation=26.690deg best_score=53.261937 final_position=0.170596m final_orientation=26.690deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.130973m best_orientation=19.607deg best_score=31.060767 final_position=0.130973m final_orientation=19.607deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.129813m best_orientation=10.802deg best_score=28.059100 final_position=0.129813m final_orientation=10.802deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=35 accepted=11 rejected=24 best_position=0.033954m best_orientation=23.428deg best_score=7.004850 final_position=0.033954m final_orientation=23.428deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.204665m best_orientation=6.295deg best_score=67.393072 final_position=0.204665m final_orientation=6.295deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=22 accepted=3 rejected=19 best_position=0.117107m best_orientation=29.946deg best_score=30.373510 final_position=0.117107m final_orientation=29.946deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.367682m best_orientation=30.114deg best_score=224.830627 final_position=0.367682m final_orientation=30.114deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=19 accepted=3 rejected=16 best_position=0.261992m best_orientation=20.372deg best_score=113.725598 final_position=0.261992m final_orientation=20.372deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=20 accepted=2 rejected=18 best_position=0.179326m best_orientation=10.532deg best_score=52.495181 final_position=0.179326m final_orientation=10.532deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=21 accepted=4 rejected=17 best_position=0.124727m best_orientation=17.279deg best_score=27.697634 final_position=0.124727m final_orientation=17.279deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.326399m best_orientation=21.486deg best_score=174.798398 final_position=0.326399m final_orientation=21.486deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 3\nBest score: 2.964721435\nStored best position residual: 0.030522628 m\nStored best orientation residual: 0.218543434 rad (12.5216 deg)\nRecomputed position residual: 0.030522628 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.218543434 rad (12.5216 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: False\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.219194m best_orientation=16.642deg best_score=79.477914 final_position=0.219194m final_orientation=16.642deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.281419m best_orientation=25.634deg best_score=132.892376 final_position=0.281419m final_orientation=25.634deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=22 accepted=3 rejected=19 best_position=0.272786m best_orientation=8.154deg best_score=119.684679 final_position=0.272786m final_orientation=8.154deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.177034m best_orientation=23.216deg best_score=55.213320 final_position=0.177034m final_orientation=23.216deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.342243m best_orientation=21.413deg best_score=191.719094 final_position=0.342243m final_orientation=21.413deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=27 accepted=5 rejected=22 best_position=0.269468m best_orientation=25.861deg best_score=122.468614 final_position=0.269468m final_orientation=25.861deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.225739m best_orientation=9.771deg best_score=82.430555 final_position=0.225739m final_orientation=9.771deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=31 accepted=9 rejected=22 best_position=0.111041m best_orientation=31.475deg best_score=29.042500 final_position=0.111041m final_orientation=31.475deg final_damping=0.80000\n[IK SEED 08] stop=stagnation iterations=20 accepted=5 rejected=15 best_position=0.134372m best_orientation=19.979deg best_score=32.642360 final_position=0.134372m final_orientation=19.979deg final_damping=0.80000\n[IK SEED 09] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.240862m best_orientation=30.809deg best_score=101.747495 final_position=0.240862m final_orientation=30.809deg final_damping=0.80000\n[IK SEED 10] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.230989m best_orientation=14.955deg best_score=87.471961 final_position=0.230989m final_orientation=14.955deg final_damping=0.80000\n[IK SEED 11] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.306656m best_orientation=25.303deg best_score=156.480255 final_position=0.306656m final_orientation=25.303deg final_damping=0.80000\n[IK SEED 12] stop=stagnation iterations=20 accepted=1 rejected=19 best_position=0.129123m best_orientation=35.148deg best_score=38.291246 final_position=0.129123m final_orientation=35.148deg final_damping=0.80000\n[IK SEED 13] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.219137m best_orientation=2.612deg best_score=76.897637 final_position=0.219137m final_orientation=2.612deg final_damping=0.80000\n[IK SEED 14] stop=stagnation iterations=19 accepted=1 rejected=18 best_position=0.219426m best_orientation=37.122deg best_score=89.992516 final_position=0.219426m final_orientation=37.122deg final_damping=0.80000\n[IK SEED 15] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.154759m best_orientation=27.065deg best_score=45.207491 final_position=0.154759m final_orientation=27.065deg final_damping=0.80000\n[IK SEED 16] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.208204m best_orientation=11.519deg best_score=70.605857 final_position=0.208204m final_orientation=11.519deg final_damping=0.80000\n[IK SEED 17] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.116987m best_orientation=33.720deg best_score=32.588103 final_position=0.116987m final_orientation=33.720deg final_damping=0.80000\n[IK SEED 18] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.368528m best_orientation=32.397deg best_score=227.168523 final_position=0.368528m final_orientation=32.397deg final_damping=0.80000\n[IK SEED 19] stop=stagnation iterations=23 accepted=4 rejected=19 best_position=0.249645m best_orientation=22.932deg best_score=104.660357 final_position=0.249645m final_orientation=22.932deg final_damping=0.80000\n[IK SEED 20] stop=stagnation iterations=21 accepted=2 rejected=19 best_position=0.239264m best_orientation=22.555deg best_score=96.378465 final_position=0.239264m final_orientation=22.555deg final_damping=0.80000\n[IK SEED 21] stop=stagnation iterations=28 accepted=7 rejected=21 best_position=0.137807m best_orientation=29.062deg best_score=38.325937 final_position=0.137807m final_orientation=29.062deg final_damping=0.80000\n[IK SEED 22] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.355934m best_orientation=34.203deg best_score=213.701527 final_position=0.355934m final_orientation=34.203deg final_damping=0.80000\n\n========== GLOBAL IK RESULT ==========\nBest seed: 7\nBest score: 29.042500139\nStored best position residual: 0.111041111 m\nStored best orientation residual: 0.549347932 rad (31.4753 deg)\nRecomputed position residual: 0.111041111 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.549347932 rad (31.4753 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: False\nOrientation accepted: False\nFinal IK accepted: False\n======================================\n\n[IK SEED 00] stop=stagnation iterations=33 accepted=10 rejected=23 best_position=0.362828m best_orientation=35.127deg best_score=222.231845 final_position=0.362828m final_orientation=35.127deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=27 accepted=6 rejected=21 best_position=0.322131m best_orientation=23.571deg best_score=171.253296 final_position=0.322131m final_orientation=23.571deg final_damping=0.80000\n[IK SEED 02] SUCCESS iterations=38 position=0.000658m orientation=0.082deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000222m orientation=0.014deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000541m orientation=0.016deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.668531m best_orientation=0.676deg best_score=715.099090 final_position=0.668531m final_orientation=0.676deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.846142m best_orientation=20.008deg best_score=1149.293533 final_position=0.846142m final_orientation=20.008deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.470565m best_orientation=20.121deg best_score=358.096417 final_position=0.470565m final_orientation=20.121deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.676757m best_orientation=17.720deg best_score=735.751301 final_position=0.676757m final_orientation=17.720deg final_damping=0.80000\n[IK SEED 04] SUCCESS iterations=21 position=0.000012m orientation=1.534deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.142236m best_orientation=1.766deg best_score=32.399175 final_position=0.142236m final_orientation=1.766deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.000211m orientation=0.004deg\n[IK SEED 00] SUCCESS iterations=20 position=0.000418m orientation=0.009deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.101945m best_orientation=0.831deg best_score=16.634882 final_position=0.101945m final_orientation=0.831deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000017m orientation=0.002deg\n[IK SEED 00] SUCCESS iterations=15 position=0.000039m orientation=0.002deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.785080m best_orientation=0.904deg best_score=986.168757 final_position=0.785080m final_orientation=0.904deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.958443m best_orientation=20.073deg best_score=1473.567659 final_position=0.958443m final_orientation=20.073deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.588327m best_orientation=20.074deg best_score=557.595022 final_position=0.588327m final_orientation=20.074deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.828745m best_orientation=18.059deg best_score=1101.974287 final_position=0.828745m final_orientation=18.059deg final_damping=0.80000\n[IK SEED 04] SUCCESS iterations=24 position=0.000003m orientation=0.000deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.141472m best_orientation=0.923deg best_score=32.030846 final_position=0.141472m final_orientation=0.923deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.193993m best_orientation=9.866deg best_score=61.128649 final_position=0.193993m final_orientation=9.866deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.194278m best_orientation=9.474deg best_score=61.234372 final_position=0.194278m final_orientation=9.474deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=20 accepted=5 rejected=15 best_position=0.037272m best_orientation=5.269deg best_score=2.483674 final_position=0.037272m final_orientation=5.269deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.334224m best_orientation=16.267deg best_score=181.216622 final_position=0.334224m final_orientation=16.267deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.191157m best_orientation=12.028deg best_score=59.825874 final_position=0.191157m final_orientation=12.028deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=18 accepted=3 rejected=15 best_position=0.187179m best_orientation=11.935deg best_score=57.396578 final_position=0.187179m final_orientation=11.935deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=16 accepted=1 rejected=15 best_position=0.337568m best_orientation=21.602deg best_score=186.710763 final_position=0.337568m final_orientation=21.602deg final_damping=0.80000\n[IK SEED 08] SUCCESS iterations=9 position=0.000253m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000693m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=6 position=0.000168m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=8 position=0.000061m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=3 position=0.000114m orientation=0.031deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.143196m best_orientation=0.820deg best_score=32.814608 final_position=0.143196m final_orientation=0.820deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=8 position=0.000055m orientation=0.000deg\n[IK SEED 00] SUCCESS iterations=36 position=0.001746m orientation=0.675deg\n[IK SEED 00] stop=stagnation iterations=25 accepted=4 rejected=21 best_position=0.033084m best_orientation=17.508deg best_score=4.633096 final_position=0.033084m final_orientation=17.508deg final_damping=0.80000\n[IK SEED 01] stop=stagnation iterations=40 accepted=14 rejected=26 best_position=0.119330m best_orientation=21.971deg best_score=27.321902 final_position=0.119330m final_orientation=21.971deg final_damping=0.80000\n[IK SEED 02] stop=stagnation iterations=35 accepted=11 rejected=24 best_position=0.128263m best_orientation=26.191deg best_score=32.771416 final_position=0.128263m final_orientation=26.191deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.051944m best_orientation=14.377deg best_score=6.260458 final_position=0.051944m final_orientation=14.377deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=39 accepted=15 rejected=24 best_position=0.116068m best_orientation=22.450deg best_score=26.293358 final_position=0.116068m final_orientation=22.450deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=37 accepted=12 rejected=25 best_position=0.030988m best_orientation=21.042deg best_score=5.699127 final_position=0.030988m final_orientation=21.042deg final_damping=0.80000\n[IK SEED 06] stop=stagnation iterations=36 accepted=12 rejected=24 best_position=0.097443m best_orientation=23.984deg best_score=20.600450 final_position=0.097443m final_orientation=23.984deg final_damping=0.80000\n[IK SEED 07] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.029707m best_orientation=11.803deg best_score=2.721732 final_position=0.029707m final_orientation=11.803deg final_damping=0.80000\n[IK SEED 08] SUCCESS iterations=15 position=0.000058m orientation=0.001deg\n[IK SEED 00] stop=stagnation iterations=22 accepted=2 rejected=20 best_position=0.115002m best_orientation=6.713deg best_score=21.584520 final_position=0.115002m final_orientation=6.713deg final_damping=0.80000\n[IK SEED 01] stop=iteration_limit iterations=150 accepted=99 rejected=51 best_position=0.005664m best_orientation=4.089deg best_score=0.208559 final_position=0.005664m final_orientation=4.089deg final_damping=0.08390\n[IK SEED 02] stop=stagnation iterations=26 accepted=5 rejected=21 best_position=0.108491m best_orientation=9.961deg best_score=19.765232 final_position=0.108491m final_orientation=9.961deg final_damping=0.80000\n[IK SEED 03] stop=stagnation iterations=28 accepted=6 rejected=22 best_position=0.116365m best_orientation=13.121deg best_score=23.283931 final_position=0.116365m final_orientation=13.121deg final_damping=0.80000\n[IK SEED 04] stop=stagnation iterations=31 accepted=8 rejected=23 best_position=0.021937m best_orientation=12.565deg best_score=2.254264 final_position=0.021937m final_orientation=12.565deg final_damping=0.80000\n[IK SEED 05] stop=stagnation iterations=39 accepted=11 rejected=28 best_position=0.110333m best_orientation=5.982deg best_score=19.813905 final_position=0.110333m final_orientation=5.982deg final_damping=0.80000\n[IK SEED 06] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005672m best_orientation=4.087deg best_score=0.208548 final_position=0.005672m final_orientation=4.087deg final_damping=0.12480\n[IK SEED 07] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005672m best_orientation=4.088deg best_score=0.208555 final_position=0.005672m final_orientation=4.088deg final_damping=0.17122\n[IK SEED 08] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005674m best_orientation=4.087deg best_score=0.208573 final_position=0.005674m final_orientation=4.087deg final_damping=0.13530\n[IK SEED 09] stop=iteration_limit iterations=150 accepted=95 rejected=55 best_position=0.005678m best_orientation=4.087deg best_score=0.208663 final_position=0.005678m final_orientation=4.087deg final_damping=0.13530\n[IK SEED 10] stop=stagnation iterations=23 accepted=3 rejected=20 best_position=0.110116m best_orientation=5.545deg best_score=19.689989 final_position=0.110116m final_orientation=5.545deg final_damping=0.80000\n[IK SEED 11] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005677m best_orientation=4.086deg best_score=0.208550 final_position=0.005677m final_orientation=4.086deg final_damping=0.09282\n[IK SEED 12] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005666m best_orientation=4.089deg best_score=0.208566 final_position=0.005666m final_orientation=4.089deg final_damping=0.08736\n[IK SEED 13] stop=stagnation iterations=26 accepted=4 rejected=22 best_position=0.113757m best_orientation=9.575deg best_score=21.567085 final_position=0.113757m final_orientation=9.575deg final_damping=0.80000\n[IK SEED 14] stop=iteration_limit iterations=150 accepted=95 rejected=55 best_position=0.005662m best_orientation=4.090deg best_score=0.208560 final_position=0.005662m final_orientation=4.090deg final_damping=0.11985\n[IK SEED 15] stop=iteration_limit iterations=150 accepted=98 rejected=52 best_position=0.005674m best_orientation=4.087deg best_score=0.208574 final_position=0.005674m final_orientation=4.087deg final_damping=0.14864\n[IK SEED 16] stop=iteration_limit iterations=150 accepted=93 rejected=57 best_position=0.005667m best_orientation=4.089deg best_score=0.208576 final_position=0.005667m final_orientation=4.089deg final_damping=0.19723\n[IK SEED 17] stop=iteration_limit iterations=150 accepted=96 rejected=54 best_position=0.005670m best_orientation=4.088deg best_score=0.208564 final_position=0.005670m final_orientation=4.088deg final_damping=0.08390\n[IK SEED 18] stop=stagnation iterations=17 accepted=2 rejected=15 best_position=0.077456m best_orientation=26.313deg best_score=16.108742 final_position=0.077456m final_orientation=26.313deg final_damping=0.80000\n[IK SEED 19] stop=iteration_limit iterations=150 accepted=96 rejected=54 best_position=0.005670m best_orientation=4.088deg best_score=0.208549 final_position=0.005670m final_orientation=4.088deg final_damping=0.17828\n[IK SEED 20] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005669m best_orientation=4.088deg best_score=0.208553 final_position=0.005669m final_orientation=4.088deg final_damping=0.11746\n[IK SEED 21] stop=stagnation iterations=45 accepted=15 rejected=30 best_position=0.006630m best_orientation=4.112deg best_score=0.229317 final_position=0.006630m final_orientation=4.112deg final_damping=0.80000\n[IK SEED 22] stop=iteration_limit iterations=150 accepted=97 rejected=53 best_position=0.005671m best_orientation=4.088deg best_score=0.208548 final_position=0.005671m final_orientation=4.088deg final_damping=0.17122\n\n========== GLOBAL IK RESULT ==========\nBest seed: 6\nBest score: 0.208547863\nStored best position residual: 0.005672127 m\nStored best orientation residual: 0.071337934 rad (4.0874 deg)\nRecomputed position residual: 0.005672127 m (limit 0.025000000 m)\nRecomputed orientation residual: 0.071337934 rad (4.0874 deg; limit 0.180000000 rad / 10.3132 deg)\nPosition accepted: True\nOrientation accepted: True\nFinal IK accepted: True\n======================================\n\n[IK SEED 00] stop=stagnation iterations=50 accepted=17 rejected=33 best_position=0.105394m best_orientation=12.268deg best_score=19.187723 final_position=0.105394m final_orientation=12.268deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=26 position=0.000014m orientation=0.001deg\n[IK SEED 00] stop=stagnation iterations=15 accepted=0 rejected=15 best_position=0.144605m best_orientation=0.737deg best_score=33.462223 final_position=0.144605m final_orientation=0.737deg final_damping=0.80000\n[IK SEED 01] SUCCESS iterations=9 position=0.001016m orientation=0.028deg\n",
+    "duration_seconds": 126.6625531000027,
+    "placement_success_pct": 0.0,
+    "video_saved": false,
+    "video_path": null,
+    "video_threshold_pct": 45.0,
+    "video_trigger_metric": "mechanics.final_placement_success_pct"
+  }
+]
